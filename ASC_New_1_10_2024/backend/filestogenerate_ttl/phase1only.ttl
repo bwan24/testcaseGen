@@ -1,0 +1,3597 @@
+@prefix : <http://api.stardog.com/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix scm: <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/> .
+@prefix stardog: <tag:stardog:api:> .
+
+scm:BillOfMaterialDetail a owl:Class ;
+  rdfs:label "BillOfMaterialDetail" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:amlExists a owl:DatatypeProperty ;
+  rdfs:label "amlExists" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range xsd:string .
+
+scm:baseUnitOfMeasure a owl:DatatypeProperty ;
+  rdfs:label "baseUnitOfMeasure" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range xsd:string .
+
+scm:bomLevel a owl:DatatypeProperty ;
+  rdfs:label "bomLevel" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range xsd:string .
+
+scm:bomLineItemID a owl:DatatypeProperty ;
+  rdfs:label "bomLineItemID" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range xsd:string .
+
+scm:boxCode a owl:DatatypeProperty ;
+  rdfs:label "boxCode" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range xsd:string .
+
+scm:changedBy a owl:DatatypeProperty ;
+  rdfs:label "changedBy" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range xsd:string .
+
+scm:changedOn a owl:DatatypeProperty ;
+  rdfs:label "changedOn" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range xsd:string .
+
+scm:childItemID a owl:DatatypeProperty ;
+  rdfs:label "childItemID" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range xsd:string .
+
+scm:childRevision a owl:DatatypeProperty ;
+  rdfs:label "childRevision" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range xsd:string .
+
+scm:componentReferenceDesignator a owl:DatatypeProperty ;
+  rdfs:label "componentReferenceDesignator" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range xsd:string .
+
+scm:fixedQuantity a owl:DatatypeProperty ;
+  rdfs:label "fixedQuantity" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range xsd:string .
+
+scm:quantity a owl:DatatypeProperty ;
+  rdfs:label "quantity" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range xsd:string .
+
+scm:specificBoardRequirements a owl:DatatypeProperty ;
+  rdfs:label "specificBoardRequirements" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range xsd:string .
+
+scm:status a owl:DatatypeProperty ;
+  rdfs:label "status" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range xsd:string .
+
+scm:topLevelAssembly a owl:DatatypeProperty ;
+  rdfs:label "topLevelAssembly" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range xsd:string .
+
+scm:validFrom a owl:DatatypeProperty ;
+  rdfs:label "validFrom" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range xsd:string .
+
+scm:validToBillOfMaterialDetail a owl:DatatypeProperty ;
+  rdfs:label "validToBillOfMaterialDetail" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range xsd:string .
+
+scm:hasBOMHeader a owl:ObjectProperty ;
+  rdfs:label "hasBOMHeader" ;
+  rdfs:domain scm:BillOfMaterialDetail ;
+  rdfs:range scm:BillOfMaterialHeader .
+
+scm:BillOfMaterialHeader a owl:Class ;
+  rdfs:label "BillOfMaterialHeader" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:alternativeBOMDescription a owl:DatatypeProperty ;
+  rdfs:label "alternativeBOMDescription" ;
+  rdfs:domain scm:BillOfMaterialHeader ;
+  rdfs:range xsd:string .
+
+scm:alternativeBOMID a owl:DatatypeProperty ;
+  rdfs:label "alternativeBOMID" ;
+  rdfs:domain scm:BillOfMaterialHeader ;
+  rdfs:range xsd:string .
+
+scm:category a owl:DatatypeProperty ;
+  rdfs:label "category" ;
+  rdfs:domain scm:BillOfMaterialHeader ;
+  rdfs:range xsd:string .
+
+scm:changedBy a owl:DatatypeProperty ;
+  rdfs:label "changedBy" ;
+  rdfs:domain scm:BillOfMaterialHeader ;
+  rdfs:range xsd:string .
+
+scm:changedOn a owl:DatatypeProperty ;
+  rdfs:label "changedOn" ;
+  rdfs:domain scm:BillOfMaterialHeader ;
+  rdfs:range xsd:string .
+
+scm:description a owl:DatatypeProperty ;
+  rdfs:label "description" ;
+  rdfs:domain scm:BillOfMaterialHeader ;
+  rdfs:range xsd:string .
+
+scm:engineeringChangeOrderID a owl:DatatypeProperty ;
+  rdfs:label "engineeringChangeOrderID" ;
+  rdfs:domain scm:BillOfMaterialHeader ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:BillOfMaterialHeader ;
+  rdfs:range xsd:string .
+
+scm:legacyEngineeringBOM a owl:DatatypeProperty ;
+  rdfs:label "legacyEngineeringBOM" ;
+  rdfs:domain scm:BillOfMaterialHeader ;
+  rdfs:range xsd:string .
+
+scm:masterBOM a owl:DatatypeProperty ;
+  rdfs:label "masterBOM" ;
+  rdfs:domain scm:BillOfMaterialHeader ;
+  rdfs:range xsd:string .
+
+scm:requiredBIOSVersion a owl:DatatypeProperty ;
+  rdfs:label "requiredBIOSVersion" ;
+  rdfs:domain scm:BillOfMaterialHeader ;
+  rdfs:range xsd:string .
+
+scm:validFrom a owl:DatatypeProperty ;
+  rdfs:label "validFrom" ;
+  rdfs:domain scm:BillOfMaterialHeader ;
+  rdfs:range xsd:string .
+
+scm:validToBillOfMaterialHeader a owl:DatatypeProperty ;
+  rdfs:label "validToBillOfMaterialHeader" ;
+  rdfs:domain scm:BillOfMaterialHeader ;
+  rdfs:range xsd:string .
+
+scm:belongsToFacility a owl:ObjectProperty ;
+  rdfs:label "belongsToFacility" ;
+  rdfs:domain scm:BillOfMaterialHeader ;
+  rdfs:range scm:Facility .
+
+scm:hasItem a owl:ObjectProperty ;
+  rdfs:label "hasItem" ;
+  rdfs:domain scm:BillOfMaterialHeader ;
+  rdfs:range scm:Product .
+
+scm:restrictedByFacility a owl:ObjectProperty ;
+  rdfs:label "restrictedByFacility" ;
+  rdfs:domain scm:BillOfMaterialHeader ;
+  rdfs:range scm:Facility .
+
+scm:BusinessUnit a owl:Class ;
+  rdfs:label "BusinessUnit" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:description a owl:DatatypeProperty ;
+  rdfs:label "description" ;
+  rdfs:domain scm:BusinessUnit ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:BusinessUnit ;
+  rdfs:range xsd:string .
+
+scm:Carrier a owl:Class ;
+  rdfs:label "Carrier" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:additionalType a owl:DatatypeProperty ;
+  rdfs:label "additionalType" ;
+  rdfs:domain scm:Carrier ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:Carrier ;
+  rdfs:range xsd:string .
+
+scm:hasTransportationCost a owl:ObjectProperty ;
+  rdfs:label "hasTransportationCost" ;
+  rdfs:domain scm:Carrier ;
+  rdfs:range scm:TransportationCost .
+
+scm:hasVendor a owl:ObjectProperty ;
+  rdfs:label "hasVendor" ;
+  rdfs:domain scm:Carrier ;
+  rdfs:range scm:Vendor .
+
+scm:Customer a owl:Class ;
+  rdfs:label "Customer" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:Customer ;
+  rdfs:range xsd:string .
+
+scm:Equipment a owl:Class ;
+  rdfs:label "Equipment" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:additionalType a owl:DatatypeProperty ;
+  rdfs:label "additionalType" ;
+  rdfs:domain scm:Equipment ;
+  rdfs:range xsd:string .
+
+scm:assetNumber a owl:DatatypeProperty ;
+  rdfs:label "assetNumber" ;
+  rdfs:domain scm:Equipment ;
+  rdfs:range xsd:string .
+
+scm:category a owl:DatatypeProperty ;
+  rdfs:label "category" ;
+  rdfs:domain scm:Equipment ;
+  rdfs:range xsd:string .
+
+scm:description a owl:DatatypeProperty ;
+  rdfs:label "description" ;
+  rdfs:domain scm:Equipment ;
+  rdfs:range xsd:string .
+
+scm:equipmentStatus a owl:DatatypeProperty ;
+  rdfs:label "equipmentStatus" ;
+  rdfs:domain scm:Equipment ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:Equipment ;
+  rdfs:range xsd:string .
+
+scm:manufacturingLineID a owl:DatatypeProperty ;
+  rdfs:label "manufacturingLineID" ;
+  rdfs:domain scm:Equipment ;
+  rdfs:range xsd:string .
+
+scm:name a owl:DatatypeProperty ;
+  rdfs:label "name" ;
+  rdfs:domain scm:Equipment ;
+  rdfs:range xsd:string .
+
+scm:belongsToFacility a owl:ObjectProperty ;
+  rdfs:label "belongsToFacility" ;
+  rdfs:domain scm:Equipment ;
+  rdfs:range scm:Facility .
+
+scm:hasProcessingTimesAndResources a owl:ObjectProperty ;
+  rdfs:label "hasProcessingTimesAndResources" ;
+  rdfs:domain scm:Equipment ;
+  rdfs:range scm:ProcessingTimesAndResources .
+
+scm:EquipmentCapacityPlanning a owl:Class ;
+  rdfs:label "EquipmentCapacityPlanning" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:EquipmentCapacityPlanning ;
+  rdfs:range xsd:string .
+
+scm:maxUnitsProduced a owl:DatatypeProperty ;
+  rdfs:label "maxUnitsProduced" ;
+  rdfs:domain scm:EquipmentCapacityPlanning ;
+  rdfs:range xsd:string .
+
+scm:maxUtilization a owl:DatatypeProperty ;
+  rdfs:label "maxUtilization" ;
+  rdfs:domain scm:EquipmentCapacityPlanning ;
+  rdfs:range xsd:string .
+
+scm:minUnitsProduced a owl:DatatypeProperty ;
+  rdfs:label "minUnitsProduced" ;
+  rdfs:domain scm:EquipmentCapacityPlanning ;
+  rdfs:range xsd:string .
+
+scm:minUtilization a owl:DatatypeProperty ;
+  rdfs:label "minUtilization" ;
+  rdfs:domain scm:EquipmentCapacityPlanning ;
+  rdfs:range xsd:string .
+
+scm:validFrom a owl:DatatypeProperty ;
+  rdfs:label "validFrom" ;
+  rdfs:domain scm:EquipmentCapacityPlanning ;
+  rdfs:range xsd:string .
+
+scm:validToEquipmentCapacityPlanning a owl:DatatypeProperty ;
+  rdfs:label "validToEquipmentCapacityPlanning" ;
+  rdfs:domain scm:EquipmentCapacityPlanning ;
+  rdfs:range xsd:string .
+
+scm:belongsToFacility a owl:ObjectProperty ;
+  rdfs:label "belongsToFacility" ;
+  rdfs:domain scm:EquipmentCapacityPlanning ;
+  rdfs:range scm:Facility .
+
+scm:hasEquipment a owl:ObjectProperty ;
+  rdfs:label "hasEquipment" ;
+  rdfs:domain scm:EquipmentCapacityPlanning ;
+  rdfs:range scm:Equipment .
+
+scm:hasFactoryCapacity a owl:ObjectProperty ;
+  rdfs:label "hasFactoryCapacity" ;
+  rdfs:domain scm:EquipmentCapacityPlanning ;
+  rdfs:range scm:FactoryCapacity .
+
+scm:Facility a owl:Class ;
+  rdfs:label "Facility" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:additionalType a owl:DatatypeProperty ;
+  rdfs:label "additionalType" ;
+  rdfs:domain scm:Facility ;
+  rdfs:range xsd:string .
+
+scm:category a owl:DatatypeProperty ;
+  rdfs:label "category" ;
+  rdfs:domain scm:Facility ;
+  rdfs:range xsd:string .
+
+scm:facilityCode a owl:DatatypeProperty ;
+  rdfs:label "facilityCode" ;
+  rdfs:domain scm:Facility ;
+  rdfs:range xsd:string .
+
+scm:facilityLegalEntity a owl:DatatypeProperty ;
+  rdfs:label "facilityLegalEntity" ;
+  rdfs:domain scm:Facility ;
+  rdfs:range xsd:string .
+
+scm:facilityStatus a owl:DatatypeProperty ;
+  rdfs:label "facilityStatus" ;
+  rdfs:domain scm:Facility ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:Facility ;
+  rdfs:range xsd:string .
+
+scm:name a owl:DatatypeProperty ;
+  rdfs:label "name" ;
+  rdfs:domain scm:Facility ;
+  rdfs:range xsd:string .
+
+scm:ownership a owl:DatatypeProperty ;
+  rdfs:label "ownership" ;
+  rdfs:domain scm:Facility ;
+  rdfs:range xsd:string .
+
+scm:ownershipType a owl:DatatypeProperty ;
+  rdfs:label "ownershipType" ;
+  rdfs:domain scm:Facility ;
+  rdfs:range xsd:string .
+
+scm:virtualSiteFlag a owl:DatatypeProperty ;
+  rdfs:label "virtualSiteFlag" ;
+  rdfs:domain scm:Facility ;
+  rdfs:range xsd:string .
+
+scm:hasSupplier a owl:ObjectProperty ;
+  rdfs:label "hasSupplier" ;
+  rdfs:domain scm:Facility ;
+  rdfs:range scm:Supplier .
+
+scm:FactoryCapacity a owl:Class ;
+  rdfs:label "FactoryCapacity" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:additionalType a owl:DatatypeProperty ;
+  rdfs:label "additionalType" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:availableLineForPilotOrders a owl:DatatypeProperty ;
+  rdfs:label "availableLineForPilotOrders" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:availableSupplierCapacity a owl:DatatypeProperty ;
+  rdfs:label "availableSupplierCapacity" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:capacityConstraintsLevel a owl:DatatypeProperty ;
+  rdfs:label "capacityConstraintsLevel" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:capacityExpansionLeadTime a owl:DatatypeProperty ;
+  rdfs:label "capacityExpansionLeadTime" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:capacityPerHourPerSetOfTooling a owl:DatatypeProperty ;
+  rdfs:label "capacityPerHourPerSetOfTooling" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:consumerSupplierCapacity a owl:DatatypeProperty ;
+  rdfs:label "consumerSupplierCapacity" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:createdBy a owl:DatatypeProperty ;
+  rdfs:label "createdBy" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:createdDateAndTime a owl:DatatypeProperty ;
+  rdfs:label "createdDateAndTime" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:engineerID a owl:DatatypeProperty ;
+  rdfs:label "engineerID" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:estimatedToolingEOLDate a owl:DatatypeProperty ;
+  rdfs:label "estimatedToolingEOLDate" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:factoryType a owl:DatatypeProperty ;
+  rdfs:label "factoryType" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:flexibilityFlagging a owl:DatatypeProperty ;
+  rdfs:label "flexibilityFlagging" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:hub a owl:DatatypeProperty ;
+  rdfs:label "hub" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:industrySupplyCapacity a owl:DatatypeProperty ;
+  rdfs:label "industrySupplyCapacity" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:m1BuildPlan a owl:DatatypeProperty ;
+  rdfs:label "m1BuildPlan" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:m1WorkingDays a owl:DatatypeProperty ;
+  rdfs:label "m1WorkingDays" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:m2BuildPlan a owl:DatatypeProperty ;
+  rdfs:label "m2BuildPlan" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:m2WorkingDays a owl:DatatypeProperty ;
+  rdfs:label "m2WorkingDays" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:m3BuildPlan a owl:DatatypeProperty ;
+  rdfs:label "m3BuildPlan" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:m3WorkingDays a owl:DatatypeProperty ;
+  rdfs:label "m3WorkingDays" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:m4BuildPlan a owl:DatatypeProperty ;
+  rdfs:label "m4BuildPlan" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:m4WorkingDays a owl:DatatypeProperty ;
+  rdfs:label "m4WorkingDays" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:m5BuildPlan a owl:DatatypeProperty ;
+  rdfs:label "m5BuildPlan" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:m5WorkingDays a owl:DatatypeProperty ;
+  rdfs:label "m5WorkingDays" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:m6BuildPlan a owl:DatatypeProperty ;
+  rdfs:label "m6BuildPlan" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:m6WorkingDays a owl:DatatypeProperty ;
+  rdfs:label "m6WorkingDays" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:manufacturingLine a owl:DatatypeProperty ;
+  rdfs:label "manufacturingLine" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:partQuantityAvailable a owl:DatatypeProperty ;
+  rdfs:label "partQuantityAvailable" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:plannedCapacity a owl:DatatypeProperty ;
+  rdfs:label "plannedCapacity" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:practicalMaximumCapacity a owl:DatatypeProperty ;
+  rdfs:label "practicalMaximumCapacity" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:qualityIssueFlag a owl:DatatypeProperty ;
+  rdfs:label "qualityIssueFlag" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:recoveryDate a owl:DatatypeProperty ;
+  rdfs:label "recoveryDate" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:recoveryLeadTime a owl:DatatypeProperty ;
+  rdfs:label "recoveryLeadTime" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:relavantCommodity a owl:DatatypeProperty ;
+  rdfs:label "relavantCommodity" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:relavantComponents a owl:DatatypeProperty ;
+  rdfs:label "relavantComponents" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:setOfTooling a owl:DatatypeProperty ;
+  rdfs:label "setOfTooling" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:standardTAM a owl:DatatypeProperty ;
+  rdfs:label "standardTAM" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:stock a owl:DatatypeProperty ;
+  rdfs:label "stock" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:subTypeCapacity a owl:DatatypeProperty ;
+  rdfs:label "subTypeCapacity" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:supplierCapacity a owl:DatatypeProperty ;
+  rdfs:label "supplierCapacity" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:supplierType a owl:DatatypeProperty ;
+  rdfs:label "supplierType" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:toolingLife a owl:DatatypeProperty ;
+  rdfs:label "toolingLife" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:toolingNumber a owl:DatatypeProperty ;
+  rdfs:label "toolingNumber" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:toolingOrderLeadTime a owl:DatatypeProperty ;
+  rdfs:label "toolingOrderLeadTime" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:unitsProduced a owl:DatatypeProperty ;
+  rdfs:label "unitsProduced" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:unitStatus a owl:DatatypeProperty ;
+  rdfs:label "unitStatus" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:upcomingToolingEOL a owl:DatatypeProperty ;
+  rdfs:label "upcomingToolingEOL" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:uphShift a owl:DatatypeProperty ;
+  rdfs:label "uphShift" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:uphShiftDuration a owl:DatatypeProperty ;
+  rdfs:label "uphShiftDuration" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:workingHoursPerDay a owl:DatatypeProperty ;
+  rdfs:label "workingHoursPerDay" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range xsd:string .
+
+scm:belongsToFacility a owl:ObjectProperty ;
+  rdfs:label "belongsToFacility" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range scm:Facility .
+
+scm:hasEquipment a owl:ObjectProperty ;
+  rdfs:label "hasEquipment" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range scm:Equipment .
+
+scm:hasItem a owl:ObjectProperty ;
+  rdfs:label "hasItem" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range scm:Product .
+
+scm:hasProduct a owl:ObjectProperty ;
+  rdfs:label "hasProduct" ;
+  rdfs:domain scm:FactoryCapacity ;
+  rdfs:range scm:MaterialProduct .
+
+scm:IndustrialInventory a owl:Class ;
+  rdfs:label "IndustrialInventory" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:conditionFlag a owl:DatatypeProperty ;
+  rdfs:label "conditionFlag" ;
+  rdfs:domain scm:IndustrialInventory ;
+  rdfs:range xsd:string .
+
+scm:conformingStatus a owl:DatatypeProperty ;
+  rdfs:label "conformingStatus" ;
+  rdfs:domain scm:IndustrialInventory ;
+  rdfs:range xsd:string .
+
+scm:doi a owl:DatatypeProperty ;
+  rdfs:label "doi" ;
+  rdfs:domain scm:IndustrialInventory ;
+  rdfs:range xsd:string .
+
+scm:inventoryStatus a owl:DatatypeProperty ;
+  rdfs:label "inventoryStatus" ;
+  rdfs:domain scm:IndustrialInventory ;
+  rdfs:range xsd:string .
+
+scm:ppid a owl:DatatypeProperty ;
+  rdfs:label "ppid" ;
+  rdfs:domain scm:IndustrialInventory ;
+  rdfs:range xsd:string .
+
+scm:psnt a owl:DatatypeProperty ;
+  rdfs:label "psnt" ;
+  rdfs:domain scm:IndustrialInventory ;
+  rdfs:range xsd:string .
+
+scm:serialNumber a owl:DatatypeProperty ;
+  rdfs:label "serialNumber" ;
+  rdfs:domain scm:IndustrialInventory ;
+  rdfs:range xsd:string .
+
+scm:serviceTag a owl:DatatypeProperty ;
+  rdfs:label "serviceTag" ;
+  rdfs:domain scm:IndustrialInventory ;
+  rdfs:range xsd:string .
+
+scm:snapshotDate a owl:DatatypeProperty ;
+  rdfs:label "snapshotDate" ;
+  rdfs:domain scm:IndustrialInventory ;
+  rdfs:range xsd:string .
+
+scm:strategicInventoryFlag a owl:DatatypeProperty ;
+  rdfs:label "strategicInventoryFlag" ;
+  rdfs:domain scm:IndustrialInventory ;
+  rdfs:range xsd:string .
+
+scm:totalInventoryQuantity a owl:DatatypeProperty ;
+  rdfs:label "totalInventoryQuantity" ;
+  rdfs:domain scm:IndustrialInventory ;
+  rdfs:range xsd:string .
+
+scm:voi a owl:DatatypeProperty ;
+  rdfs:label "voi" ;
+  rdfs:domain scm:IndustrialInventory ;
+  rdfs:range xsd:string .
+
+scm:belongsToFacility a owl:ObjectProperty ;
+  rdfs:label "belongsToFacility" ;
+  rdfs:domain scm:IndustrialInventory ;
+  rdfs:range scm:Facility .
+
+scm:Invoice a owl:Class ;
+  rdfs:label "Invoice" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:approvalIndicator a owl:DatatypeProperty ;
+  rdfs:label "approvalIndicator" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:approverName a owl:DatatypeProperty ;
+  rdfs:label "approverName" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:attachments a owl:DatatypeProperty ;
+  rdfs:label "attachments" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:billOfLadingID a owl:DatatypeProperty ;
+  rdfs:label "billOfLadingID" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:billToDescription a owl:DatatypeProperty ;
+  rdfs:label "billToDescription" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:billToNumber a owl:DatatypeProperty ;
+  rdfs:label "billToNumber" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:businessType a owl:DatatypeProperty ;
+  rdfs:label "businessType" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:carrierPaymentsID a owl:DatatypeProperty ;
+  rdfs:label "carrierPaymentsID" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:channel a owl:DatatypeProperty ;
+  rdfs:label "channel" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:Comments a owl:DatatypeProperty ;
+  rdfs:label "Comments" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:contractID a owl:DatatypeProperty ;
+  rdfs:label "contractID" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:country a owl:DatatypeProperty ;
+  rdfs:label "country" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:creationDate a owl:DatatypeProperty ;
+  rdfs:label "creationDate" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:currency a owl:DatatypeProperty ;
+  rdfs:label "currency" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:customerVATRegistrationNumberGlobalID a owl:DatatypeProperty ;
+  rdfs:label "customerVATRegistrationNumberGlobalID" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:dateReceived a owl:DatatypeProperty ;
+  rdfs:label "dateReceived" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:destinationControlStatement a owl:DatatypeProperty ;
+  rdfs:label "destinationControlStatement" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:discountAmount a owl:DatatypeProperty ;
+  rdfs:label "discountAmount" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:discountAmountGlobalID a owl:DatatypeProperty ;
+  rdfs:label "discountAmountGlobalID" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:discountDaysDue a owl:DatatypeProperty ;
+  rdfs:label "discountDaysDue" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:discountPercentage a owl:DatatypeProperty ;
+  rdfs:label "discountPercentage" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:disountDueDate a owl:DatatypeProperty ;
+  rdfs:label "disountDueDate" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:distributor a owl:DatatypeProperty ;
+  rdfs:label "distributor" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:dutySpent a owl:DatatypeProperty ;
+  rdfs:label "dutySpent" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:enteredByGLUserGlobalID a owl:DatatypeProperty ;
+  rdfs:label "enteredByGLUserGlobalID" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:exportControlClassificationNumber a owl:DatatypeProperty ;
+  rdfs:label "exportControlClassificationNumber" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:exporterUSPrincipalPartyInInterest a owl:DatatypeProperty ;
+  rdfs:label "exporterUSPrincipalPartyInInterest" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:exportingCarrier a owl:DatatypeProperty ;
+  rdfs:label "exportingCarrier" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:exportingRoute a owl:DatatypeProperty ;
+  rdfs:label "exportingRoute" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:forwardingAgent a owl:DatatypeProperty ;
+  rdfs:label "forwardingAgent" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:glDate a owl:DatatypeProperty ;
+  rdfs:label "glDate" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:incoterms a owl:DatatypeProperty ;
+  rdfs:label "incoterms" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:intermediateConsignee a owl:DatatypeProperty ;
+  rdfs:label "intermediateConsignee" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:invoiceAmount a owl:DatatypeProperty ;
+  rdfs:label "invoiceAmount" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:invoiceDate a owl:DatatypeProperty ;
+  rdfs:label "invoiceDate" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:invoiceExternalID a owl:DatatypeProperty ;
+  rdfs:label "invoiceExternalID" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:invoiceSource a owl:DatatypeProperty ;
+  rdfs:label "invoiceSource" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:invoiceStatus a owl:DatatypeProperty ;
+  rdfs:label "invoiceStatus" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:isVATAnalysisFixed a owl:DatatypeProperty ;
+  rdfs:label "isVATAnalysisFixed" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:licenseNumber a owl:DatatypeProperty ;
+  rdfs:label "licenseNumber" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:originalInvoiceGlobalID a owl:DatatypeProperty ;
+  rdfs:label "originalInvoiceGlobalID" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:parentInvoiceGlobalID a owl:DatatypeProperty ;
+  rdfs:label "parentInvoiceGlobalID" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:paymentDueDate a owl:DatatypeProperty ;
+  rdfs:label "paymentDueDate" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:paymentID a owl:DatatypeProperty ;
+  rdfs:label "paymentID" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:paymentMethodCodeGlobalID a owl:DatatypeProperty ;
+  rdfs:label "paymentMethodCodeGlobalID" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:paymentTerms a owl:DatatypeProperty ;
+  rdfs:label "paymentTerms" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:preparerID a owl:DatatypeProperty ;
+  rdfs:label "preparerID" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:receiptID a owl:DatatypeProperty ;
+  rdfs:label "receiptID" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:region a owl:DatatypeProperty ;
+  rdfs:label "region" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:requestorID a owl:DatatypeProperty ;
+  rdfs:label "requestorID" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:servprovVATRegistrationNumberGlobalID a owl:DatatypeProperty ;
+  rdfs:label "servprovVATRegistrationNumberGlobalID" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:shipFromAddress a owl:DatatypeProperty ;
+  rdfs:label "shipFromAddress" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:supplyCountryCode3GlobalID a owl:DatatypeProperty ;
+  rdfs:label "supplyCountryCode3GlobalID" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:tax1 a owl:DatatypeProperty ;
+  rdfs:label "tax1" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:tax2 a owl:DatatypeProperty ;
+  rdfs:label "tax2" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:totalTaxAmount a owl:DatatypeProperty ;
+  rdfs:label "totalTaxAmount" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:ultimateConsignee a owl:DatatypeProperty ;
+  rdfs:label "ultimateConsignee" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:vatExemptValue a owl:DatatypeProperty ;
+  rdfs:label "vatExemptValue" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range xsd:string .
+
+scm:hasBusinessUnit a owl:ObjectProperty ;
+  rdfs:label "hasBusinessUnit" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range scm:BusinessUnit .
+
+scm:hasPurchaseOrder a owl:ObjectProperty ;
+  rdfs:label "hasPurchaseOrder" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range scm:PurchaseOrder .
+
+scm:hasSalesOrder a owl:ObjectProperty ;
+  rdfs:label "hasSalesOrder" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range scm:SalesOrder .
+
+scm:hasSupplier a owl:ObjectProperty ;
+  rdfs:label "hasSupplier" ;
+  rdfs:domain scm:Invoice ;
+  rdfs:range scm:Supplier .
+
+scm:LabourHours a owl:Class ;
+  rdfs:label "LabourHours" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:dateFrom a owl:DatatypeProperty ;
+  rdfs:label "dateFrom" ;
+  rdfs:domain scm:LabourHours ;
+  rdfs:range xsd:string .
+
+scm:dateTo a owl:DatatypeProperty ;
+  rdfs:label "dateTo" ;
+  rdfs:domain scm:LabourHours ;
+  rdfs:range xsd:string .
+
+scm:headcount a owl:DatatypeProperty ;
+  rdfs:label "headcount" ;
+  rdfs:domain scm:LabourHours ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:LabourHours ;
+  rdfs:range xsd:string .
+
+scm:lob a owl:DatatypeProperty ;
+  rdfs:label "lob" ;
+  rdfs:domain scm:LabourHours ;
+  rdfs:range xsd:string .
+
+scm:manufacturingLine a owl:DatatypeProperty ;
+  rdfs:label "manufacturingLine" ;
+  rdfs:domain scm:LabourHours ;
+  rdfs:range xsd:string .
+
+scm:operatorGroup a owl:DatatypeProperty ;
+  rdfs:label "operatorGroup" ;
+  rdfs:domain scm:LabourHours ;
+  rdfs:range xsd:string .
+
+scm:overtimeWorkingHours a owl:DatatypeProperty ;
+  rdfs:label "overtimeWorkingHours" ;
+  rdfs:domain scm:LabourHours ;
+  rdfs:range xsd:string .
+
+scm:temporaryHeadcount a owl:DatatypeProperty ;
+  rdfs:label "temporaryHeadcount" ;
+  rdfs:domain scm:LabourHours ;
+  rdfs:range xsd:string .
+
+scm:totalWorkingHours a owl:DatatypeProperty ;
+  rdfs:label "totalWorkingHours" ;
+  rdfs:domain scm:LabourHours ;
+  rdfs:range xsd:string .
+
+scm:belongsToFacility a owl:ObjectProperty ;
+  rdfs:label "belongsToFacility" ;
+  rdfs:domain scm:LabourHours ;
+  rdfs:range scm:Facility .
+
+scm:hasProduct a owl:ObjectProperty ;
+  rdfs:label "hasProduct" ;
+  rdfs:domain scm:LabourHours ;
+  rdfs:range scm:MaterialProduct .
+
+scm:hasWorkOrderRouting a owl:ObjectProperty ;
+  rdfs:label "hasWorkOrderRouting" ;
+  rdfs:domain scm:LabourHours ;
+  rdfs:range scm:WorkOrderRouting .
+
+scm:LeadTime a owl:Class ;
+  rdfs:label "LeadTime" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:actualLeadTime a owl:DatatypeProperty ;
+  rdfs:label "actualLeadTime" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range xsd:string .
+
+scm:actualLeadTimeOffsets a owl:DatatypeProperty ;
+  rdfs:label "actualLeadTimeOffsets" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range xsd:string .
+
+scm:adderType a owl:DatatypeProperty ;
+  rdfs:label "adderType" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range xsd:string .
+
+scm:additionalType a owl:DatatypeProperty ;
+  rdfs:label "additionalType" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range xsd:string .
+
+scm:dpeException a owl:DatatypeProperty ;
+  rdfs:label "dpeException" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range xsd:string .
+
+scm:dpeFlag a owl:DatatypeProperty ;
+  rdfs:label "dpeFlag" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range xsd:string .
+
+scm:factoryAndSupplierQualityID a owl:DatatypeProperty ;
+  rdfs:label "factoryAndSupplierQualityID" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range xsd:string .
+
+scm:holdsID a owl:DatatypeProperty ;
+  rdfs:label "holdsID" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range xsd:string .
+
+scm:minimumLeadTime a owl:DatatypeProperty ;
+  rdfs:label "minimumLeadTime" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range xsd:string .
+
+scm:quoteID a owl:DatatypeProperty ;
+  rdfs:label "quoteID" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range xsd:string .
+
+scm:shipmentID a owl:DatatypeProperty ;
+  rdfs:label "shipmentID" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range xsd:string .
+
+scm:shuttleMethodCode a owl:DatatypeProperty ;
+  rdfs:label "shuttleMethodCode" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range xsd:string .
+
+scm:standardLeadTime a owl:DatatypeProperty ;
+  rdfs:label "standardLeadTime" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range xsd:string .
+
+scm:standardVersusExtended a owl:DatatypeProperty ;
+  rdfs:label "standardVersusExtended" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range xsd:string .
+
+scm:belongsToFacility a owl:ObjectProperty ;
+  rdfs:label "belongsToFacility" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range scm:Facility .
+
+scm:hasBillOfMaterialLineItem a owl:ObjectProperty ;
+  rdfs:label "hasBillOfMaterialLineItem" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range scm:BillOfMaterialDetail .
+
+scm:hasItem a owl:ObjectProperty ;
+  rdfs:label "hasItem" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range scm:Product .
+
+scm:hasSalesOrderLineItem a owl:ObjectProperty ;
+  rdfs:label "hasSalesOrderLineItem" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range scm:SalesOrderLineItem .
+
+scm:hasWorkOrderLineItem a owl:ObjectProperty ;
+  rdfs:label "hasWorkOrderLineItem" ;
+  rdfs:domain scm:LeadTime ;
+  rdfs:range scm:WorkOrderLineItem .
+
+scm:MaterialProduct a owl:Class ;
+  rdfs:label "MaterialProduct" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:chasisCode a owl:DatatypeProperty ;
+  rdfs:label "chasisCode" ;
+  rdfs:domain scm:MaterialProduct ;
+  rdfs:range xsd:string .
+
+scm:chasisDescription a owl:DatatypeProperty ;
+  rdfs:label "chasisDescription" ;
+  rdfs:domain scm:MaterialProduct ;
+  rdfs:range xsd:string .
+
+scm:combinedHierarchyCode a owl:DatatypeProperty ;
+  rdfs:label "combinedHierarchyCode" ;
+  rdfs:domain scm:MaterialProduct ;
+  rdfs:range xsd:string .
+
+scm:combinedHierarchyDescription a owl:DatatypeProperty ;
+  rdfs:label "combinedHierarchyDescription" ;
+  rdfs:domain scm:MaterialProduct ;
+  rdfs:range xsd:string .
+
+scm:cost a owl:DatatypeProperty ;
+  rdfs:label "cost" ;
+  rdfs:domain scm:MaterialProduct ;
+  rdfs:range xsd:string .
+
+scm:description a owl:DatatypeProperty ;
+  rdfs:label "description" ;
+  rdfs:domain scm:MaterialProduct ;
+  rdfs:range xsd:string .
+
+scm:editorialNote a owl:DatatypeProperty ;
+  rdfs:label "editorialNote" ;
+  rdfs:domain scm:MaterialProduct ;
+  rdfs:range xsd:string .
+
+scm:enrichmentStatusMaterialProduct a owl:DatatypeProperty ;
+  rdfs:label "enrichmentStatusMaterialProduct" ;
+  rdfs:domain scm:MaterialProduct ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:MaterialProduct ;
+  rdfs:range xsd:string .
+
+scm:itemClassCode a owl:DatatypeProperty ;
+  rdfs:label "itemClassCode" ;
+  rdfs:domain scm:MaterialProduct ;
+  rdfs:range xsd:string .
+
+scm:itemClassDescription a owl:DatatypeProperty ;
+  rdfs:label "itemClassDescription" ;
+  rdfs:domain scm:MaterialProduct ;
+  rdfs:range xsd:string .
+
+scm:notation a owl:DatatypeProperty ;
+  rdfs:label "notation" ;
+  rdfs:domain scm:MaterialProduct ;
+  rdfs:range xsd:string .
+
+scm:originatingSourceSystem a owl:DatatypeProperty ;
+  rdfs:label "originatingSourceSystem" ;
+  rdfs:domain scm:MaterialProduct ;
+  rdfs:range xsd:string .
+
+scm:portfolio a owl:DatatypeProperty ;
+  rdfs:label "portfolio" ;
+  rdfs:domain scm:MaterialProduct ;
+  rdfs:range xsd:string .
+
+scm:productNumber a owl:DatatypeProperty ;
+  rdfs:label "productNumber" ;
+  rdfs:domain scm:MaterialProduct ;
+  rdfs:range xsd:string .
+
+scm:productStatus a owl:DatatypeProperty ;
+  rdfs:label "productStatus" ;
+  rdfs:domain scm:MaterialProduct ;
+  rdfs:range xsd:string .
+
+scm:Organization a owl:Class ;
+  rdfs:label "Organization" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:Organization ;
+  rdfs:range xsd:string .
+
+scm:legalName a owl:DatatypeProperty ;
+  rdfs:label "legalName" ;
+  rdfs:domain scm:Organization ;
+  rdfs:range xsd:string .
+
+scm:PartBacklog a owl:Class ;
+  rdfs:label "PartBacklog" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:backlog a owl:DatatypeProperty ;
+  rdfs:label "backlog" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:backlogStatus a owl:DatatypeProperty ;
+  rdfs:label "backlogStatus" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:buildType a owl:DatatypeProperty ;
+  rdfs:label "buildType" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:consumptionStatus a owl:DatatypeProperty ;
+  rdfs:label "consumptionStatus" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:familyParentPart a owl:DatatypeProperty ;
+  rdfs:label "familyParentPart" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:fddDate a owl:DatatypeProperty ;
+  rdfs:label "fddDate" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:holdFlag a owl:DatatypeProperty ;
+  rdfs:label "holdFlag" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:legalEntity a owl:DatatypeProperty ;
+  rdfs:label "legalEntity" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:oemFlag a owl:DatatypeProperty ;
+  rdfs:label "oemFlag" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:ofsStatus a owl:DatatypeProperty ;
+  rdfs:label "ofsStatus" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:orderEntityDate a owl:DatatypeProperty ;
+  rdfs:label "orderEntityDate" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:orderPriority a owl:DatatypeProperty ;
+  rdfs:label "orderPriority" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:orderStatus a owl:DatatypeProperty ;
+  rdfs:label "orderStatus" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:orderType a owl:DatatypeProperty ;
+  rdfs:label "orderType" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:part a owl:DatatypeProperty ;
+  rdfs:label "part" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:releaseDate a owl:DatatypeProperty ;
+  rdfs:label "releaseDate" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:retailFlag a owl:DatatypeProperty ;
+  rdfs:label "retailFlag" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:scc a owl:DatatypeProperty ;
+  rdfs:label "scc" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:segment a owl:DatatypeProperty ;
+  rdfs:label "segment" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:shipByDate a owl:DatatypeProperty ;
+  rdfs:label "shipByDate" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:sku a owl:DatatypeProperty ;
+  rdfs:label "sku" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:snapshotDate a owl:DatatypeProperty ;
+  rdfs:label "snapshotDate" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:totalBacklog a owl:DatatypeProperty ;
+  rdfs:label "totalBacklog" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range xsd:string .
+
+scm:belongsToFacility a owl:ObjectProperty ;
+  rdfs:label "belongsToFacility" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range scm:Facility .
+
+scm:hasBusinessUnit a owl:ObjectProperty ;
+  rdfs:label "hasBusinessUnit" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range scm:BusinessUnit .
+
+scm:hasCustomer a owl:ObjectProperty ;
+  rdfs:label "hasCustomer" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range scm:Customer .
+
+scm:hasCustommer a owl:ObjectProperty ;
+  rdfs:label "hasCustommer" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range scm:Customer .
+
+scm:hasItem a owl:ObjectProperty ;
+  rdfs:label "hasItem" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range scm:Product .
+
+scm:hasSalesOrderLineItem a owl:ObjectProperty ;
+  rdfs:label "hasSalesOrderLineItem" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range scm:SalesOrderLineItem .
+
+scm:subClassOf a owl:ObjectProperty ;
+  rdfs:label "subClassOf" ;
+  rdfs:domain scm:PartBacklog ;
+  rdfs:range scm:Product .
+
+scm:ProcessingTimesAndResources a owl:Class ;
+  rdfs:label "ProcessingTimesAndResources" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:MaxNumberOfWorkers a owl:DatatypeProperty ;
+  rdfs:label "MaxNumberOfWorkers" ;
+  rdfs:domain scm:ProcessingTimesAndResources ;
+  rdfs:range xsd:string .
+
+scm:MinNumberOfWorkers a owl:DatatypeProperty ;
+  rdfs:label "MinNumberOfWorkers" ;
+  rdfs:domain scm:ProcessingTimesAndResources ;
+  rdfs:range xsd:string .
+
+scm:NumberOfWorkers a owl:DatatypeProperty ;
+  rdfs:label "NumberOfWorkers" ;
+  rdfs:domain scm:ProcessingTimesAndResources ;
+  rdfs:range xsd:string .
+
+scm:ObjectInstance a owl:DatatypeProperty ;
+  rdfs:label "ObjectInstance" ;
+  rdfs:domain scm:ProcessingTimesAndResources ;
+  rdfs:range xsd:string .
+
+scm:PlantId a owl:DatatypeProperty ;
+  rdfs:label "PlantId" ;
+  rdfs:domain scm:ProcessingTimesAndResources ;
+  rdfs:range xsd:string .
+
+scm:ProcessingTime a owl:DatatypeProperty ;
+  rdfs:label "ProcessingTime" ;
+  rdfs:domain scm:ProcessingTimesAndResources ;
+  rdfs:range xsd:string .
+
+scm:UI_Editable a owl:DatatypeProperty ;
+  rdfs:label "UI_Editable" ;
+  rdfs:domain scm:ProcessingTimesAndResources ;
+  rdfs:range xsd:string .
+
+scm:hasWorkSchedule a owl:ObjectProperty ;
+  rdfs:label "hasWorkSchedule" ;
+  rdfs:domain scm:ProcessingTimesAndResources ;
+  rdfs:range scm:WorkSchedule .
+
+scm:ProdOrder a owl:Class ;
+  rdfs:label "ProdOrder" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:actionCode a owl:DatatypeProperty ;
+  rdfs:label "actionCode" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:actionDetail a owl:DatatypeProperty ;
+  rdfs:label "actionDetail" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:actionObject a owl:DatatypeProperty ;
+  rdfs:label "actionObject" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:actionResult a owl:DatatypeProperty ;
+  rdfs:label "actionResult" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:arbFC a owl:DatatypeProperty ;
+  rdfs:label "arbFC" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:boxingFacility a owl:DatatypeProperty ;
+  rdfs:label "boxingFacility" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:buid a owl:DatatypeProperty ;
+  rdfs:label "buid" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:buildType a owl:DatatypeProperty ;
+  rdfs:label "buildType" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:channelCode a owl:DatatypeProperty ;
+  rdfs:label "channelCode" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:cnn a owl:DatatypeProperty ;
+  rdfs:label "cnn" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:demandRegion a owl:DatatypeProperty ;
+  rdfs:label "demandRegion" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:domsStatus a owl:DatatypeProperty ;
+  rdfs:label "domsStatus" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:eligibleToMove a owl:DatatypeProperty ;
+  rdfs:label "eligibleToMove" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:esdTimestamp a owl:DatatypeProperty ;
+  rdfs:label "esdTimestamp" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:hasFGA a owl:DatatypeProperty ;
+  rdfs:label "hasFGA" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:heldCode a owl:DatatypeProperty ;
+  rdfs:label "heldCode" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:holdBy a owl:DatatypeProperty ;
+  rdfs:label "holdBy" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:isConus a owl:DatatypeProperty ;
+  rdfs:label "isConus" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:isDirectShip a owl:DatatypeProperty ;
+  rdfs:label "isDirectShip" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:isRetail a owl:DatatypeProperty ;
+  rdfs:label "isRetail" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:kittingFacility a owl:DatatypeProperty ;
+  rdfs:label "kittingFacility" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:mergeType a owl:DatatypeProperty ;
+  rdfs:label "mergeType" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:orderPriority a owl:DatatypeProperty ;
+  rdfs:label "orderPriority" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:orderType a owl:DatatypeProperty ;
+  rdfs:label "orderType" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:overpackFacility a owl:DatatypeProperty ;
+  rdfs:label "overpackFacility" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:packagedState a owl:DatatypeProperty ;
+  rdfs:label "packagedState" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:primaryFC a owl:DatatypeProperty ;
+  rdfs:label "primaryFC" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:priorityCode a owl:DatatypeProperty ;
+  rdfs:label "priorityCode" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:prodStartDate a owl:DatatypeProperty ;
+  rdfs:label "prodStartDate" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:propTypes a owl:DatatypeProperty ;
+  rdfs:label "propTypes" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:reasonCode a owl:DatatypeProperty ;
+  rdfs:label "reasonCode" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:regionOrder a owl:DatatypeProperty ;
+  rdfs:label "regionOrder" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:releaseFlag a owl:DatatypeProperty ;
+  rdfs:label "releaseFlag" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:requestedUnitQuantity a owl:DatatypeProperty ;
+  rdfs:label "requestedUnitQuantity" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:retailerName a owl:DatatypeProperty ;
+  rdfs:label "retailerName" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:ruleID a owl:DatatypeProperty ;
+  rdfs:label "ruleID" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:ruleModifyDate a owl:DatatypeProperty ;
+  rdfs:label "ruleModifyDate" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:salesOrderID a owl:DatatypeProperty ;
+  rdfs:label "salesOrderID" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:salesOrderRef a owl:DatatypeProperty ;
+  rdfs:label "salesOrderRef" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:scheduledFacility a owl:DatatypeProperty ;
+  rdfs:label "scheduledFacility" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:secondaryFC a owl:DatatypeProperty ;
+  rdfs:label "secondaryFC" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:shipDateTimestamp a owl:DatatypeProperty ;
+  rdfs:label "shipDateTimestamp" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:shipMethod a owl:DatatypeProperty ;
+  rdfs:label "shipMethod" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:shipMode a owl:DatatypeProperty ;
+  rdfs:label "shipMode" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:shipToFacility a owl:DatatypeProperty ;
+  rdfs:label "shipToFacility" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:sorCreateBy a owl:DatatypeProperty ;
+  rdfs:label "sorCreateBy" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:sorCreateDate a owl:DatatypeProperty ;
+  rdfs:label "sorCreateDate" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:sorModifyBy a owl:DatatypeProperty ;
+  rdfs:label "sorModifyBy" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:sorModifyDate a owl:DatatypeProperty ;
+  rdfs:label "sorModifyDate" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:sorPartitionBy a owl:DatatypeProperty ;
+  rdfs:label "sorPartitionBy" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:spamsFacility a owl:DatatypeProperty ;
+  rdfs:label "spamsFacility" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:startedUnitQuantity a owl:DatatypeProperty ;
+  rdfs:label "startedUnitQuantity" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:statusCode a owl:DatatypeProperty ;
+  rdfs:label "statusCode" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:subChannel a owl:DatatypeProperty ;
+  rdfs:label "subChannel" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:sysCreationDate a owl:DatatypeProperty ;
+  rdfs:label "sysCreationDate" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:sysLastModifiedDate a owl:DatatypeProperty ;
+  rdfs:label "sysLastModifiedDate" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:sysSource a owl:DatatypeProperty ;
+  rdfs:label "sysSource" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:tertiaryFC a owl:DatatypeProperty ;
+  rdfs:label "tertiaryFC" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range xsd:string .
+
+scm:belongsToFacility a owl:ObjectProperty ;
+  rdfs:label "belongsToFacility" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range scm:Facility .
+
+scm:hasSalesOrder a owl:ObjectProperty ;
+  rdfs:label "hasSalesOrder" ;
+  rdfs:domain scm:ProdOrder ;
+  rdfs:range scm:SalesOrder .
+
+scm:Product a owl:Class ;
+  rdfs:label "Product" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:additionalType a owl:DatatypeProperty ;
+  rdfs:label "additionalType" ;
+  rdfs:domain scm:Product ;
+  rdfs:range xsd:string .
+
+scm:basedUOM a owl:DatatypeProperty ;
+  rdfs:label "basedUOM" ;
+  rdfs:domain scm:Product ;
+  rdfs:range xsd:string .
+
+scm:crossSellOrDesignType a owl:DatatypeProperty ;
+  rdfs:label "crossSellOrDesignType" ;
+  rdfs:domain scm:Product ;
+  rdfs:range xsd:string .
+
+scm:description a owl:DatatypeProperty ;
+  rdfs:label "description" ;
+  rdfs:domain scm:Product ;
+  rdfs:range xsd:string .
+
+scm:enrichmentStatusProduct a owl:DatatypeProperty ;
+  rdfs:label "enrichmentStatusProduct" ;
+  rdfs:domain scm:Product ;
+  rdfs:range xsd:string .
+
+scm:gcm a owl:DatatypeProperty ;
+  rdfs:label "gcm" ;
+  rdfs:domain scm:Product ;
+  rdfs:range xsd:string .
+
+scm:gsm a owl:DatatypeProperty ;
+  rdfs:label "gsm" ;
+  rdfs:domain scm:Product ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:Product ;
+  rdfs:range xsd:string .
+
+scm:itemLifecycleStatus a owl:DatatypeProperty ;
+  rdfs:label "itemLifecycleStatus" ;
+  rdfs:domain scm:Product ;
+  rdfs:range xsd:string .
+
+scm:itemNumber a owl:DatatypeProperty ;
+  rdfs:label "itemNumber" ;
+  rdfs:domain scm:Product ;
+  rdfs:range xsd:string .
+
+scm:itemRevision a owl:DatatypeProperty ;
+  rdfs:label "itemRevision" ;
+  rdfs:domain scm:Product ;
+  rdfs:range xsd:string .
+
+scm:partClass a owl:DatatypeProperty ;
+  rdfs:label "partClass" ;
+  rdfs:domain scm:Product ;
+  rdfs:range xsd:string .
+
+scm:partType a owl:DatatypeProperty ;
+  rdfs:label "partType" ;
+  rdfs:domain scm:Product ;
+  rdfs:range xsd:string .
+
+scm:projectPlatformAffected a owl:DatatypeProperty ;
+  rdfs:label "projectPlatformAffected" ;
+  rdfs:domain scm:Product ;
+  rdfs:range xsd:string .
+
+scm:manufacturer a owl:ObjectProperty ;
+  rdfs:label "manufacturer" ;
+  rdfs:domain scm:Product ;
+  rdfs:range scm:Organization .
+
+scm:PurchaseOrder a owl:Class ;
+  rdfs:label "PurchaseOrder" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:acknowledged a owl:DatatypeProperty ;
+  rdfs:label "acknowledged" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:additionalType a owl:DatatypeProperty ;
+  rdfs:label "additionalType" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:comments a owl:DatatypeProperty ;
+  rdfs:label "comments" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:contractID a owl:DatatypeProperty ;
+  rdfs:label "contractID" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:invoicedAmount a owl:DatatypeProperty ;
+  rdfs:label "invoicedAmount" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:legalEntity a owl:DatatypeProperty ;
+  rdfs:label "legalEntity" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:originatingSystem a owl:DatatypeProperty ;
+  rdfs:label "originatingSystem" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:paymentTerms a owl:DatatypeProperty ;
+  rdfs:label "paymentTerms" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:poStatus a owl:DatatypeProperty ;
+  rdfs:label "poStatus" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:poTitle a owl:DatatypeProperty ;
+  rdfs:label "poTitle" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:preparerID a owl:DatatypeProperty ;
+  rdfs:label "preparerID" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:purchaseOrderDate a owl:DatatypeProperty ;
+  rdfs:label "purchaseOrderDate" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:purchaseRequisitionID a owl:DatatypeProperty ;
+  rdfs:label "purchaseRequisitionID" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:realm a owl:DatatypeProperty ;
+  rdfs:label "realm" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:requestorID a owl:DatatypeProperty ;
+  rdfs:label "requestorID" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:revisionDate a owl:DatatypeProperty ;
+  rdfs:label "revisionDate" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:shipToAddress a owl:DatatypeProperty ;
+  rdfs:label "shipToAddress" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:site a owl:DatatypeProperty ;
+  rdfs:label "site" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:source a owl:DatatypeProperty ;
+  rdfs:label "source" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:statementOfWork a owl:DatatypeProperty ;
+  rdfs:label "statementOfWork" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:vendorPOID a owl:DatatypeProperty ;
+  rdfs:label "vendorPOID" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:vendorPOLocation a owl:DatatypeProperty ;
+  rdfs:label "vendorPOLocation" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:vmwareOrderNumber a owl:DatatypeProperty ;
+  rdfs:label "vmwareOrderNumber" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range xsd:string .
+
+scm:belongsToFacility a owl:ObjectProperty ;
+  rdfs:label "belongsToFacility" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range scm:Facility .
+
+scm:hasSupplier a owl:ObjectProperty ;
+  rdfs:label "hasSupplier" ;
+  rdfs:domain scm:PurchaseOrder ;
+  rdfs:range scm:Supplier .
+
+scm:SalesOrder a owl:Class ;
+  rdfs:label "SalesOrder" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:accountAssignmentGroup a owl:DatatypeProperty ;
+  rdfs:label "accountAssignmentGroup" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:aceRelease a owl:DatatypeProperty ;
+  rdfs:label "aceRelease" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:actualDeliveryDate a owl:DatatypeProperty ;
+  rdfs:label "actualDeliveryDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:asAvailableFlag a owl:DatatypeProperty ;
+  rdfs:label "asAvailableFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:assetRecoveryBusinessFlag a owl:DatatypeProperty ;
+  rdfs:label "assetRecoveryBusinessFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:backlogMSRFlag a owl:DatatypeProperty ;
+  rdfs:label "backlogMSRFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:beforeDateFlag a owl:DatatypeProperty ;
+  rdfs:label "beforeDateFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:cancelReenterFlag a owl:DatatypeProperty ;
+  rdfs:label "cancelReenterFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:category a owl:DatatypeProperty ;
+  rdfs:label "category" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:cfiFlag a owl:DatatypeProperty ;
+  rdfs:label "cfiFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:cfiSite a owl:DatatypeProperty ;
+  rdfs:label "cfiSite" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:channelCode a owl:DatatypeProperty ;
+  rdfs:label "channelCode" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:channelStatus a owl:DatatypeProperty ;
+  rdfs:label "channelStatus" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:commercialSegment a owl:DatatypeProperty ;
+  rdfs:label "commercialSegment" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:companyNumber a owl:DatatypeProperty ;
+  rdfs:label "companyNumber" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:configFlag a owl:DatatypeProperty ;
+  rdfs:label "configFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:configServiceLevel a owl:DatatypeProperty ;
+  rdfs:label "configServiceLevel" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:consumerSegment a owl:DatatypeProperty ;
+  rdfs:label "consumerSegment" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:continentalUSFlag a owl:DatatypeProperty ;
+  rdfs:label "continentalUSFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:contractEDDSLADays a owl:DatatypeProperty ;
+  rdfs:label "contractEDDSLADays" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:contractESDSLADays a owl:DatatypeProperty ;
+  rdfs:label "contractESDSLADays" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:costUSD a owl:DatatypeProperty ;
+  rdfs:label "costUSD" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:customerDeliveryRequirements a owl:DatatypeProperty ;
+  rdfs:label "customerDeliveryRequirements" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:customerPurchaseOrderNumber a owl:DatatypeProperty ;
+  rdfs:label "customerPurchaseOrderNumber" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:customerRequestedDate a owl:DatatypeProperty ;
+  rdfs:label "customerRequestedDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:cutTime a owl:DatatypeProperty ;
+  rdfs:label "cutTime" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:deliveryBlock a owl:DatatypeProperty ;
+  rdfs:label "deliveryBlock" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:deliveryPriority a owl:DatatypeProperty ;
+  rdfs:label "deliveryPriority" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:dellDirectSecurityCost a owl:DatatypeProperty ;
+  rdfs:label "dellDirectSecurityCost" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:dellDirectSecurityRevenue a owl:DatatypeProperty ;
+  rdfs:label "dellDirectSecurityRevenue" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:dellOrderManagementStatusCode a owl:DatatypeProperty ;
+  rdfs:label "dellOrderManagementStatusCode" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:dellPurchaseID a owl:DatatypeProperty ;
+  rdfs:label "dellPurchaseID" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:dellShipMode a owl:DatatypeProperty ;
+  rdfs:label "dellShipMode" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:doiFlag a owl:DatatypeProperty ;
+  rdfs:label "doiFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:dollarValueOfSalesOrder a owl:DatatypeProperty ;
+  rdfs:label "dollarValueOfSalesOrder" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:domesticOrder a owl:DatatypeProperty ;
+  rdfs:label "domesticOrder" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:educationProgramSFTFlag a owl:DatatypeProperty ;
+  rdfs:label "educationProgramSFTFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:emergingMarketFlag a owl:DatatypeProperty ;
+  rdfs:label "emergingMarketFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:estimatedDeliveryDate a owl:DatatypeProperty ;
+  rdfs:label "estimatedDeliveryDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:estimatedProductionDate a owl:DatatypeProperty ;
+  rdfs:label "estimatedProductionDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:estimatedShipDate a owl:DatatypeProperty ;
+  rdfs:label "estimatedShipDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:factoryShipByDate a owl:DatatypeProperty ;
+  rdfs:label "factoryShipByDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:fddType a owl:DatatypeProperty ;
+  rdfs:label "fddType" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:financeReportingFlag a owl:DatatypeProperty ;
+  rdfs:label "financeReportingFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:financeTransactionDate a owl:DatatypeProperty ;
+  rdfs:label "financeTransactionDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:fulfillmentPath a owl:DatatypeProperty ;
+  rdfs:label "fulfillmentPath" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:futureDeliveryFlag a owl:DatatypeProperty ;
+  rdfs:label "futureDeliveryFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:goToMarketSector a owl:DatatypeProperty ;
+  rdfs:label "goToMarketSector" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:goToMarketSegment a owl:DatatypeProperty ;
+  rdfs:label "goToMarketSegment" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:grcReportingFlag a owl:DatatypeProperty ;
+  rdfs:label "grcReportingFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:insFlag a owl:DatatypeProperty ;
+  rdfs:label "insFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:internationalOrder a owl:DatatypeProperty ;
+  rdfs:label "internationalOrder" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:lastModifyDate a owl:DatatypeProperty ;
+  rdfs:label "lastModifyDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:legalEntity a owl:DatatypeProperty ;
+  rdfs:label "legalEntity" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:lifecycleFourthHighestLevelDesc a owl:DatatypeProperty ;
+  rdfs:label "lifecycleFourthHighestLevelDesc" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:lifecycleHighestLevelDesc a owl:DatatypeProperty ;
+  rdfs:label "lifecycleHighestLevelDesc" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:lifecycleSecondHighestLevelDesc a owl:DatatypeProperty ;
+  rdfs:label "lifecycleSecondHighestLevelDesc" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:lifecycleThirdHighestLevelDesc a owl:DatatypeProperty ;
+  rdfs:label "lifecycleThirdHighestLevelDesc" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:localSalesChannelDescription a owl:DatatypeProperty ;
+  rdfs:label "localSalesChannelDescription" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:localShipCode a owl:DatatypeProperty ;
+  rdfs:label "localShipCode" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:marginUSD a owl:DatatypeProperty ;
+  rdfs:label "marginUSD" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:maxEstimatedShipDate a owl:DatatypeProperty ;
+  rdfs:label "maxEstimatedShipDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:mergeType a owl:DatatypeProperty ;
+  rdfs:label "mergeType" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:microsoftLocalBusinessUnit a owl:DatatypeProperty ;
+  rdfs:label "microsoftLocalBusinessUnit" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:microsoftRegion a owl:DatatypeProperty ;
+  rdfs:label "microsoftRegion" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:microsoftSubregion a owl:DatatypeProperty ;
+  rdfs:label "microsoftSubregion" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:minEstimatedShipDate a owl:DatatypeProperty ;
+  rdfs:label "minEstimatedShipDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:minRevisedDeliveryDate a owl:DatatypeProperty ;
+  rdfs:label "minRevisedDeliveryDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:mustArriveByDate a owl:DatatypeProperty ;
+  rdfs:label "mustArriveByDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:mustShipOutByDate a owl:DatatypeProperty ;
+  rdfs:label "mustShipOutByDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:nackReasonCode a owl:DatatypeProperty ;
+  rdfs:label "nackReasonCode" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:oemCost a owl:DatatypeProperty ;
+  rdfs:label "oemCost" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:oemRevenue a owl:DatatypeProperty ;
+  rdfs:label "oemRevenue" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:oemSoldToID a owl:DatatypeProperty ;
+  rdfs:label "oemSoldToID" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:onDate a owl:DatatypeProperty ;
+  rdfs:label "onDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:onDateFlag a owl:DatatypeProperty ;
+  rdfs:label "onDateFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:orderClassification a owl:DatatypeProperty ;
+  rdfs:label "orderClassification" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:orderComplexity a owl:DatatypeProperty ;
+  rdfs:label "orderComplexity" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:orderDownlodDateTime a owl:DatatypeProperty ;
+  rdfs:label "orderDownlodDateTime" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:orderLifeCycleCode a owl:DatatypeProperty ;
+  rdfs:label "orderLifeCycleCode" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:orderManagementSystem a owl:DatatypeProperty ;
+  rdfs:label "orderManagementSystem" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:orderReason a owl:DatatypeProperty ;
+  rdfs:label "orderReason" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:orderTypeClassification a owl:DatatypeProperty ;
+  rdfs:label "orderTypeClassification" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:otmShipMode a owl:DatatypeProperty ;
+  rdfs:label "otmShipMode" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:paymentHoldEffectiveDate a owl:DatatypeProperty ;
+  rdfs:label "paymentHoldEffectiveDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:paymentMethod a owl:DatatypeProperty ;
+  rdfs:label "paymentMethod" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:paymentType a owl:DatatypeProperty ;
+  rdfs:label "paymentType" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:perfectOrderDate a owl:DatatypeProperty ;
+  rdfs:label "perfectOrderDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:plannedBuildFacilityID a owl:DatatypeProperty ;
+  rdfs:label "plannedBuildFacilityID" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:plannedShippedFacilityID a owl:DatatypeProperty ;
+  rdfs:label "plannedShippedFacilityID" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:readyStockFlag a owl:DatatypeProperty ;
+  rdfs:label "readyStockFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:resellerAddressLine1 a owl:DatatypeProperty ;
+  rdfs:label "resellerAddressLine1" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:resellerCity a owl:DatatypeProperty ;
+  rdfs:label "resellerCity" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:resellerCountryCode a owl:DatatypeProperty ;
+  rdfs:label "resellerCountryCode" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:resellerName a owl:DatatypeProperty ;
+  rdfs:label "resellerName" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:resellerOrderFlag a owl:DatatypeProperty ;
+  rdfs:label "resellerOrderFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:retailerName a owl:DatatypeProperty ;
+  rdfs:label "retailerName" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:retailFlag a owl:DatatypeProperty ;
+  rdfs:label "retailFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:revisedEstimatedDeliveryDate a owl:DatatypeProperty ;
+  rdfs:label "revisedEstimatedDeliveryDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:revisedEstimatedShipDate a owl:DatatypeProperty ;
+  rdfs:label "revisedEstimatedShipDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:ruleID a owl:DatatypeProperty ;
+  rdfs:label "ruleID" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:ruleName a owl:DatatypeProperty ;
+  rdfs:label "ruleName" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:sale a owl:DatatypeProperty ;
+  rdfs:label "sale" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:salesAssociateNumber a owl:DatatypeProperty ;
+  rdfs:label "salesAssociateNumber" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:salesCountry a owl:DatatypeProperty ;
+  rdfs:label "salesCountry" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:salesOpportunityID a owl:DatatypeProperty ;
+  rdfs:label "salesOpportunityID" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:salesOrderCloseDate a owl:DatatypeProperty ;
+  rdfs:label "salesOrderCloseDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:salesOrderCreationDate a owl:DatatypeProperty ;
+  rdfs:label "salesOrderCreationDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:salesOrderTrayDate a owl:DatatypeProperty ;
+  rdfs:label "salesOrderTrayDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:salesRegion a owl:DatatypeProperty ;
+  rdfs:label "salesRegion" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:salesSubregion a owl:DatatypeProperty ;
+  rdfs:label "salesSubregion" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:scheduledDeliveryDate a owl:DatatypeProperty ;
+  rdfs:label "scheduledDeliveryDate" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:segmentAbbreviation a owl:DatatypeProperty ;
+  rdfs:label "segmentAbbreviation" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:segmentedSupplyChain a owl:DatatypeProperty ;
+  rdfs:label "segmentedSupplyChain" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:serviceLevel a owl:DatatypeProperty ;
+  rdfs:label "serviceLevel" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:shippableOrder a owl:DatatypeProperty ;
+  rdfs:label "shippableOrder" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:shippingRequirements a owl:DatatypeProperty ;
+  rdfs:label "shippingRequirements" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:shipTogetherFlag a owl:DatatypeProperty ;
+  rdfs:label "shipTogetherFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:siNumber a owl:DatatypeProperty ;
+  rdfs:label "siNumber" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:sniFlag a owl:DatatypeProperty ;
+  rdfs:label "sniFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:snpCost a owl:DatatypeProperty ;
+  rdfs:label "snpCost" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:snpRevenue a owl:DatatypeProperty ;
+  rdfs:label "snpRevenue" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:sourceType a owl:DatatypeProperty ;
+  rdfs:label "sourceType" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:standaloneFlag a owl:DatatypeProperty ;
+  rdfs:label "standaloneFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:supplyOrderSourceCode a owl:DatatypeProperty ;
+  rdfs:label "supplyOrderSourceCode" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:taaFlag a owl:DatatypeProperty ;
+  rdfs:label "taaFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:tradeHoldFlag a owl:DatatypeProperty ;
+  rdfs:label "tradeHoldFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:tradeOpenFlag a owl:DatatypeProperty ;
+  rdfs:label "tradeOpenFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:transactionLifecycleLevel1 a owl:DatatypeProperty ;
+  rdfs:label "transactionLifecycleLevel1" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:transactionType a owl:DatatypeProperty ;
+  rdfs:label "transactionType" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:upcFlag a owl:DatatypeProperty ;
+  rdfs:label "upcFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:validatorRestrictionsOptionCode a owl:DatatypeProperty ;
+  rdfs:label "validatorRestrictionsOptionCode" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:voiFlag a owl:DatatypeProperty ;
+  rdfs:label "voiFlag" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range xsd:string .
+
+scm:billTo a owl:ObjectProperty ;
+  rdfs:label "billTo" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range scm:Customer .
+
+scm:endUser a owl:ObjectProperty ;
+  rdfs:label "endUser" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range scm:Customer .
+
+scm:hasBusinessUnit a owl:ObjectProperty ;
+  rdfs:label "hasBusinessUnit" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range scm:BusinessUnit .
+
+scm:installAt a owl:ObjectProperty ;
+  rdfs:label "installAt" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range scm:Customer .
+
+scm:shipTo a owl:ObjectProperty ;
+  rdfs:label "shipTo" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range scm:Customer .
+
+scm:soldTo a owl:ObjectProperty ;
+  rdfs:label "soldTo" ;
+  rdfs:domain scm:SalesOrder ;
+  rdfs:range scm:Customer .
+
+scm:SalesOrderLineItem a owl:Class ;
+  rdfs:label "SalesOrderLineItem" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:activationCountry a owl:DatatypeProperty ;
+  rdfs:label "activationCountry" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:activationDate a owl:DatatypeProperty ;
+  rdfs:label "activationDate" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:amountSpentOnShipActivity a owl:DatatypeProperty ;
+  rdfs:label "amountSpentOnShipActivity" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:billingBlockLineLevelDesc a owl:DatatypeProperty ;
+  rdfs:label "billingBlockLineLevelDesc" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:boxNumber a owl:DatatypeProperty ;
+  rdfs:label "boxNumber" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:boxQuantity a owl:DatatypeProperty ;
+  rdfs:label "boxQuantity" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:cfiPartNumber a owl:DatatypeProperty ;
+  rdfs:label "cfiPartNumber" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:costAdders a owl:DatatypeProperty ;
+  rdfs:label "costAdders" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:customerAcquisitionMethod a owl:DatatypeProperty ;
+  rdfs:label "customerAcquisitionMethod" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:deliveryBlock a owl:DatatypeProperty ;
+  rdfs:label "deliveryBlock" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:deliveryNumber a owl:DatatypeProperty ;
+  rdfs:label "deliveryNumber" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:errorCode a owl:DatatypeProperty ;
+  rdfs:label "errorCode" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:errorDescriptionCode a owl:DatatypeProperty ;
+  rdfs:label "errorDescriptionCode" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:fulfillmentChannelCode a owl:DatatypeProperty ;
+  rdfs:label "fulfillmentChannelCode" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:grossRoyalty a owl:DatatypeProperty ;
+  rdfs:label "grossRoyalty" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:illegalSKU a owl:DatatypeProperty ;
+  rdfs:label "illegalSKU" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:includedInPOICalculationFlag a owl:DatatypeProperty ;
+  rdfs:label "includedInPOICalculationFlag" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:licenseType a owl:DatatypeProperty ;
+  rdfs:label "licenseType" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:localChannel a owl:DatatypeProperty ;
+  rdfs:label "localChannel" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:locationTied a owl:DatatypeProperty ;
+  rdfs:label "locationTied" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:margin a owl:DatatypeProperty ;
+  rdfs:label "margin" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:model a owl:DatatypeProperty ;
+  rdfs:label "model" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:netRoyalty a owl:DatatypeProperty ;
+  rdfs:label "netRoyalty" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:ofsStatus a owl:DatatypeProperty ;
+  rdfs:label "ofsStatus" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:operatingSystemType a owl:DatatypeProperty ;
+  rdfs:label "operatingSystemType" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:orderGrossWeight a owl:DatatypeProperty ;
+  rdfs:label "orderGrossWeight" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:orderLineType a owl:DatatypeProperty ;
+  rdfs:label "orderLineType" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:orderVolumetricWeight a owl:DatatypeProperty ;
+  rdfs:label "orderVolumetricWeight" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:paymentHoldFlag a owl:DatatypeProperty ;
+  rdfs:label "paymentHoldFlag" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:paymentHoldReleaseDate a owl:DatatypeProperty ;
+  rdfs:label "paymentHoldReleaseDate" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:problemPartNumbers a owl:DatatypeProperty ;
+  rdfs:label "problemPartNumbers" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:programNumber a owl:DatatypeProperty ;
+  rdfs:label "programNumber" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:purchaseType a owl:DatatypeProperty ;
+  rdfs:label "purchaseType" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:quantity a owl:DatatypeProperty ;
+  rdfs:label "quantity" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:reasonCode a owl:DatatypeProperty ;
+  rdfs:label "reasonCode" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:revenue a owl:DatatypeProperty ;
+  rdfs:label "revenue" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:royaltyCost a owl:DatatypeProperty ;
+  rdfs:label "royaltyCost" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:salesOrderParentLineItem a owl:DatatypeProperty ;
+  rdfs:label "salesOrderParentLineItem" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:softwareHardwareTransaction a owl:DatatypeProperty ;
+  rdfs:label "softwareHardwareTransaction" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:softwareType a owl:DatatypeProperty ;
+  rdfs:label "softwareType" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:specialPrograms1 a owl:DatatypeProperty ;
+  rdfs:label "specialPrograms1" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:specialPrograms2 a owl:DatatypeProperty ;
+  rdfs:label "specialPrograms2" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:staggeredFlag a owl:DatatypeProperty ;
+  rdfs:label "staggeredFlag" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:stopShipFlag a owl:DatatypeProperty ;
+  rdfs:label "stopShipFlag" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:systemFlag a owl:DatatypeProperty ;
+  rdfs:label "systemFlag" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:tieNumber a owl:DatatypeProperty ;
+  rdfs:label "tieNumber" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:touchScreenFlag a owl:DatatypeProperty ;
+  rdfs:label "touchScreenFlag" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:hasItem a owl:ObjectProperty ;
+  rdfs:label "hasItem" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range scm:Product .
+
+scm:hasSalesOrder a owl:ObjectProperty ;
+  rdfs:label "hasSalesOrder" ;
+  rdfs:domain scm:SalesOrderLineItem ;
+  rdfs:range scm:SalesOrder .
+
+scm:ShipingRoute a owl:Class ;
+  rdfs:label "ShipingRoute" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:additionalType a owl:DatatypeProperty ;
+  rdfs:label "additionalType" ;
+  rdfs:domain scm:ShipingRoute ;
+  rdfs:range xsd:string .
+
+scm:description a owl:DatatypeProperty ;
+  rdfs:label "description" ;
+  rdfs:domain scm:ShipingRoute ;
+  rdfs:range xsd:string .
+
+scm:destination a owl:DatatypeProperty ;
+  rdfs:label "destination" ;
+  rdfs:domain scm:ShipingRoute ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:ShipingRoute ;
+  rdfs:range xsd:string .
+
+scm:mileage a owl:DatatypeProperty ;
+  rdfs:label "mileage" ;
+  rdfs:domain scm:ShipingRoute ;
+  rdfs:range xsd:string .
+
+scm:numberOfStops a owl:DatatypeProperty ;
+  rdfs:label "numberOfStops" ;
+  rdfs:domain scm:ShipingRoute ;
+  rdfs:range xsd:string .
+
+scm:origin a owl:DatatypeProperty ;
+  rdfs:label "origin" ;
+  rdfs:domain scm:ShipingRoute ;
+  rdfs:range xsd:string .
+
+scm:Supplier a owl:Class ;
+  rdfs:label "Supplier" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:activationIndicator a owl:DatatypeProperty ;
+  rdfs:label "activationIndicator" ;
+  rdfs:domain scm:Supplier ;
+  rdfs:range xsd:string .
+
+scm:dbaName1 a owl:DatatypeProperty ;
+  rdfs:label "dbaName1" ;
+  rdfs:domain scm:Supplier ;
+  rdfs:range xsd:string .
+
+scm:dbaName2 a owl:DatatypeProperty ;
+  rdfs:label "dbaName2" ;
+  rdfs:domain scm:Supplier ;
+  rdfs:range xsd:string .
+
+scm:dbaName3 a owl:DatatypeProperty ;
+  rdfs:label "dbaName3" ;
+  rdfs:domain scm:Supplier ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:Supplier ;
+  rdfs:range xsd:string .
+
+scm:legalName a owl:DatatypeProperty ;
+  rdfs:label "legalName" ;
+  rdfs:domain scm:Supplier ;
+  rdfs:range xsd:string .
+
+scm:name a owl:DatatypeProperty ;
+  rdfs:label "name" ;
+  rdfs:domain scm:Supplier ;
+  rdfs:range xsd:string .
+
+scm:sabrixBypassFlag a owl:DatatypeProperty ;
+  rdfs:label "sabrixBypassFlag" ;
+  rdfs:domain scm:Supplier ;
+  rdfs:range xsd:string .
+
+scm:SupplierCommit a owl:Class ;
+  rdfs:label "SupplierCommit" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:additionalType a owl:DatatypeProperty ;
+  rdfs:label "additionalType" ;
+  rdfs:domain scm:SupplierCommit ;
+  rdfs:range xsd:string .
+
+scm:cfgConstrained a owl:DatatypeProperty ;
+  rdfs:label "cfgConstrained" ;
+  rdfs:domain scm:SupplierCommit ;
+  rdfs:range xsd:string .
+
+scm:commitMode a owl:DatatypeProperty ;
+  rdfs:label "commitMode" ;
+  rdfs:domain scm:SupplierCommit ;
+  rdfs:range xsd:string .
+
+scm:commitQuantity a owl:DatatypeProperty ;
+  rdfs:label "commitQuantity" ;
+  rdfs:domain scm:SupplierCommit ;
+  rdfs:range xsd:string .
+
+scm:commitsASN a owl:DatatypeProperty ;
+  rdfs:label "commitsASN" ;
+  rdfs:domain scm:SupplierCommit ;
+  rdfs:range xsd:string .
+
+scm:etaComments a owl:DatatypeProperty ;
+  rdfs:label "etaComments" ;
+  rdfs:domain scm:SupplierCommit ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:SupplierCommit ;
+  rdfs:range xsd:string .
+
+scm:snapshotDate a owl:DatatypeProperty ;
+  rdfs:label "snapshotDate" ;
+  rdfs:domain scm:SupplierCommit ;
+  rdfs:range xsd:string .
+
+scm:supplyInUnits a owl:DatatypeProperty ;
+  rdfs:label "supplyInUnits" ;
+  rdfs:domain scm:SupplierCommit ;
+  rdfs:range xsd:string .
+
+scm:supplyReturns a owl:DatatypeProperty ;
+  rdfs:label "supplyReturns" ;
+  rdfs:domain scm:SupplierCommit ;
+  rdfs:range xsd:string .
+
+scm:units a owl:DatatypeProperty ;
+  rdfs:label "units" ;
+  rdfs:domain scm:SupplierCommit ;
+  rdfs:range xsd:string .
+
+scm:belongsToFacility a owl:ObjectProperty ;
+  rdfs:label "belongsToFacility" ;
+  rdfs:domain scm:SupplierCommit ;
+  rdfs:range scm:Facility .
+
+scm:hasItem a owl:ObjectProperty ;
+  rdfs:label "hasItem" ;
+  rdfs:domain scm:SupplierCommit ;
+  rdfs:range scm:Product .
+
+scm:hasSupplier a owl:ObjectProperty ;
+  rdfs:label "hasSupplier" ;
+  rdfs:domain scm:SupplierCommit ;
+  rdfs:range scm:Supplier .
+
+scm:Vendor a owl:Class ;
+  rdfs:label "Vendor" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:Vendor ;
+  rdfs:range xsd:string .
+
+scm:WorkOrder a owl:Class ;
+  rdfs:label "WorkOrder" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:batchNumber a owl:DatatypeProperty ;
+  rdfs:label "batchNumber" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:cancelationDatabaseEnteredDate a owl:DatatypeProperty ;
+  rdfs:label "cancelationDatabaseEnteredDate" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:cancelationDescription a owl:DatatypeProperty ;
+  rdfs:label "cancelationDescription" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:comboBreakerID a owl:DatatypeProperty ;
+  rdfs:label "comboBreakerID" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:complexOrderFlag a owl:DatatypeProperty ;
+  rdfs:label "complexOrderFlag" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:currentStatusDate a owl:DatatypeProperty ;
+  rdfs:label "currentStatusDate" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:dellPurchaseOrderNumberForODM a owl:DatatypeProperty ;
+  rdfs:label "dellPurchaseOrderNumberForODM" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:email a owl:DatatypeProperty ;
+  rdfs:label "email" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:gating a owl:DatatypeProperty ;
+  rdfs:label "gating" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:holdsID a owl:DatatypeProperty ;
+  rdfs:label "holdsID" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:holdStatusRemovalDateTime a owl:DatatypeProperty ;
+  rdfs:label "holdStatusRemovalDateTime" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:lastDataEditDatebyODM a owl:DatatypeProperty ;
+  rdfs:label "lastDataEditDatebyODM" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:multiPackFlag a owl:DatatypeProperty ;
+  rdfs:label "multiPackFlag" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:odmOrderStatusSentDateTime a owl:DatatypeProperty ;
+  rdfs:label "odmOrderStatusSentDateTime" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:oracleTransportationManagementFlag a owl:DatatypeProperty ;
+  rdfs:label "oracleTransportationManagementFlag" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:orderCancelationFlag a owl:DatatypeProperty ;
+  rdfs:label "orderCancelationFlag" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:orderMergeCenterID a owl:DatatypeProperty ;
+  rdfs:label "orderMergeCenterID" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:orderStatusDescription a owl:DatatypeProperty ;
+  rdfs:label "orderStatusDescription" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:otmOrderMCID a owl:DatatypeProperty ;
+  rdfs:label "otmOrderMCID" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:preventativeMaintenanceEndDate a owl:DatatypeProperty ;
+  rdfs:label "preventativeMaintenanceEndDate" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:preventativeMaintenanceStartDate a owl:DatatypeProperty ;
+  rdfs:label "preventativeMaintenanceStartDate" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:productionOrderAcknowledgedDateTime a owl:DatatypeProperty ;
+  rdfs:label "productionOrderAcknowledgedDateTime" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:productionOrderReceivedDateTime a owl:DatatypeProperty ;
+  rdfs:label "productionOrderReceivedDateTime" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:requestedBy a owl:DatatypeProperty ;
+  rdfs:label "requestedBy" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:shipmentID a owl:DatatypeProperty ;
+  rdfs:label "shipmentID" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:typeOfHold a owl:DatatypeProperty ;
+  rdfs:label "typeOfHold" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:unitsImpactedByEngineeringHolds a owl:DatatypeProperty ;
+  rdfs:label "unitsImpactedByEngineeringHolds" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:workDescription a owl:DatatypeProperty ;
+  rdfs:label "workDescription" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:workOrderCreationDateTime a owl:DatatypeProperty ;
+  rdfs:label "workOrderCreationDateTime" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:workOrderQuantity a owl:DatatypeProperty ;
+  rdfs:label "workOrderQuantity" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:workOrderStatusType a owl:DatatypeProperty ;
+  rdfs:label "workOrderStatusType" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:workOrderType a owl:DatatypeProperty ;
+  rdfs:label "workOrderType" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:workTitle a owl:DatatypeProperty ;
+  rdfs:label "workTitle" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range xsd:string .
+
+scm:hasActualBuildFacility a owl:ObjectProperty ;
+  rdfs:label "hasActualBuildFacility" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range scm:Facility .
+
+scm:hasSalesOrderLineItem a owl:ObjectProperty ;
+  rdfs:label "hasSalesOrderLineItem" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range scm:SalesOrderLineItem .
+
+scm:hasWorkSchedule a owl:ObjectProperty ;
+  rdfs:label "hasWorkSchedule" ;
+  rdfs:domain scm:WorkOrder ;
+  rdfs:range scm:WorkSchedule .
+
+scm:WorkOrderLineItem a owl:Class ;
+  rdfs:label "WorkOrderLineItem" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:burnRackType a owl:DatatypeProperty ;
+  rdfs:label "burnRackType" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:cleanOrderFlag a owl:DatatypeProperty ;
+  rdfs:label "cleanOrderFlag" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:Comments a owl:DatatypeProperty ;
+  rdfs:label "Comments" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:estimatedMinutes a owl:DatatypeProperty ;
+  rdfs:label "estimatedMinutes" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:factoryAndSupplierQualityID a owl:DatatypeProperty ;
+  rdfs:label "factoryAndSupplierQualityID" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:fulfillmentServices a owl:DatatypeProperty ;
+  rdfs:label "fulfillmentServices" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:issuedQuantity a owl:DatatypeProperty ;
+  rdfs:label "issuedQuantity" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:issueReasonCode a owl:DatatypeProperty ;
+  rdfs:label "issueReasonCode" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:orderProcessOwner a owl:DatatypeProperty ;
+  rdfs:label "orderProcessOwner" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:partShortageTypeDesignator a owl:DatatypeProperty ;
+  rdfs:label "partShortageTypeDesignator" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:performedBy a owl:DatatypeProperty ;
+  rdfs:label "performedBy" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:ppid a owl:DatatypeProperty ;
+  rdfs:label "ppid" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:serialNumber a owl:DatatypeProperty ;
+  rdfs:label "serialNumber" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:serviceTag a owl:DatatypeProperty ;
+  rdfs:label "serviceTag" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:spamQuantity a owl:DatatypeProperty ;
+  rdfs:label "spamQuantity" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:totalPartQuantityRequiredForWorkOrder a owl:DatatypeProperty ;
+  rdfs:label "totalPartQuantityRequiredForWorkOrder" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:totalPartShortageQuantityForWorkOrder a owl:DatatypeProperty ;
+  rdfs:label "totalPartShortageQuantityForWorkOrder" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:typeOfHold a owl:DatatypeProperty ;
+  rdfs:label "typeOfHold" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:uncleanOrderFlag a owl:DatatypeProperty ;
+  rdfs:label "uncleanOrderFlag" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range xsd:string .
+
+scm:belongsToWorkOrder a owl:ObjectProperty ;
+  rdfs:label "belongsToWorkOrder" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range scm:WorkOrder .
+
+scm:hasBOM a owl:ObjectProperty ;
+  rdfs:label "hasBOM" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range scm:BillOfMaterialHeader .
+
+scm:hasItem a owl:ObjectProperty ;
+  rdfs:label "hasItem" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range scm:Product .
+
+scm:hasProduct a owl:ObjectProperty ;
+  rdfs:label "hasProduct" ;
+  rdfs:domain scm:WorkOrderLineItem ;
+  rdfs:range scm:MaterialProduct .
+
+scm:WorkOrderRouting a owl:Class ;
+  rdfs:label "WorkOrderRouting" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:activityEndDateTime a owl:DatatypeProperty ;
+  rdfs:label "activityEndDateTime" ;
+  rdfs:domain scm:WorkOrderRouting ;
+  rdfs:range xsd:string .
+
+scm:activityLocationFrom a owl:DatatypeProperty ;
+  rdfs:label "activityLocationFrom" ;
+  rdfs:domain scm:WorkOrderRouting ;
+  rdfs:range xsd:string .
+
+scm:activityLocationTo a owl:DatatypeProperty ;
+  rdfs:label "activityLocationTo" ;
+  rdfs:domain scm:WorkOrderRouting ;
+  rdfs:range xsd:string .
+
+scm:activityStartDateTime a owl:DatatypeProperty ;
+  rdfs:label "activityStartDateTime" ;
+  rdfs:domain scm:WorkOrderRouting ;
+  rdfs:range xsd:string .
+
+scm:identifier a owl:DatatypeProperty ;
+  rdfs:label "identifier" ;
+  rdfs:domain scm:WorkOrderRouting ;
+  rdfs:range xsd:string .
+
+scm:manufacturingActivitySubprocess a owl:DatatypeProperty ;
+  rdfs:label "manufacturingActivitySubprocess" ;
+  rdfs:domain scm:WorkOrderRouting ;
+  rdfs:range xsd:string .
+
+scm:manufacturingLineID a owl:DatatypeProperty ;
+  rdfs:label "manufacturingLineID" ;
+  rdfs:domain scm:WorkOrderRouting ;
+  rdfs:range xsd:string .
+
+scm:productionWorkstationName a owl:DatatypeProperty ;
+  rdfs:label "productionWorkstationName" ;
+  rdfs:domain scm:WorkOrderRouting ;
+  rdfs:range xsd:string .
+
+scm:serviceTag a owl:DatatypeProperty ;
+  rdfs:label "serviceTag" ;
+  rdfs:domain scm:WorkOrderRouting ;
+  rdfs:range xsd:string .
+
+scm:shipmentLineItemID a owl:DatatypeProperty ;
+  rdfs:label "shipmentLineItemID" ;
+  rdfs:domain scm:WorkOrderRouting ;
+  rdfs:range xsd:string .
+
+scm:hasWorkOrderLineItem a owl:ObjectProperty ;
+  rdfs:label "hasWorkOrderLineItem" ;
+  rdfs:domain scm:WorkOrderRouting ;
+  rdfs:range scm:WorkOrderLineItem .
+
+scm:WorkSchedule a owl:Class ;
+  rdfs:label "WorkSchedule" ;
+  <tag:stardog:designer:colorId> "sd-qb-teal" .
+
+scm:EndingTime a owl:DatatypeProperty ;
+  rdfs:label "EndingTime" ;
+  rdfs:domain scm:WorkSchedule ;
+  rdfs:range xsd:string .
+
+scm:PlantId a owl:DatatypeProperty ;
+  rdfs:label "PlantId" ;
+  rdfs:domain scm:WorkSchedule ;
+  rdfs:range xsd:string .
+
+scm:ScheduleProperty a owl:DatatypeProperty ;
+  rdfs:label "ScheduleProperty" ;
+  rdfs:domain scm:WorkSchedule ;
+  rdfs:range xsd:string .
+
+scm:ShiftId a owl:DatatypeProperty ;
+  rdfs:label "ShiftId" ;
+  rdfs:domain scm:WorkSchedule ;
+  rdfs:range xsd:string .
+
+scm:StartingTime a owl:DatatypeProperty ;
+  rdfs:label "StartingTime" ;
+  rdfs:domain scm:WorkSchedule ;
+  rdfs:range xsd:string .
+
+scm:UI_Editable a owl:DatatypeProperty ;
+  rdfs:label "UI_Editable" ;
+  rdfs:domain scm:WorkSchedule ;
+  rdfs:range xsd:string .

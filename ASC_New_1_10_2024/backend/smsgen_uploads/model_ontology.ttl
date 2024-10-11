@@ -1,0 +1,167 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix : <http://www.example.com/laptop#> .
+
+:Product a owl:Class ;
+    rdfs:comment "A class representing the product in the laptop manufacturing company" ;
+    rdfs:label "Product" .
+
+:ProductID a owl:DatatypeProperty ;
+    rdfs:domain :Product ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The unique identifier of the product" ;
+    rdfs:label "Product ID" .
+
+:schemaIdentifier a owl:DatatypeProperty ;
+    rdfs:domain :Product ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The schema identifier of the product" ;
+    rdfs:label "Schema Identifier" .
+
+:ProductNumber a owl:DatatypeProperty ;
+    rdfs:domain :Product ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The product number" ;
+    rdfs:label "Product Number" .
+
+:Portfolio a owl:DatatypeProperty ;
+    rdfs:domain :Product ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The portfolio of the product" ;
+    rdfs:label "Portfolio" .
+
+:Cost a owl:DatatypeProperty ;
+    rdfs:domain :Product ;
+    rdfs:range xsd:float ;
+    rdfs:comment "The cost of the product" ;
+    rdfs:label "Cost" .
+
+:BaseCode a owl:DatatypeProperty ;
+    rdfs:domain :Product ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The base code of the product" ;
+    rdfs:label "Base Code" .
+
+:BaseDescription a owl:DatatypeProperty ;
+    rdfs:domain :Product ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The short description of the product" ;
+    rdfs:label "Base Description" .
+
+:LongDescription a owl:DatatypeProperty ;
+    rdfs:domain :Product ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The long description of the product" ;
+    rdfs:label "Long Description" .
+
+:Item a owl:Class ;
+    rdfs:comment "A class representing the item in the laptop manufacturing company" ;
+    rdfs:label "Item" .
+
+:ItemID a owl:DatatypeProperty ;
+    rdfs:domain :Item ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The unique identifier of the item" ;
+    rdfs:label "Item ID" .
+
+:ItemDescription a owl:DatatypeProperty ;
+    rdfs:domain :Item ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The description of the item" ;
+    rdfs:label "Item Description" .
+
+:ItemType a owl:DatatypeProperty ;
+    rdfs:domain :Item ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The type of the item" ;
+    rdfs:label "Item Type" .
+
+:ItemLifecycleStatus a owl:DatatypeProperty ;
+    rdfs:domain :Item ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The lifecycle status of the item" ;
+    rdfs:label "Item Lifecycle Status" .
+
+:BaseUOM a owl:DatatypeProperty ;
+    rdfs:domain :Item ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The base unit of measure of the item" ;
+    rdfs:label "Base UOM" .
+
+:ProjectPlatformAffected a owl:DatatypeProperty ;
+    rdfs:domain :Item ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The project platform affected by the item" ;
+    rdfs:label "Project Platform Affected" .
+
+:CrossSellOrDesignType a owl:DatatypeProperty ;
+    rdfs:domain :Item ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The cross-sell or design type of the item" ;
+    rdfs:label "Cross-sell or Design Type" .
+
+:ItemRevision a owl:DatatypeProperty ;
+    rdfs:domain :Item ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The revision of the item" ;
+    rdfs:label "Item Revision" .
+
+:FactoryCapacity a owl:Class ;
+    rdfs:comment "A class representing the factory capacity in the laptop manufacturing company" ;
+    rdfs:label "Factory Capacity" .
+
+:FactoryCapacityID a owl:DatatypeProperty ;
+    rdfs:domain :FactoryCapacity ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The unique identifier of the factory capacity" ;
+    rdfs:label "Factory Capacity ID" .
+
+:FacilityID a owl:DatatypeProperty ;
+    rdfs:domain :FactoryCapacity ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The facility identifier" ;
+    rdfs:label "Facility ID" .
+
+:ProductID a owl:DatatypeProperty ;
+    rdfs:domain :FactoryCapacity ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The product identifier" ;
+    rdfs:label "Product ID" .
+
+:ItemID a owl:DatatypeProperty ;
+    rdfs:domain :FactoryCapacity ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The item identifier" ;
+    rdfs:label "Item ID" .
+
+:EquipmentID a owl:DatatypeProperty ;
+    rdfs:domain :FactoryCapacity ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The equipment identifier" ;
+    rdfs:label "Equipment ID" .
+
+:AvailableLineForPilotOrders a owl:DatatypeProperty ;
+    rdfs:domain :FactoryCapacity ;
+    rdfs:range xsd:integer ;
+    rdfs:comment "The available line for pilot orders" ;
+    rdfs:label "Available Line for Pilot Orders" .
+
+:AvailableSupplierCapacity a owl:DatatypeProperty ;
+    rdfs:domain :FactoryCapacity ;
+    rdfs:range xsd:integer ;
+    rdfs:comment "The available supplier capacity" ;
+    rdfs:label "Available Supplier Capacity" .
+
+:CapacityConstraintsLevel a owl:DatatypeProperty ;
+    rdfs:domain :FactoryCapacity ;
+    rdfs:range xsd:string ;
+    rdfs:comment "The capacity constraints level" ;
+    rdfs:label "Capacity Constraints Level" .
+
+:Product rdfs:subClassOf :Item ;
+    rdfs:comment "Every product is an item" .
+
+:FactoryCapacity rdfs:subClassOf :Product ;
+    rdfs:comment "Every factory capacity is related to a product" .

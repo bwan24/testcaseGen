@@ -1,0 +1,41 @@
+.typing-bubble-container {
+    height: 20px;
+    padding-top: 30px;
+    margin-left: 10px;
+  }
+  
+  .typing-bubble {
+    display: inline-block;
+    position: relative;
+    width: 80px;
+    height: 40px;
+  }
+  
+  .dot {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: #0056b3;
+    border-radius: 50%;
+    animation: dot-animation 1s infinite ease-in-out;
+  }
+  
+  .dot:nth-child(2) {
+    left: 20px;
+    animation-delay: 0.2s;
+  }
+  
+  .dot:nth-child(3) {
+    left: 40px;
+    animation-delay: 0.4s;
+  }
+  
+  @keyframes dot-animation {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+  

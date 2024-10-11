@@ -1,0 +1,10 @@
+flask
+pandas
+openpyxl
+flask-cors
+werkzeug
+openai==0.28.1
+pystardog
+langchain
+langchain-community
+rdflib

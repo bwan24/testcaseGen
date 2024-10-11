@@ -1,0 +1,22 @@
+﻿Metric,Value,CurrentSimulationTime,ExecutionId
+P1 Avg Time To Produce 1 FG (h),2.3606,23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+P2 Avg Time To Produce 1 FG (h),2.2885,23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+P3 Avg Time To Produce 1 FG (h),2.2260,23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+P1 Total FG Produced,218.0000,23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+P2 Total FG Produced,219.0000,23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+P3  Total FG Produced,266.0000,23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+P1 Total Working Hours (h),9.0000,23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+P2 Total Working Hours (h),9.0000,23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+P3 Total Working Hours (h),9.0000,23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+Utilisation P1 (%),100.0000,23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+Utilisation P2 (%),100.0000,23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+Utilisation P3 (%),100.0000,23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+Total Labor Cost  P1 ($),"1,008.0000",23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+Total Labor Cost  P2 ($),"1,440.0000",23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+Total Labor Cost  P3 ($),"2,016.0000",23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+P1 Total Raw Material Cost ($),"38,150.0000",23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+P2 Total Raw Material Cost ($),"38,325.0000",23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+P3 Total Raw Material Cost ($),"46,550.0000",23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+P1 Capex ($/year),"100,000.0000",23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+P2 Capex ($/year),"200,000.0000",23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e
+P3 Capex ($/year),"300,000.0000",23/04/2024 0:00:00,29f5f035-24ff-4edc-bf89-5f0ff6cb807e

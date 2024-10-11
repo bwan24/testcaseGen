@@ -1,0 +1,22 @@
+Metric,Value,CurrentSimulationTime,ExecutionId
+P1 Avg Time To Produce 1 FG (h),2.37298529513357,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+P2 Avg Time To Produce 1 FG (h),2.25485822977652,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+P3 Avg Time To Produce 1 FG (h),2.24167038683542,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+P1 Total FG Produced,216,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+P2 Total FG Produced,219,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+P3  Total FG Produced,268,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+P1 Total Working Hours (h),9,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+P2 Total Working Hours (h),9,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+P3 Total Working Hours (h),9,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+Utilisation P1 (%),100,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+Utilisation P2 (%),100,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+Utilisation P3 (%),100,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+Total Labor Cost  P1 ($),1008,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+Total Labor Cost  P2 ($),1440,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+Total Labor Cost  P3 ($),2016,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+P1 Total Raw Material Cost ($),37800,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+P2 Total Raw Material Cost ($),38325,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+P3 Total Raw Material Cost ($),46900,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+P1 Capex ($/year),100000,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+P2 Capex ($/year),200000,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e
+P3 Capex ($/year),300000,04/23/2024 00:00:00,ed2861f7-827c-4d57-8478-18ba5ecbed9e

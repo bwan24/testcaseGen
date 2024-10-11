@@ -1,0 +1,220 @@
+[
+    {
+        "class": "BillOfMaterialDetail",
+        "relationships": {
+            "hasBOMHeader": "BillOfMaterialHeader"
+        }
+    },
+    {
+        "class": "BillOfMaterialHeader",
+        "relationships": {
+            "belongsToFacility": "Facility",
+            "hasItem": "Product",
+            "restrictedByFacility": "Facility"
+        }
+    },
+    {
+        "class": "BusinessUnit",
+        "relationships": {}
+    },
+    {
+        "class": "Carrier",
+        "relationships": {
+            "hasTransportationCost": "TransportationCost",
+            "hasVendor": "Vendor"
+        }
+    },
+    {
+        "class": "Customer",
+        "relationships": {}
+    },
+    {
+        "class": "Equipment",
+        "relationships": {
+            "belongsToFacility": "Facility",
+            "hasProcessingTimesAndResources": "ProcessingTimesAndResources"
+        }
+    },
+    {
+        "class": "EquipmentCapacityPlanning",
+        "relationships": {
+            "belongsToFacility": "Facility",
+            "hasEquipment": "Equipment",
+            "hasFactoryCapacity": "FactoryCapacity"
+        }
+    },
+    {
+        "class": "Facility",
+        "relationships": {
+            "hasSupplier": "Supplier"
+        }
+    },
+    {
+        "class": "FactoryCapacity",
+        "relationships": {
+            "belongsToFacility": "Facility",
+            "hasEquipment": "Equipment",
+            "hasItem": "Product",
+            "hasProduct": "MaterialProduct"
+        }
+    },
+    {
+        "class": "IndustrialInventory",
+        "relationships": {
+            "belongsToFacility": "Facility"
+        }
+    },
+    {
+        "class": "Invoice",
+        "relationships": {
+            "hasBusinessUnit": "BusinessUnit",
+            "hasPurchaseOrder": "PurchaseOrder",
+            "hasSalesOrder": "SalesOrder",
+            "hasSupplier": "Supplier"
+        }
+    },
+    {
+        "class": "LabourHours",
+        "relationships": {
+            "belongsToFacility": "Facility",
+            "hasProduct": "MaterialProduct",
+            "hasWorkOrderRouting": "WorkOrderRouting"
+        }
+    },
+    {
+        "class": "LeadTime",
+        "relationships": {
+            "belongsToFacility": "Facility",
+            "hasBillOfMaterialLineItem": "BillOfMaterialDetail",
+            "hasItem": "Product",
+            "hasSalesOrderLineItem": "SalesOrderLineItem",
+            "hasWorkOrderLineItem": "WorkOrderLineItem"
+        }
+    },
+    {
+        "class": "LogisticsCycleTime",
+        "relationships": {
+            "belongsToFacility": "Facility",
+            "hasBillOfMaterialLineItem": "BillOfMaterialDetail",
+            "hasCustomer": "Customer",
+            "hasItem": "Product",
+            "hasProduct": "MaterialProduct",
+            "hasSalesOrderLineItem": "SalesOrderLineItem",
+            "hasWorkOrder": "WorkOrder",
+            "hasWorkOrderLineItem": "WorkOrderLineItem"
+        }
+    },
+    {
+        "class": "MaterialProduct",
+        "relationships": {}
+    },
+    {
+        "class": "Organization",
+        "relationships": {}
+    },
+    {
+        "class": "PartBacklog",
+        "relationships": {
+            "belongsToFacility": "Facility",
+            "hasBusinessUnit": "BusinessUnit",
+            "hasCustomer": "Customer",
+            "hasItem": "Product",
+            "hasSalesOrderLineItem": "SalesOrderLineItem"
+        }
+    },
+    {
+        "class": "ProcessingTimesAndResources",
+        "relationships": {
+            "hasWorkSchedule": "WorkSchedule"
+        }
+    },
+    {
+        "class": "ProdOrder",
+        "relationships": {
+            "belongsToFacility": "Facility",
+            "hasSalesOrder": "SalesOrder"
+        }
+    },
+    {
+        "class": "Product",
+        "relationships": {
+            "manufacturer": "Organization"
+        }
+    },
+    {
+        "class": "PurchaseOrder",
+        "relationships": {
+            "belongsToFacility": "Facility",
+            "hasSupplier": "Supplier"
+        }
+    },
+    {
+        "class": "SalesOrder",
+        "relationships": {
+            "billTo": "Customer",
+            "endUser": "Customer",
+            "hasBusinessUnit": "BusinessUnit",
+            "installAt": "Customer",
+            "shipTo": "Customer",
+            "soldTo": "Customer"
+        }
+    },
+    {
+        "class": "SalesOrderLineItem",
+        "relationships": {
+            "hasItem": "Product",
+            "hasSalesOrder": "SalesOrder"
+        }
+    },
+    {
+        "class": "ShipingRoute",
+        "relationships": {}
+    },
+    {
+        "class": "Supplier",
+        "relationships": {}
+    },
+    {
+        "class": "SupplierCommit",
+        "relationships": {
+            "belongsToFacility": "Facility",
+            "hasItem": "Product",
+            "hasSupplier": "Supplier"
+        }
+    },
+    {
+        "class": "TransportationCost",
+        "relationships": {}
+    },
+    {
+        "class": "Vendor",
+        "relationships": {}
+    },
+    {
+        "class": "WorkOrder",
+        "relationships": {
+            "hasActualBuildFacility": "Facility",
+            "hasSalesOrderLineItem": "SalesOrderLineItem",
+            "hasWorkSchedule": "WorkSchedule"
+        }
+    },
+    {
+        "class": "WorkOrderLineItem",
+        "relationships": {
+            "belongsToWorkOrder": "WorkOrder",
+            "hasBOM": "BillOfMaterialHeader",
+            "hasItem": "Product",
+            "hasProduct": "MaterialProduct"
+        }
+    },
+    {
+        "class": "WorkOrderRouting",
+        "relationships": {
+            "hasWorkOrderLineItem": "WorkOrderLineItem"
+        }
+    },
+    {
+        "class": "WorkSchedule",
+        "relationships": {}
+    }
+]

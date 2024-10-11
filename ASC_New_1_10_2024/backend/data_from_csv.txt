@@ -1,0 +1,22 @@
+The 'classes' list would look like this:
+
+classes = ['Product', 'Item', 'FactoryCapacity', 'Facility', 'Inventory', 'PartBacklog', 'SalesOrder', 'SalesOrderLineItem', 'WorkOrder', 'WorkOrderLineItem', 'WorkOrderRouting', 'Equipment', 'EquipmentCapacityPlanning', 'LaborHours']
+
+The 'properties' list would look like this:
+
+properties = [
+['ProductID', 'ProductNumber', 'Portfolio', 'Cost', 'BaseCode', 'BaseDescription(ShortDescription)', 'LongDescription', 'CombinedHierarchyCode', 'CombinedHierarchyDescription', 'ChasisCode'],
+['ItemID', 'ItemNumber', 'ItemDescription', 'ItemType', 'ItemLifecycleStatus', 'BaseUOM', 'GSM', 'ProjectPlatformAffected', 'CrossSellOrDesignType', 'ItemRevision'],
+['FactoryCapacityID', 'FacilityID', 'ProductID', 'ItemID', 'EquipmentID', 'AvailableLineForPilotOrders', 'AvailableSupplierCapacity', 'Capacityconstraintslevel', 'CapacityExpansionLeadTime', 'CapacityPerHourPerSetOfTooling'],
+['FacilityID', 'FacilityName', 'FacilityCode', 'Type', 'FacilityLegalEntity', 'SupplierOrganization', 'FacilityStatus', 'Category', 'Ownership', 'OwnershipType'],
+['ItemID/ProductID', 'FacilityID(StorageLocation)', 'TotalInventoryQuantity(inUnits)', 'VOI(VendorOwnedInventory)/DOI(DellOwnedInventory)', 'InventoryStatus', 'SnapshotDate', 'StrategicInventoryFlag(Y/N)', 'ServiceTag/PSNT/SerialNumber/PPID', 'New/LikeNewFlag', 'InventoryType'],
+['PartBacklogID', 'FacilityID', 'ItemID', 'SalesOrderLineItemID', 'Backlog(inUnits)', 'BacklogStatus', 'ConsumptionStatus', 'FamilyParentPart', 'FDDDate', 'HoldFlag'],
+['SalesOrderNumber', 'CustomerNumber(BillTo)', 'CustomerNumber(SoldTo)', 'CustomerNumber(ShipTo)', 'CustomerNumber(InstallAt)', 'CustomerNumber(EndUser)', 'SalesRegion', 'BusinessUnit(BU)ID', 'BusinessUnitDescription', 'CFIFlag'],
+['SalesOrderlineItemID', 'SalesOrderNumber', 'TieNumber', 'SalesOrderParentLineItemID', 'OrderLineType(Revenue/NonRevenueFlag)', 'ReasonCode', 'SystemFlag', 'Revenue', 'Margin', 'Model'],
+['WorkOrderID', 'ActualBuildFacilityID', 'SalesOrderLineItemID', 'HoldsID', 'ShipmentID', 'OrderCancellationFlag', 'Multi-PackFlag', 'DellPurchaseOrderNumberforODM', 'BatchNumber', 'ComplexOrderFlag'],
+['WorkOrderLineItemID', 'WorkOrderID', 'BOMID', 'ItemID', 'ProductID', 'Factory&SupplierQualityID', 'ServiceTag(L-Dell)/PSNT-SN(L-EMC)', 'FulfillmentServices/Activities', 'Clean/UncleanOrderFlag', 'TotalPartQuantityRequiredforWorkOrder'],
+['WorkOrderRoutingID', 'WorkOrderLineItemID', 'ServiceTag(L-Dell)/PSNT-SN(L-EMC)', 'ShipmentLineItemID', 'ManufacturingLineID', 'Activity/LocationFrom', 'Activity/LocationTo', 'ActivityStartDateandTime', 'ActivityEndDateandTime', 'ManufacturingActivitySub-Process'],
+['EquipmentID', 'FacilityID', 'EquipmentName', 'EquipmentDescription', 'AssetNumber', 'EquipmentCategory', 'EquipmentType', 'EquipmentStatus', '', ''],
+['PlanningID', 'EquipmentID', 'FacilityID', 'MinUnitsProduced', 'MaxUnitsProduced', 'MinimumUtilization(%)', 'MaximumUtilization(%)', 'EquipmentCapacityPlanning', 'ValidFrom', 'EquipmentCapacityPlanning'],
+['LaborHoursID', 'FacilityID', 'WorkOrderRoutingID', 'ProductID', 'Headcount', 'TemporaryHeadcount', 'TotalWorkingHours', 'RemovedWorkingHours', 'OperatorGroup/Team', 'ManufacturingLine']
+]

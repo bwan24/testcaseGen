@@ -1,0 +1,64 @@
+ttl
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix : <http://www.example.org/laptop-manufacturing#> .
+
+# Object Properties
+:hasProduct a owl:ObjectProperty ;
+  rdfs:label "hasProduct" ;
+  rdfs:domain :FactoryCapacity ;
+  rdfs:range :Product ;
+.
+
+:hasItem a owl:ObjectProperty ;
+  rdfs:label "hasItem" ;
+  rdfs:domain :Product ;
+  rdfs:range :Item ;
+.
+
+# Product Class
+:Product a owl:Class ;
+  rdfs:label "Product" ;
+  rdfs:comment "A product in the laptop manufacturing process" ;
+.
+
+# Product Properties
+:ProductID a owl:DatatypeProperty ;
+  rdfs:label "ProductID" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+# Continue with the rest of the classes and properties in a similar manner
+
+# Item Class
+:Item a owl:Class ;
+  rdfs:label "Item" ;
+  rdfs:comment "An item in the laptop manufacturing process" ;
+.
+
+# Item Properties
+:ItemID a owl:DatatypeProperty ;
+  rdfs:label "ItemID" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+# Continue with the rest of the classes and properties in a similar manner
+
+# FactoryCapacity Class
+:FactoryCapacity a owl:Class ;
+  rdfs:label "FactoryCapacity" ;
+  rdfs:comment "A factory's capacity in the laptop manufacturing process" ;
+.
+
+# FactoryCapacity Properties
+:ProductID a owl:DatatypeProperty ;
+  rdfs:label "ProductID" ;
+  rdfs:domain :FactoryCapacity ;
+  rdfs:range xsd:string ;
+.
+
+# Continue with the rest of the classes and properties in a similar manner

@@ -1,0 +1,4 @@
+Class,Property1,Property2,Property3,Property4,Property5,Property6,Property7,Property8
+Product,Product ID,schema identifier,Product Number,Portfolio,Cost,Base Code,Base Description (Short Description),Long Description
+Item,Item ID,Item Description,Item Type,Item Lifecycle Status,Base UOM,Project Platform Affected,Cross-sell or Design Type,Item Revision
+Factory Capacity,Factory Capacity ID,Facility ID,Product ID,Item ID,Equipment ID,Available line for pilot orders,Available Supplier Capacity,Capacity constraints level

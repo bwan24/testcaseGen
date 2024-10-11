@@ -1,0 +1,57 @@
+# Frontend
+
+## Code Overview
+- views
+    - Chatbot (frontend for a chatbot specific app which can be viewed at [http://localhost:3000/chatbot](http://localhost:3000/chatbot))
+
+        - **Chatbot.js:** chatbot view where users can ask questions and receive answers based on a selected category
+        - **Login.js:** login screen
+    - EnhanceSystem
+        - **EnhanceSystem.js:** overall enhance system page, populates the display of each system change option through a tab view
+        - **DataLoadMap.js:** handles the uploading of the ontology and data files and sends them to the API to receive a new data mapping file
+        - **DataLoadStardog.js:** hanldes the uploading of the data, data mapping, and optional ontology files and sends them to the API to update the Stardog knowledge graph
+        - **OntologyDesign.js:** handles the uploading of the baseline ontology and data model files and sends them to the API to receive a new ontology file
+    - Main
+        - **ImpactFiles:** json objects updated by the API and used to populate the impact and recommendation agent content on the main screen
+        - KPISection:
+            - **KPIModal.js:** Modal when a KPI is clicked on to display additional details
+            - **OverviewKPI.js:** KPI Summary view at the bottom of the main page
+        - **AINotifications.js:** AI Notifications section at the top of the main page
+        - **AnimatedAgentDisplay:** animates the display (typing bubble) of the impact and recommendation agent when the notification banner is clicked
+        - **Chatbot.js:** chatbot pop up at the bottom right corner, handles user input and receives a response back from the API
+        - **ChatBotFotter.js:** floating chatbot icon at the bottom right corner 
+        - **Delayed.js:** delays the display of text for the impact and recommendation agent to mimic the typing bubble animation
+        - **Overview.js:** overall main page, populates the display of each section (notification, KPI summary, chatbot)
+        - **RegularAgentDisplay:** displays the impact and recommendation agent without the animation
+        - **SqlCodeDisplay.js:** formats SPARQL code to display in app
+    -WhatIfScenarios
+        - Ftes
+            - **Baseline:** baseline files for model
+            - **Output:** output files when model is ran
+            - **Scenario:** updated files for the model based on user input in the app
+            - **Ftes.js:** displays Ftes what-if scenario input and output page
+            - **FTEsParamInput.js:** handles user changes to the model parameters and sends them to the API to run the model
+        - ProductionRouting
+            - **Baseline:** baseline files for model
+            - **Output:** output files when model is ran
+            - **Scenario:** updated files for the model based on user input in the app
+            - **ProductionRouting.js:** display transport model input page, handles user changes to the model parameters and sends them to the API to run the model
+            -**ProductionRoutingOutput.js:** displays the output received from the API after the model is ran
+        - Replenishment
+            - **Baseline:** baseline files for model
+            - **Output:** output files when model is ran
+            - **Replenishment.js:** displays replenishment what-if scenario input and output page
+        - SupplierPrioritization
+            - **Baseline:** baseline files for model
+            - **Output:** output files when model is ran
+            - **SupplierPrioritization.js:** displays supplier prioritization what-if scenario input and output page
+        - **WhatIfs.js:** displays the what-if scenarios available to run 
+    - **AppBarHeader.js:** an app bar with a drawer that lets users navigate between the main, what-if scenarios, and enhance system pages
+- **App.js:** sets up the react-router routes
+- **AppRoutes.js:** detailed route info for the AppBarHeader to handle navigation throughout the app
+- **Constants.js:** constant values used throughout the app (e.g. hex value of colors)
+- **Data.js:** temporary file that contains data constants that will eventually be replaced by calls to the backend API
+- **index.js:** where the app is rendered
+- **StyledDataGrid:** MUI table properties
+- **.env:** environment variable(s), which include:
+    - REACT_APP_API_URL=http://127.0.0.1:5000

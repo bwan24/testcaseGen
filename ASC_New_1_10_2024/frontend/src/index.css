@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  font-family: 'Roboto';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* background-color: ##EFEFF0; */
+  /* background-color: #8B939C; */
+  background-color: #e3e5e8;
+}
+
+code {
+  font-family: 'Roboto';
+}

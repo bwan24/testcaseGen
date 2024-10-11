@@ -1,0 +1,161 @@
+@prefix ns1: <tag:stardog:designer:> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> a "http://www.w3.org/2002/07/owl#Class" ;
+    rdfs:label "FactoryCapacity" ;
+    ns1:colorId "sd-qb-light-orange" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/additionalType> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/availableLineForPilotOrders> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/availableSupplierCapacity> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/belongsToFacility> a "http://www.w3.org/2002/07/owl#ObjectProperty" ;
+    rdfs:label "belongsToFacility" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/BillOfMaterialHeader",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Equipment",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/IndustrialInventory",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/LabourHours",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/LeadTime",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/LogisticsCycleTime",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/PartBacklog",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProdOrder",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/PurchaseOrder",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/SupplierCommit" ;
+    rdfs:range "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Facility" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/capacityConstraintsLevel> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/capacityExpansionLeadTime> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/capacityPerHourPerSetOfTooling> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/consumerSupplierCapacity> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/createdBy> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/createdDateAndTime> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/engineerID> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/estimatedToolingEOLDate> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/factoryType> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/flexibilityFlagging> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/hasEquipment> a "http://www.w3.org/2002/07/owl#ObjectProperty" ;
+    rdfs:label "hasEquipment" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" ;
+    rdfs:range "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Equipment" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/hasFactoryCapacity> a "http://www.w3.org/2002/07/owl#ObjectProperty" ;
+    rdfs:label "hasFactoryCapacity" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning" ;
+    rdfs:range "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/hasItem> a "http://www.w3.org/2002/07/owl#ObjectProperty" ;
+    rdfs:label "hasItem" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/BillOfMaterialHeader",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/LeadTime",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/LogisticsCycleTime",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/PartBacklog",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/SalesOrderLineItem",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/SupplierCommit",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/WorkOrderLineItem" ;
+    rdfs:range "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Product" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/hasProduct> a "http://www.w3.org/2002/07/owl#ObjectProperty" ;
+    rdfs:label "hasProduct" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/LabourHours",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/LogisticsCycleTime",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/WorkOrderLineItem" ;
+    rdfs:range "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/MaterialProduct" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/hub> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/identifier> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/industrySupplyCapacity> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m1BuildPlan> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m1WorkingDays> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m2BuildPlan> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m2WorkingDays> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m3BuildPlan> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m3WorkingDays> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m4BuildPlan> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m4WorkingDays> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m5BuildPlan> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m5WorkingDays> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m6BuildPlan> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m6WorkingDays> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/manufacturingLine> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/partQuantityAvailable> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/plannedCapacity> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/practicalMaximumCapacity> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/qualityIssueFlag> a "http://www.w3.org/2002/07/owl#DatatypeProperty" ;
+    rdfs:label "qualityIssueFlag" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" ;
+    rdfs:range "http://www.w3.org/2001/XMLSchema#string" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/recoveryDate> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/recoveryLeadTime> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/relavantCommodity> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/relavantComponents> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/setOfTooling> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/standardTAM> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/stock> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/subTypeCapacity> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/supplierCapacity> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/supplierType> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/toolingLife> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/toolingNumber> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/toolingOrderLeadTime> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/unitStatus> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/unitsProduced> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/upcomingToolingEOL> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/uphShift> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/uphShiftDuration> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/workingHoursPerDay> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" .
+

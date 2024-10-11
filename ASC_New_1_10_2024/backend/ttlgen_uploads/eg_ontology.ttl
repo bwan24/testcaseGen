@@ -1,0 +1,324 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+schema:identifier
+  a owl:DatatypeProperty ;
+  rdfs:domain [
+      a owl:Class ;
+      owl:unionOf (
+          <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity>
+          <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning>
+      
+        ) ;
+    ] ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning>
+  a owl:Class ;
+  a sh:NodeShape ;
+  rdfs:subClassOf owl:Thing ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/hasFactoryCapacity>
+  a owl:ObjectProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning> ;
+  rdfs:range <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/maxUnitsProduced>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/maxUtilization>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/minUnitsProduced>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/minUtilization>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning> ;
+  rdfs:range xsd:string ;
+.
+
+
+
+schema:additionalType
+  a owl:DatatypeProperty ;
+  rdfs:domain [
+      a owl:Class ;
+      owl:unionOf (
+          schema:Product
+          <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Facility>
+          <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity>
+          <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Carrier>
+          <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Equipment>
+          <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ShippingRoute>
+          <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/SupplierCommit>
+          <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/PurchaseOrder>
+        ) ;
+    ] ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity>
+  a owl:Class ;
+  a sh:NodeShape ;
+  rdfs:subClassOf owl:Thing ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/availableLineForPilotOrders>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/availableSupplierCapacity>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/capacityConstraintsLevel>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/capacityExpansionLeadTime>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/capacityPerHourPerSetOfTooling>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/consumerSupplierCapacity>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/createdBy>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/createdDateAndTime>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:dateTime ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/engineerID>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/estimatedToolingEOLDate>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:date ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/factoryType>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/flexibilityFlagging>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/hasFactoryCapacity>
+  a owl:ObjectProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning> ;
+  rdfs:range <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/hub>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/industrySupplyCapacity>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m1BuildPlan>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m1WorkingDays>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m2BuildPlan>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m2WorkingDays>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m3BuildPlan>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m3WorkingDays>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m4BuildPlan>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m4WorkingDays>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m5BuildPlan>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m5WorkingDays>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m6BuildPlan>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/m6WorkingDays>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/partQuantityAvailable>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/plannedCapacity>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/practicalMaximumCapacity>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/qualityIssueFlag>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/recoveryDate>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:date ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/recoveryLeadTime>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:dateTime ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/relavantCommodity>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/relavantComponents>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/setOfTooling>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/standardTAM>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/stock>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/subTypeCapacity>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/supplierCapacity>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/supplierType>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/toolingLife>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/toolingNumber>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/toolingOrderLeadTime>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/unitStatus>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/unitsProduced>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/upcomingToolingEOL>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/uphShift>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/uphShiftDuration>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:string ;
+.
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/workingHoursPerDay>
+  a owl:DatatypeProperty ;
+  rdfs:domain <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity> ;
+  rdfs:range xsd:decimal ;
+.

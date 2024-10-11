@@ -1,0 +1,33 @@
+
+PREFIX : <http://www.example.com/laptop#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+MAPPING
+FROM CSV {
+    "file": "data1.csv",
+    "delimiter": ",",
+    "quote": "\"",
+    "header": true
+}
+TO {
+    ?item a :Item ;
+        :ItemID ?item_id ;
+        :ItemDescription ?item_description ;
+        :ItemType ?item_type ;
+        :ItemLifecycleStatus ?item_lifecycle_status ;
+        :BaseUOM ?base_uom ;
+        :ProjectPlatformAffected ?project_platform_affected ;
+        :CrossSellOrDesignType ?cross_sell_or_design_type ;
+        :ItemRevision ?item_revision .
+}
+WHERE {
+    BIND(TEMPLATE("http://www.example.com/laptop#Item-{ItemID}") AS ?item)
+    BIND(xsd:string(sourceField("ItemID")) AS ?item_id)
+    BIND(xsd:string(sourceField("ItemDescription")) AS ?item_description)
+    BIND(xsd:string(sourceField("ItemType")) AS ?item_type)
+    BIND(xsd:string(sourceField("ItemLifecycleStatus")) AS ?item_lifecycle_status)
+    BIND(xsd:string(sourceField("BaseUOM")) AS ?base_uom)
+    BIND(xsd:string(sourceField("ProjectPlatformAffected")) AS ?project_platform_affected)
+    BIND(xsd:string(sourceField("CrossSellorDesignType")) AS ?cross_sell_or_design_type)
+    BIND(xsd:string(sourceField("ItemRevision")) AS ?item_revision)
+}

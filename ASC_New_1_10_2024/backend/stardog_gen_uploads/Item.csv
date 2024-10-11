@@ -1,0 +1,4 @@
+ItemID,ItemDescription,ItemType,ItemLifecycleStatus,BaseUOM,ProjectPlatformAffected,CrossSellorDesignType,ItemRevision
+101,"Wireless Mouse",Peripheral,Active,Each,"Computer Accessories",None,1.0
+102,"USB Flash Drive",Storage,Discontinued,Each,"Computer Accessories",CrossSell,2.1
+103,"keyboard",Peripheral,Active,Each,"Computer Accessories",CrossSell,2.1

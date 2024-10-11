@@ -1,0 +1,22 @@
+LogisticsCycleTime,	TransportationCost
+WorkorderID,	WorkorderID
+Orderplacementtime,	ShipmentID
+FacilityCenterID,	TransportationMode
+SKU,	CarrierInformation
+ProductDescription,	DistanceTraveled
+Quantity,	WeightorVolume
+Specialhandlingrequirements,	fuelCost
+ProcessingstartTime,	LaborCost
+ProcessignEndtimes,	VehiclemaintenanceCost
+ShipmentID,	TollsExpenses
+Shipmentpickuptime,	InsuranceCost
+Deliverytime,	OtherExpenses
+CustomerName,	TotalTransportationCost
+Deliverylocation,	CostperUnit
+CustomerAccountnumber,	CostperMile/Kilometer
+CustomerContactinformation,	CostperShipment
+ProcessingTime
+TransitTime	
+TotalCycleTime	
+LeadTime
+IdleTime

@@ -1,0 +1,1861 @@
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix : <http://www.example.org/laptop-manufacturing#> .
+
+# Product Class
+:Product a owl:Class ;
+  rdfs:label "Product" ;
+  rdfs:comment "A product in the laptop manufacturing process" ;
+.
+
+# Product Properties
+:ProductID a owl:DatatypeProperty ;
+  rdfs:label "ProductID" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ProductNumber a owl:DatatypeProperty ;
+  rdfs:label "ProductNumber" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Portfolio a owl:DatatypeProperty ;
+  rdfs:label "Portfolio" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Cost a owl:DatatypeProperty ;
+  rdfs:label "Cost" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:decimal ;
+.
+
+:BaseCode a owl:DatatypeProperty ;
+  rdfs:label "BaseCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:BaseDescription a owl:DatatypeProperty ;
+  rdfs:label "BaseDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:LongDescription a owl:DatatypeProperty ;
+  rdfs:label "LongDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyCode a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyDescription a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ChasisCode a owl:DatatypeProperty ;
+  rdfs:label "ChasisCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+# Item Class
+:Item a owl:Class ;
+  rdfs:label "Item" ;
+  rdfs:comment "An item in the laptop manufacturing process" ;
+.
+
+# Item Properties
+:ItemID a owl:DatatypeProperty ;
+  rdfs:label "ItemID" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemNumber a owl:DatatypeProperty ;
+  rdfs:label "ItemNumber" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemDescription a owl:DatatypeProperty ;
+  rdfs:label "ItemDescription" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemType a owl:DatatypeProperty ;
+  rdfs:label "ItemType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemLifecycleStatus a owl:DatatypeProperty ;
+  rdfs:label "ItemLifecycleStatus" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:BaseUOM a owl:DatatypeProperty ;
+  rdfs:label "BaseUOM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:GSM a owl:DatatypeProperty ;
+  rdfs:label "GSM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ProjectPlatformAffected a owl:DatatypeProperty ;
+  rdfs:label "ProjectPlatformAffected" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:CrossSellOrDesignType a owl:DatatypeProperty ;
+  rdfs:label "CrossSellOrDesignType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemRevision a owl:DatatypeProperty ;
+  rdfs:label "ItemRevision" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+# Continue with the rest of the classes and properties in a similar manner
+
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix : <http://www.example.org/laptop-manufacturing#> .
+
+# Product Class
+:Product a owl:Class ;
+  rdfs:label "Product" ;
+  rdfs:comment "A product in the laptop manufacturing process" ;
+.
+
+# Product Properties
+:ProductID a owl:DatatypeProperty ;
+  rdfs:label "ProductID" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ProductNumber a owl:DatatypeProperty ;
+  rdfs:label "ProductNumber" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Portfolio a owl:DatatypeProperty ;
+  rdfs:label "Portfolio" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Cost a owl:DatatypeProperty ;
+  rdfs:label "Cost" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:decimal ;
+.
+
+:BaseCode a owl:DatatypeProperty ;
+  rdfs:label "BaseCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:BaseDescription a owl:DatatypeProperty ;
+  rdfs:label "BaseDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:LongDescription a owl:DatatypeProperty ;
+  rdfs:label "LongDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyCode a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyDescription a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ChasisCode a owl:DatatypeProperty ;
+  rdfs:label "ChasisCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+# Item Class
+:Item a owl:Class ;
+  rdfs:label "Item" ;
+  rdfs:comment "An item in the laptop manufacturing process" ;
+.
+
+# Item Properties
+:ItemID a owl:DatatypeProperty ;
+  rdfs:label "ItemID" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemNumber a owl:DatatypeProperty ;
+  rdfs:label "ItemNumber" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemDescription a owl:DatatypeProperty ;
+  rdfs:label "ItemDescription" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemType a owl:DatatypeProperty ;
+  rdfs:label "ItemType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemLifecycleStatus a owl:DatatypeProperty ;
+  rdfs:label "ItemLifecycleStatus" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:BaseUOM a owl:DatatypeProperty ;
+  rdfs:label "BaseUOM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:GSM a owl:DatatypeProperty ;
+  rdfs:label "GSM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ProjectPlatformAffected a owl:DatatypeProperty ;
+  rdfs:label "ProjectPlatformAffected" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:CrossSellOrDesignType a owl:DatatypeProperty ;
+  rdfs:label "CrossSellOrDesignType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemRevision a owl:DatatypeProperty ;
+  rdfs:label "ItemRevision" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+# Continue with the rest of the classes and properties in a similar manner
+
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix : <http://www.example.org/laptop-manufacturing#> .
+
+# Product Class
+:Product a owl:Class ;
+  rdfs:label "Product" ;
+  rdfs:comment "A product in the laptop manufacturing process" ;
+.
+
+# Product Properties
+:ProductID a owl:DatatypeProperty ;
+  rdfs:label "ProductID" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ProductNumber a owl:DatatypeProperty ;
+  rdfs:label "ProductNumber" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Portfolio a owl:DatatypeProperty ;
+  rdfs:label "Portfolio" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Cost a owl:DatatypeProperty ;
+  rdfs:label "Cost" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:decimal ;
+.
+
+:BaseCode a owl:DatatypeProperty ;
+  rdfs:label "BaseCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:BaseDescription a owl:DatatypeProperty ;
+  rdfs:label "BaseDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:LongDescription a owl:DatatypeProperty ;
+  rdfs:label "LongDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyCode a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyDescription a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ChasisCode a owl:DatatypeProperty ;
+  rdfs:label "ChasisCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+# Item Class
+:Item a owl:Class ;
+  rdfs:label "Item" ;
+  rdfs:comment "An item in the laptop manufacturing process" ;
+.
+
+# Item Properties
+:ItemID a owl:DatatypeProperty ;
+  rdfs:label "ItemID" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemNumber a owl:DatatypeProperty ;
+  rdfs:label "ItemNumber" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemDescription a owl:DatatypeProperty ;
+  rdfs:label "ItemDescription" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemType a owl:DatatypeProperty ;
+  rdfs:label "ItemType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemLifecycleStatus a owl:DatatypeProperty ;
+  rdfs:label "ItemLifecycleStatus" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:BaseUOM a owl:DatatypeProperty ;
+  rdfs:label "BaseUOM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:GSM a owl:DatatypeProperty ;
+  rdfs:label "GSM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ProjectPlatformAffected a owl:DatatypeProperty ;
+  rdfs:label "ProjectPlatformAffected" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:CrossSellOrDesignType a owl:DatatypeProperty ;
+  rdfs:label "CrossSellOrDesignType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemRevision a owl:DatatypeProperty ;
+  rdfs:label "ItemRevision" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+# Continue with the rest of the classes and properties in a similar manner
+
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix : <http://www.example.org/laptop-manufacturing#> .
+
+# Product Class
+:Product a owl:Class ;
+  rdfs:label "Product" ;
+  rdfs:comment "A product in the laptop manufacturing process" ;
+.
+
+# Product Properties
+:ProductID a owl:DatatypeProperty ;
+  rdfs:label "ProductID" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ProductNumber a owl:DatatypeProperty ;
+  rdfs:label "ProductNumber" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Portfolio a owl:DatatypeProperty ;
+  rdfs:label "Portfolio" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Cost a owl:DatatypeProperty ;
+  rdfs:label "Cost" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:decimal ;
+.
+
+:BaseCode a owl:DatatypeProperty ;
+  rdfs:label "BaseCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:BaseDescription a owl:DatatypeProperty ;
+  rdfs:label "BaseDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:LongDescription a owl:DatatypeProperty ;
+  rdfs:label "LongDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyCode a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyDescription a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ChasisCode a owl:DatatypeProperty ;
+  rdfs:label "ChasisCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+# Item Class
+:Item a owl:Class ;
+  rdfs:label "Item" ;
+  rdfs:comment "An item in the laptop manufacturing process" ;
+.
+
+# Item Properties
+:ItemID a owl:DatatypeProperty ;
+  rdfs:label "ItemID" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemNumber a owl:DatatypeProperty ;
+  rdfs:label "ItemNumber" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemDescription a owl:DatatypeProperty ;
+  rdfs:label "ItemDescription" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemType a owl:DatatypeProperty ;
+  rdfs:label "ItemType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemLifecycleStatus a owl:DatatypeProperty ;
+  rdfs:label "ItemLifecycleStatus" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:BaseUOM a owl:DatatypeProperty ;
+  rdfs:label "BaseUOM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:GSM a owl:DatatypeProperty ;
+  rdfs:label "GSM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ProjectPlatformAffected a owl:DatatypeProperty ;
+  rdfs:label "ProjectPlatformAffected" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:CrossSellOrDesignType a owl:DatatypeProperty ;
+  rdfs:label "CrossSellOrDesignType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemRevision a owl:DatatypeProperty ;
+  rdfs:label "ItemRevision" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+# Continue with the rest of the classes and properties in a similar manner
+
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix : <http://www.example.org/laptop-manufacturing#> .
+
+# Product Class
+:Product a owl:Class ;
+  rdfs:label "Product" ;
+  rdfs:comment "A product in the laptop manufacturing process" ;
+.
+
+# Product Properties
+:ProductID a owl:DatatypeProperty ;
+  rdfs:label "ProductID" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ProductNumber a owl:DatatypeProperty ;
+  rdfs:label "ProductNumber" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Portfolio a owl:DatatypeProperty ;
+  rdfs:label "Portfolio" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Cost a owl:DatatypeProperty ;
+  rdfs:label "Cost" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:decimal ;
+.
+
+:BaseCode a owl:DatatypeProperty ;
+  rdfs:label "BaseCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:BaseDescription a owl:DatatypeProperty ;
+  rdfs:label "BaseDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:LongDescription a owl:DatatypeProperty ;
+  rdfs:label "LongDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyCode a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyDescription a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ChasisCode a owl:DatatypeProperty ;
+  rdfs:label "ChasisCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+# Item Class
+:Item a owl:Class ;
+  rdfs:label "Item" ;
+  rdfs:comment "An item in the laptop manufacturing process" ;
+.
+
+# Item Properties
+:ItemID a owl:DatatypeProperty ;
+  rdfs:label "ItemID" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemNumber a owl:DatatypeProperty ;
+  rdfs:label "ItemNumber" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemDescription a owl:DatatypeProperty ;
+  rdfs:label "ItemDescription" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemType a owl:DatatypeProperty ;
+  rdfs:label "ItemType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemLifecycleStatus a owl:DatatypeProperty ;
+  rdfs:label "ItemLifecycleStatus" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:BaseUOM a owl:DatatypeProperty ;
+  rdfs:label "BaseUOM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:GSM a owl:DatatypeProperty ;
+  rdfs:label "GSM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ProjectPlatformAffected a owl:DatatypeProperty ;
+  rdfs:label "ProjectPlatformAffected" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:CrossSellOrDesignType a owl:DatatypeProperty ;
+  rdfs:label "CrossSellOrDesignType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemRevision a owl:DatatypeProperty ;
+  rdfs:label "ItemRevision" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+# Continue with the rest of the classes and properties in a similar manner
+
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix : <http://www.example.org/laptop-manufacturing#> .
+
+# Product Class
+:Product a owl:Class ;
+  rdfs:label "Product" ;
+  rdfs:comment "A product in the laptop manufacturing process" ;
+.
+
+# Product Properties
+:ProductID a owl:DatatypeProperty ;
+  rdfs:label "ProductID" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ProductNumber a owl:DatatypeProperty ;
+  rdfs:label "ProductNumber" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Portfolio a owl:DatatypeProperty ;
+  rdfs:label "Portfolio" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Cost a owl:DatatypeProperty ;
+  rdfs:label "Cost" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:decimal ;
+.
+
+:BaseCode a owl:DatatypeProperty ;
+  rdfs:label "BaseCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:BaseDescription a owl:DatatypeProperty ;
+  rdfs:label "BaseDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:LongDescription a owl:DatatypeProperty ;
+  rdfs:label "LongDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyCode a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyDescription a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ChasisCode a owl:DatatypeProperty ;
+  rdfs:label "ChasisCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+# Item Class
+:Item a owl:Class ;
+  rdfs:label "Item" ;
+  rdfs:comment "An item in the laptop manufacturing process" ;
+.
+
+# Item Properties
+:ItemID a owl:DatatypeProperty ;
+  rdfs:label "ItemID" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemNumber a owl:DatatypeProperty ;
+  rdfs:label "ItemNumber" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemDescription a owl:DatatypeProperty ;
+  rdfs:label "ItemDescription" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemType a owl:DatatypeProperty ;
+  rdfs:label "ItemType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemLifecycleStatus a owl:DatatypeProperty ;
+  rdfs:label "ItemLifecycleStatus" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:BaseUOM a owl:DatatypeProperty ;
+  rdfs:label "BaseUOM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:GSM a owl:DatatypeProperty ;
+  rdfs:label "GSM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ProjectPlatformAffected a owl:DatatypeProperty ;
+  rdfs:label "ProjectPlatformAffected" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:CrossSellOrDesignType a owl:DatatypeProperty ;
+  rdfs:label "CrossSellOrDesignType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemRevision a owl:DatatypeProperty ;
+  rdfs:label "ItemRevision" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+# Continue with the rest of the classes and properties in a similar manner
+
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix : <http://www.example.org/laptop-manufacturing#> .
+
+# Product Class
+:Product a owl:Class ;
+  rdfs:label "Product" ;
+  rdfs:comment "A product in the laptop manufacturing process" ;
+.
+
+# Product Properties
+:ProductID a owl:DatatypeProperty ;
+  rdfs:label "ProductID" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ProductNumber a owl:DatatypeProperty ;
+  rdfs:label "ProductNumber" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Portfolio a owl:DatatypeProperty ;
+  rdfs:label "Portfolio" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Cost a owl:DatatypeProperty ;
+  rdfs:label "Cost" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:decimal ;
+.
+
+:BaseCode a owl:DatatypeProperty ;
+  rdfs:label "BaseCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:BaseDescription a owl:DatatypeProperty ;
+  rdfs:label "BaseDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:LongDescription a owl:DatatypeProperty ;
+  rdfs:label "LongDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyCode a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyDescription a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ChasisCode a owl:DatatypeProperty ;
+  rdfs:label "ChasisCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+# Item Class
+:Item a owl:Class ;
+  rdfs:label "Item" ;
+  rdfs:comment "An item in the laptop manufacturing process" ;
+.
+
+# Item Properties
+:ItemID a owl:DatatypeProperty ;
+  rdfs:label "ItemID" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemNumber a owl:DatatypeProperty ;
+  rdfs:label "ItemNumber" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemDescription a owl:DatatypeProperty ;
+  rdfs:label "ItemDescription" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemType a owl:DatatypeProperty ;
+  rdfs:label "ItemType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemLifecycleStatus a owl:DatatypeProperty ;
+  rdfs:label "ItemLifecycleStatus" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:BaseUOM a owl:DatatypeProperty ;
+  rdfs:label "BaseUOM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:GSM a owl:DatatypeProperty ;
+  rdfs:label "GSM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ProjectPlatformAffected a owl:DatatypeProperty ;
+  rdfs:label "ProjectPlatformAffected" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:CrossSellOrDesignType a owl:DatatypeProperty ;
+  rdfs:label "CrossSellOrDesignType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemRevision a owl:DatatypeProperty ;
+  rdfs:label "ItemRevision" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+# Continue with the rest of the classes and properties in a similar manner
+<<<<<<< HEAD
+
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix : <http://www.example.org/laptop-manufacturing#> .
+
+# Product Class
+:Product a owl:Class ;
+  rdfs:label "Product" ;
+  rdfs:comment "A product in the laptop manufacturing process" ;
+.
+
+# Product Properties
+:ProductID a owl:DatatypeProperty ;
+  rdfs:label "ProductID" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ProductNumber a owl:DatatypeProperty ;
+  rdfs:label "ProductNumber" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Portfolio a owl:DatatypeProperty ;
+  rdfs:label "Portfolio" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Cost a owl:DatatypeProperty ;
+  rdfs:label "Cost" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:decimal ;
+.
+
+:BaseCode a owl:DatatypeProperty ;
+  rdfs:label "BaseCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:BaseDescription a owl:DatatypeProperty ;
+  rdfs:label "BaseDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:LongDescription a owl:DatatypeProperty ;
+  rdfs:label "LongDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyCode a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyDescription a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ChasisCode a owl:DatatypeProperty ;
+  rdfs:label "ChasisCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+# Item Class
+:Item a owl:Class ;
+  rdfs:label "Item" ;
+  rdfs:comment "An item in the laptop manufacturing process" ;
+.
+
+# Item Properties
+:ItemID a owl:DatatypeProperty ;
+  rdfs:label "ItemID" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemNumber a owl:DatatypeProperty ;
+  rdfs:label "ItemNumber" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemDescription a owl:DatatypeProperty ;
+  rdfs:label "ItemDescription" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemType a owl:DatatypeProperty ;
+  rdfs:label "ItemType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemLifecycleStatus a owl:DatatypeProperty ;
+  rdfs:label "ItemLifecycleStatus" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:BaseUOM a owl:DatatypeProperty ;
+  rdfs:label "BaseUOM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:GSM a owl:DatatypeProperty ;
+  rdfs:label "GSM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ProjectPlatformAffected a owl:DatatypeProperty ;
+  rdfs:label "ProjectPlatformAffected" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:CrossSellOrDesignType a owl:DatatypeProperty ;
+  rdfs:label "CrossSellOrDesignType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemRevision a owl:DatatypeProperty ;
+  rdfs:label "ItemRevision" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+# Continue with the rest of the classes and properties in a similar manner
+
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix : <http://www.example.org/laptop-manufacturing#> .
+
+# Product Class
+:Product a owl:Class ;
+  rdfs:label "Product" ;
+  rdfs:comment "A product in the laptop manufacturing process" ;
+.
+
+# Product Properties
+:ProductID a owl:DatatypeProperty ;
+  rdfs:label "ProductID" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ProductNumber a owl:DatatypeProperty ;
+  rdfs:label "ProductNumber" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Portfolio a owl:DatatypeProperty ;
+  rdfs:label "Portfolio" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Cost a owl:DatatypeProperty ;
+  rdfs:label "Cost" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:decimal ;
+.
+
+:BaseCode a owl:DatatypeProperty ;
+  rdfs:label "BaseCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:BaseDescription a owl:DatatypeProperty ;
+  rdfs:label "BaseDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:LongDescription a owl:DatatypeProperty ;
+  rdfs:label "LongDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyCode a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyDescription a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ChasisCode a owl:DatatypeProperty ;
+  rdfs:label "ChasisCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+# Item Class
+:Item a owl:Class ;
+  rdfs:label "Item" ;
+  rdfs:comment "An item in the laptop manufacturing process" ;
+.
+
+# Item Properties
+:ItemID a owl:DatatypeProperty ;
+  rdfs:label "ItemID" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemNumber a owl:DatatypeProperty ;
+  rdfs:label "ItemNumber" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemDescription a owl:DatatypeProperty ;
+  rdfs:label "ItemDescription" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemType a owl:DatatypeProperty ;
+  rdfs:label "ItemType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemLifecycleStatus a owl:DatatypeProperty ;
+  rdfs:label "ItemLifecycleStatus" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:BaseUOM a owl:DatatypeProperty ;
+  rdfs:label "BaseUOM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:GSM a owl:DatatypeProperty ;
+  rdfs:label "GSM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ProjectPlatformAffected a owl:DatatypeProperty ;
+  rdfs:label "ProjectPlatformAffected" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:CrossSellOrDesignType a owl:DatatypeProperty ;
+  rdfs:label "CrossSellOrDesignType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemRevision a owl:DatatypeProperty ;
+  rdfs:label "ItemRevision" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+# Continue with the rest of the classes and properties in a similar manner
+=======
+>>>>>>> parent of 8e20d8e (minor changes to what-if scenarios")
+
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix : <http://www.example.org/laptop-manufacturing#> .
+
+# Product Class
+:Product a owl:Class ;
+  rdfs:label "Product" ;
+  rdfs:comment "A product in the laptop manufacturing process" ;
+.
+
+# Product Properties
+:ProductID a owl:DatatypeProperty ;
+  rdfs:label "ProductID" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ProductNumber a owl:DatatypeProperty ;
+  rdfs:label "ProductNumber" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Portfolio a owl:DatatypeProperty ;
+  rdfs:label "Portfolio" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Cost a owl:DatatypeProperty ;
+  rdfs:label "Cost" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:decimal ;
+.
+
+:BaseCode a owl:DatatypeProperty ;
+  rdfs:label "BaseCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:BaseDescription a owl:DatatypeProperty ;
+  rdfs:label "BaseDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:LongDescription a owl:DatatypeProperty ;
+  rdfs:label "LongDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyCode a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyDescription a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ChasisCode a owl:DatatypeProperty ;
+  rdfs:label "ChasisCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+# Item Class
+:Item a owl:Class ;
+  rdfs:label "Item" ;
+  rdfs:comment "An item in the laptop manufacturing process" ;
+.
+
+# Item Properties
+:ItemID a owl:DatatypeProperty ;
+  rdfs:label "ItemID" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemNumber a owl:DatatypeProperty ;
+  rdfs:label "ItemNumber" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemDescription a owl:DatatypeProperty ;
+  rdfs:label "ItemDescription" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemType a owl:DatatypeProperty ;
+  rdfs:label "ItemType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemLifecycleStatus a owl:DatatypeProperty ;
+  rdfs:label "ItemLifecycleStatus" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:BaseUOM a owl:DatatypeProperty ;
+  rdfs:label "BaseUOM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:GSM a owl:DatatypeProperty ;
+  rdfs:label "GSM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ProjectPlatformAffected a owl:DatatypeProperty ;
+  rdfs:label "ProjectPlatformAffected" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:CrossSellOrDesignType a owl:DatatypeProperty ;
+  rdfs:label "CrossSellOrDesignType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemRevision a owl:DatatypeProperty ;
+  rdfs:label "ItemRevision" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+# Continue with the rest of the classes and properties in a similar manner
+
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix : <http://www.example.org/laptop-manufacturing#> .
+
+# Product Class
+:Product a owl:Class ;
+  rdfs:label "Product" ;
+  rdfs:comment "A product in the laptop manufacturing process" ;
+.
+
+# Product Properties
+:ProductID a owl:DatatypeProperty ;
+  rdfs:label "ProductID" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ProductNumber a owl:DatatypeProperty ;
+  rdfs:label "ProductNumber" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Portfolio a owl:DatatypeProperty ;
+  rdfs:label "Portfolio" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Cost a owl:DatatypeProperty ;
+  rdfs:label "Cost" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:decimal ;
+.
+
+:BaseCode a owl:DatatypeProperty ;
+  rdfs:label "BaseCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:BaseDescription a owl:DatatypeProperty ;
+  rdfs:label "BaseDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:LongDescription a owl:DatatypeProperty ;
+  rdfs:label "LongDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyCode a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyDescription a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ChasisCode a owl:DatatypeProperty ;
+  rdfs:label "ChasisCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+# Item Class
+:Item a owl:Class ;
+  rdfs:label "Item" ;
+  rdfs:comment "An item in the laptop manufacturing process" ;
+.
+
+# Item Properties
+:ItemID a owl:DatatypeProperty ;
+  rdfs:label "ItemID" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemNumber a owl:DatatypeProperty ;
+  rdfs:label "ItemNumber" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemDescription a owl:DatatypeProperty ;
+  rdfs:label "ItemDescription" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemType a owl:DatatypeProperty ;
+  rdfs:label "ItemType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemLifecycleStatus a owl:DatatypeProperty ;
+  rdfs:label "ItemLifecycleStatus" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:BaseUOM a owl:DatatypeProperty ;
+  rdfs:label "BaseUOM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:GSM a owl:DatatypeProperty ;
+  rdfs:label "GSM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ProjectPlatformAffected a owl:DatatypeProperty ;
+  rdfs:label "ProjectPlatformAffected" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:CrossSellOrDesignType a owl:DatatypeProperty ;
+  rdfs:label "CrossSellOrDesignType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemRevision a owl:DatatypeProperty ;
+  rdfs:label "ItemRevision" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+# Continue with the rest of the classes and properties in a similar manner
+
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix : <http://www.example.org/laptop-manufacturing#> .
+
+# Product Class
+:Product a owl:Class ;
+  rdfs:label "Product" ;
+  rdfs:comment "A product in the laptop manufacturing process" ;
+.
+
+# Product Properties
+:ProductID a owl:DatatypeProperty ;
+  rdfs:label "ProductID" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ProductNumber a owl:DatatypeProperty ;
+  rdfs:label "ProductNumber" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Portfolio a owl:DatatypeProperty ;
+  rdfs:label "Portfolio" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Cost a owl:DatatypeProperty ;
+  rdfs:label "Cost" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:decimal ;
+.
+
+:BaseCode a owl:DatatypeProperty ;
+  rdfs:label "BaseCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:BaseDescription a owl:DatatypeProperty ;
+  rdfs:label "BaseDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:LongDescription a owl:DatatypeProperty ;
+  rdfs:label "LongDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyCode a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyDescription a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ChasisCode a owl:DatatypeProperty ;
+  rdfs:label "ChasisCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+# Item Class
+:Item a owl:Class ;
+  rdfs:label "Item" ;
+  rdfs:comment "An item in the laptop manufacturing process" ;
+.
+
+# Item Properties
+:ItemID a owl:DatatypeProperty ;
+  rdfs:label "ItemID" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemNumber a owl:DatatypeProperty ;
+  rdfs:label "ItemNumber" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemDescription a owl:DatatypeProperty ;
+  rdfs:label "ItemDescription" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemType a owl:DatatypeProperty ;
+  rdfs:label "ItemType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemLifecycleStatus a owl:DatatypeProperty ;
+  rdfs:label "ItemLifecycleStatus" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:BaseUOM a owl:DatatypeProperty ;
+  rdfs:label "BaseUOM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:GSM a owl:DatatypeProperty ;
+  rdfs:label "GSM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ProjectPlatformAffected a owl:DatatypeProperty ;
+  rdfs:label "ProjectPlatformAffected" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:CrossSellOrDesignType a owl:DatatypeProperty ;
+  rdfs:label "CrossSellOrDesignType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemRevision a owl:DatatypeProperty ;
+  rdfs:label "ItemRevision" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+# Continue with the rest of the classes and properties in a similar manner
+
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix : <http://www.example.org/laptop-manufacturing#> .
+
+# Product Class
+:Product a owl:Class ;
+  rdfs:label "Product" ;
+  rdfs:comment "A product in the laptop manufacturing process" ;
+.
+
+# Product Properties
+:ProductID a owl:DatatypeProperty ;
+  rdfs:label "ProductID" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ProductNumber a owl:DatatypeProperty ;
+  rdfs:label "ProductNumber" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Portfolio a owl:DatatypeProperty ;
+  rdfs:label "Portfolio" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:Cost a owl:DatatypeProperty ;
+  rdfs:label "Cost" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:decimal ;
+.
+
+:BaseCode a owl:DatatypeProperty ;
+  rdfs:label "BaseCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:BaseDescription a owl:DatatypeProperty ;
+  rdfs:label "BaseDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:LongDescription a owl:DatatypeProperty ;
+  rdfs:label "LongDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyCode a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:CombinedHierarchyDescription a owl:DatatypeProperty ;
+  rdfs:label "CombinedHierarchyDescription" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+:ChasisCode a owl:DatatypeProperty ;
+  rdfs:label "ChasisCode" ;
+  rdfs:domain :Product ;
+  rdfs:range xsd:string ;
+.
+
+# Item Class
+:Item a owl:Class ;
+  rdfs:label "Item" ;
+  rdfs:comment "An item in the laptop manufacturing process" ;
+.
+
+# Item Properties
+:ItemID a owl:DatatypeProperty ;
+  rdfs:label "ItemID" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemNumber a owl:DatatypeProperty ;
+  rdfs:label "ItemNumber" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemDescription a owl:DatatypeProperty ;
+  rdfs:label "ItemDescription" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemType a owl:DatatypeProperty ;
+  rdfs:label "ItemType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemLifecycleStatus a owl:DatatypeProperty ;
+  rdfs:label "ItemLifecycleStatus" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:BaseUOM a owl:DatatypeProperty ;
+  rdfs:label "BaseUOM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:GSM a owl:DatatypeProperty ;
+  rdfs:label "GSM" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ProjectPlatformAffected a owl:DatatypeProperty ;
+  rdfs:label "ProjectPlatformAffected" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:CrossSellOrDesignType a owl:DatatypeProperty ;
+  rdfs:label "CrossSellOrDesignType" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+:ItemRevision a owl:DatatypeProperty ;
+  rdfs:label "ItemRevision" ;
+  rdfs:domain :Item ;
+  rdfs:range xsd:string ;
+.
+
+# Continue with the rest of the classes and properties in a similar manner
