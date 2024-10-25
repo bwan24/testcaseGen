@@ -1,0 +1,158 @@
+2024-07-11 (Jul) 05:18:44: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-07-11 (Jul) 05:18:44: ShutdownHost called.
+2024-07-11 (Jul) 05:18:44: Setting up FileWatcher
+2024-07-11 (Jul) 05:18:49: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\AlternativeDistributionMode.csv to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-07-11 (Jul) 05:18:49: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\ProductionReroutingMode.csv to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-07-11 (Jul) 05:18:49: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\StockTransferMode.csv to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-07-11 (Jul) 05:18:49: Calling RunSchedule From=Timer. Found file=C:\temp\RunSimioModelBaselinePhase2\In\ManufacturingPlantModel_v38_extended.spfx
+2024-07-11 (Jul) 05:18:49: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\ManufacturingPlantModel_v38_extended.spfx to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-07-11 (Jul) 05:23:04: Looking for Model=Model
+2024-07-11 (Jul) 05:23:04: Run Plan? (True)
+2024-07-11 (Jul) 05:23:04: Running Plan...
+2024-07-11 (Jul) 05:23:33: Run Completed. Optional Risk Analysis (False)
+2024-07-11 (Jul) 05:23:33: Run Plan completed.
+2024-07-11 (Jul) 05:23:33: Run Experiment? (True)
+2024-07-11 (Jul) 05:23:33: Looking within Model=Model for Experiment=Experiment1
+2024-07-11 (Jul) 05:23:33: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-07-11 (Jul) 05:24:07: Experiment Completed. 
+2024-07-11 (Jul) 05:24:07: Actions Complete. Optional Save. (True)
+2024-07-11 (Jul) 05:24:07: Saving Project (with all Results)
+2024-07-11 (Jul) 05:24:07: Info: Project saving to=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_extended.spfx...
+2024-07-11 (Jul) 05:24:15: Info: Project Saved to=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_extended.spfx
+2024-07-11 (Jul) 05:24:15: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_extended.spfx to folder=C:\temp\RunSimioModelBaselinePhase2\Success
+2024-07-11 (Jul) 05:24:15: Calling RunSchedule From=Timer. Found file=C:\temp\RunSimioModelBaselinePhase2\In\ManufacturingPlantModel_v38_baseline.spfx
+2024-07-11 (Jul) 05:24:15: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\ManufacturingPlantModel_v38_baseline.spfx to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-07-11 (Jul) 05:24:25: Looking for Model=Model
+2024-07-11 (Jul) 05:24:25: Run Plan? (True)
+2024-07-11 (Jul) 05:24:25: Running Plan...
+2024-07-11 (Jul) 05:24:51: Run Completed. Optional Risk Analysis (False)
+2024-07-11 (Jul) 05:24:51: Run Plan completed.
+2024-07-11 (Jul) 05:24:51: Run Experiment? (True)
+2024-07-11 (Jul) 05:24:51: Looking within Model=Model for Experiment=Experiment1
+2024-07-11 (Jul) 05:24:51: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-07-11 (Jul) 05:25:26: Experiment Completed. 
+2024-07-11 (Jul) 05:25:26: Actions Complete. Optional Save. (True)
+2024-07-11 (Jul) 05:25:26: Saving Project (with all Results)
+2024-07-11 (Jul) 05:25:26: Info: Project saving to=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx...
+2024-07-11 (Jul) 05:25:32: Info: Project Saved to=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx
+2024-07-11 (Jul) 05:25:32: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx to folder=C:\temp\RunSimioModelBaselinePhase2\Success
+2024-07-11 (Jul) 11:42:06: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-07-11 (Jul) 11:42:06: ShutdownHost called.
+2024-07-11 (Jul) 11:42:06: Setting up FileWatcher
+2024-07-11 (Jul) 11:42:11: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\AlternativeDistributionMode.csv to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-07-11 (Jul) 11:42:11: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\ProductionReroutingMode.csv to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-07-11 (Jul) 11:42:11: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\StockTransferMode.csv to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-07-11 (Jul) 11:42:11: Calling RunSchedule From=Timer. Found file=C:\temp\RunSimioModelBaselinePhase2\In\ManufacturingPlantModel_v38_baseline.spfx
+2024-07-11 (Jul) 11:42:11: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\ManufacturingPlantModel_v38_baseline.spfx to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-09-06 (Sep) 16:05:43: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-09-06 (Sep) 16:05:43: ShutdownHost called.
+2024-09-06 (Sep) 16:05:43: Setting up FileWatcher
+2024-09-06 (Sep) 16:05:48: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\AlternativeDistributionMode.csv to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-09-06 (Sep) 16:05:48: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\ProductionReroutingMode.csv to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-09-06 (Sep) 16:05:48: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\StockTransferMode.csv to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-09-06 (Sep) 16:05:48: Calling RunSchedule From=Timer. Found file=C:\temp\RunSimioModelBaselinePhase2\In\ManufacturingPlantModel_v38_baseline.spfx
+2024-09-06 (Sep) 16:05:48: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\ManufacturingPlantModel_v38_baseline.spfx to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-09-06 (Sep) 16:06:01: Looking for Model=Model
+2024-09-06 (Sep) 16:06:01: Run Plan? (True)
+2024-09-06 (Sep) 16:06:01: Running Plan...
+2024-09-06 (Sep) 16:06:16: Run Completed. Optional Risk Analysis (False)
+2024-09-06 (Sep) 16:06:16: Run Plan completed.
+2024-09-06 (Sep) 16:06:16: Run Experiment? (True)
+2024-09-06 (Sep) 16:06:16: Looking within Model=Model for Experiment=Experiment1
+2024-09-06 (Sep) 16:06:16: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-09-06 (Sep) 16:06:32: Experiment Completed. 
+2024-09-06 (Sep) 16:06:32: Actions Complete. Optional Save. (True)
+2024-09-06 (Sep) 16:06:32: Saving Project (with all Results)
+2024-09-06 (Sep) 16:06:32: Info: Project saving to=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx...
+2024-09-06 (Sep) 16:06:37: Info: Project Saved to=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx
+2024-09-06 (Sep) 16:06:37: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx to folder=C:\temp\RunSimioModelBaselinePhase2\Success
+2024-10-01 (Oct) 16:26:41: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-01 (Oct) 16:26:41: ShutdownHost called.
+2024-10-01 (Oct) 16:26:41: Setting up FileWatcher
+2024-10-01 (Oct) 16:26:46: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\AlternativeDistributionMode.csv to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-10-01 (Oct) 16:26:46: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\ProductionReroutingMode.csv to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-10-01 (Oct) 16:26:46: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\StockTransferMode.csv to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-10-01 (Oct) 16:26:46: Calling RunSchedule From=Timer. Found file=C:\temp\RunSimioModelBaselinePhase2\In\ManufacturingPlantModel_v38_baseline.spfx
+2024-10-01 (Oct) 16:26:46: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\ManufacturingPlantModel_v38_baseline.spfx to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-10-01 (Oct) 16:26:59: Looking for Model=Model
+2024-10-01 (Oct) 16:26:59: Run Plan? (True)
+2024-10-01 (Oct) 16:26:59: Running Plan...
+2024-10-01 (Oct) 16:27:06: Run Completed. Optional Risk Analysis (False)
+2024-10-01 (Oct) 16:27:06: Run Plan completed.
+2024-10-01 (Oct) 16:27:06: Run Experiment? (True)
+2024-10-01 (Oct) 16:27:06: Looking within Model=Model for Experiment=Experiment1
+2024-10-01 (Oct) 16:27:06: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-10-01 (Oct) 16:27:18: Experiment Completed. 
+2024-10-01 (Oct) 16:27:18: Actions Complete. Optional Save. (True)
+2024-10-01 (Oct) 16:27:18: Saving Project (with all Results)
+2024-10-01 (Oct) 16:27:18: Info: Project saving to=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx...
+2024-10-01 (Oct) 16:27:20: Info: Project Saved to=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx
+2024-10-01 (Oct) 16:27:20: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx to folder=C:\temp\RunSimioModelBaselinePhase2\Success
+2024-10-01 (Oct) 16:33:19: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-01 (Oct) 16:33:19: ShutdownHost called.
+2024-10-01 (Oct) 16:33:19: Setting up FileWatcher
+2024-10-01 (Oct) 16:35:22: ShutdownHost called.
+2024-10-01 (Oct) 17:12:49: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-01 (Oct) 17:12:49: ShutdownHost called.
+2024-10-01 (Oct) 17:12:49: Setting up FileWatcher
+2024-10-01 (Oct) 17:12:54: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\AlternativeDistributionMode.csv to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-10-01 (Oct) 17:12:54: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\ManufacturingPlantModel_v38_baseline.backup to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-10-01 (Oct) 17:12:54: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\ProductionReroutingMode.csv to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-10-01 (Oct) 17:12:54: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\StockTransferMode.csv to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-10-01 (Oct) 17:12:54: Calling RunSchedule From=Timer. Found file=C:\temp\RunSimioModelBaselinePhase2\In\ManufacturingPlantModel_v38_baseline.spfx
+2024-10-01 (Oct) 17:12:54: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\ManufacturingPlantModel_v38_baseline.spfx to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-10-01 (Oct) 17:13:06: Looking for Model=Model
+2024-10-01 (Oct) 17:13:06: Run Plan? (True)
+2024-10-01 (Oct) 17:13:06: Running Plan...
+2024-10-01 (Oct) 17:13:14: Run Completed. Optional Risk Analysis (False)
+2024-10-01 (Oct) 17:13:14: Run Plan completed.
+2024-10-01 (Oct) 17:13:14: Run Experiment? (True)
+2024-10-01 (Oct) 17:13:14: Looking within Model=Model for Experiment=Experiment1
+2024-10-01 (Oct) 17:13:14: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-10-01 (Oct) 17:13:26: Experiment Completed. 
+2024-10-01 (Oct) 17:13:26: Actions Complete. Optional Save. (True)
+2024-10-01 (Oct) 17:13:26: Saving Project (with all Results)
+2024-10-01 (Oct) 17:13:26: Info: Project saving to=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx...
+2024-10-01 (Oct) 17:13:28: Info: Project Saved to=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx
+2024-10-01 (Oct) 17:13:28: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx to folder=C:\temp\RunSimioModelBaselinePhase2\Success
+2024-10-01 (Oct) 17:13:58: ShutdownHost called.
+2024-10-01 (Oct) 17:24:48: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-01 (Oct) 17:24:48: ShutdownHost called.
+2024-10-01 (Oct) 17:24:48: Setting up FileWatcher
+2024-10-01 (Oct) 17:24:53: Calling RunSchedule From=Timer. Found file=C:\temp\RunSimioModelBaselinePhase2\In\ManufacturingPlantModel_v38_baseline.spfx
+2024-10-01 (Oct) 17:24:53: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\ManufacturingPlantModel_v38_baseline.spfx to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-10-01 (Oct) 17:25:01: Looking for Model=Model
+2024-10-01 (Oct) 17:25:01: Run Plan? (True)
+2024-10-01 (Oct) 17:25:01: Running Plan...
+2024-10-01 (Oct) 17:25:08: Run Completed. Optional Risk Analysis (False)
+2024-10-01 (Oct) 17:25:08: Run Plan completed.
+2024-10-01 (Oct) 17:25:08: Run Experiment? (True)
+2024-10-01 (Oct) 17:25:08: Looking within Model=Model for Experiment=Experiment1
+2024-10-01 (Oct) 17:25:08: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-10-01 (Oct) 17:25:19: Experiment Completed. 
+2024-10-01 (Oct) 17:25:19: Actions Complete. Optional Save. (True)
+2024-10-01 (Oct) 17:25:19: Saving Project (with all Results)
+2024-10-01 (Oct) 17:25:19: Info: Project saving to=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx...
+2024-10-01 (Oct) 17:25:21: Info: Project Saved to=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx
+2024-10-01 (Oct) 17:25:21: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx to folder=C:\temp\RunSimioModelBaselinePhase2\Success
+2024-10-01 (Oct) 17:30:26: ShutdownHost called.
+2024-10-01 (Oct) 17:34:54: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-01 (Oct) 17:34:54: ShutdownHost called.
+2024-10-01 (Oct) 17:34:54: Setting up FileWatcher
+2024-10-01 (Oct) 17:34:59: Calling RunSchedule From=Timer. Found file=C:\temp\RunSimioModelBaselinePhase2\In\ManufacturingPlantModel_v38_baseline.spfx
+2024-10-01 (Oct) 17:34:59: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\In\ManufacturingPlantModel_v38_baseline.spfx to folder=C:\temp\RunSimioModelBaselinePhase2\Processing
+2024-10-01 (Oct) 17:35:08: Looking for Model=Model
+2024-10-01 (Oct) 17:35:08: Run Plan? (True)
+2024-10-01 (Oct) 17:35:08: Running Plan...
+2024-10-01 (Oct) 17:35:16: Run Completed. Optional Risk Analysis (False)
+2024-10-01 (Oct) 17:35:16: Run Plan completed.
+2024-10-01 (Oct) 17:35:16: Run Experiment? (True)
+2024-10-01 (Oct) 17:35:16: Looking within Model=Model for Experiment=Experiment1
+2024-10-01 (Oct) 17:35:16: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-10-01 (Oct) 17:35:29: Experiment Completed. 
+2024-10-01 (Oct) 17:35:29: Actions Complete. Optional Save. (True)
+2024-10-01 (Oct) 17:35:29: Saving Project (with all Results)
+2024-10-01 (Oct) 17:35:29: Info: Project saving to=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx...
+2024-10-01 (Oct) 17:35:32: Info: Project Saved to=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx
+2024-10-01 (Oct) 17:35:32: Info: Moving File=C:\temp\RunSimioModelBaselinePhase2\Processing\ManufacturingPlantModel_v38_baseline.spfx to folder=C:\temp\RunSimioModelBaselinePhase2\Success
+2024-10-01 (Oct) 17:37:19: ShutdownHost called.

@@ -1,0 +1,274 @@
+2024-10-01 (Oct) 14:58:15: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-01 (Oct) 14:58:15: ShutdownHost called.
+2024-10-01 (Oct) 14:58:15: Setting up FileWatcher
+2024-10-01 (Oct) 14:58:21: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.backup to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 14:58:21: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProcessingTimesAndResources.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 14:58:21: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProductionMode.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 14:58:21: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P1.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 14:58:21: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P2.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 14:58:21: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P3.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 14:58:21: Calling RunSchedule From=Timer. Found file=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-01 (Oct) 14:58:21: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 14:58:31: Looking for Model=Model
+2024-10-01 (Oct) 14:58:31: Run Plan? (True)
+2024-10-01 (Oct) 14:58:31: Running Plan...
+2024-10-01 (Oct) 14:58:51: Run Completed. Optional Risk Analysis (False)
+2024-10-01 (Oct) 14:58:51: Run Plan completed.
+2024-10-01 (Oct) 14:58:51: Run Experiment? (True)
+2024-10-01 (Oct) 14:58:51: Looking within Model=Model for Experiment=Experiment1
+2024-10-01 (Oct) 14:58:51: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-10-01 (Oct) 14:59:28: Experiment Completed. 
+2024-10-01 (Oct) 14:59:28: Actions Complete. Optional Save. (True)
+2024-10-01 (Oct) 14:59:28: Saving Project (with all Results)
+2024-10-01 (Oct) 14:59:28: Info: Project saving to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx...
+2024-10-01 (Oct) 14:59:33: Info: Project Saved to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-01 (Oct) 14:59:33: Info: Moving File=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Success
+2024-10-01 (Oct) 15:00:07: ShutdownHost called.
+2024-10-01 (Oct) 15:13:16: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-01 (Oct) 15:13:16: ShutdownHost called.
+2024-10-01 (Oct) 15:13:16: Setting up FileWatcher
+2024-10-01 (Oct) 15:13:21: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.backup to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:13:21: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProcessingTimesAndResources.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:13:21: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProductionMode.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:13:21: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P1.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:13:21: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P2.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:13:21: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P3.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:13:21: Calling RunSchedule From=Timer. Found file=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-01 (Oct) 15:13:21: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:13:33: Looking for Model=Model
+2024-10-01 (Oct) 15:13:33: Run Plan? (True)
+2024-10-01 (Oct) 15:13:33: Running Plan...
+2024-10-01 (Oct) 15:14:02: Run Completed. Optional Risk Analysis (False)
+2024-10-01 (Oct) 15:14:02: Run Plan completed.
+2024-10-01 (Oct) 15:14:02: Run Experiment? (True)
+2024-10-01 (Oct) 15:14:02: Looking within Model=Model for Experiment=Experiment1
+2024-10-01 (Oct) 15:14:02: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-10-01 (Oct) 15:14:42: Experiment Completed. 
+2024-10-01 (Oct) 15:14:42: Actions Complete. Optional Save. (True)
+2024-10-01 (Oct) 15:14:42: Saving Project (with all Results)
+2024-10-01 (Oct) 15:14:42: Info: Project saving to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx...
+2024-10-01 (Oct) 15:14:47: Info: Project Saved to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-01 (Oct) 15:14:47: Info: Moving File=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Success
+2024-10-01 (Oct) 15:16:36: ShutdownHost called.
+2024-10-01 (Oct) 15:21:34: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-01 (Oct) 15:21:34: ShutdownHost called.
+2024-10-01 (Oct) 15:21:34: Setting up FileWatcher
+2024-10-01 (Oct) 15:21:40: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.backup to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:21:40: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProcessingTimesAndResources.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:21:40: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProductionMode.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:21:40: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P1.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:21:40: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P2.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:21:40: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P3.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:21:40: Calling RunSchedule From=Timer. Found file=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-01 (Oct) 15:21:40: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:21:56: Looking for Model=Model
+2024-10-01 (Oct) 15:21:56: Run Plan? (True)
+2024-10-01 (Oct) 15:21:56: Running Plan...
+2024-10-01 (Oct) 15:22:33: Run Completed. Optional Risk Analysis (False)
+2024-10-01 (Oct) 15:22:33: Run Plan completed.
+2024-10-01 (Oct) 15:22:33: Run Experiment? (True)
+2024-10-01 (Oct) 15:22:33: Looking within Model=Model for Experiment=Experiment1
+2024-10-01 (Oct) 15:22:33: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-10-01 (Oct) 15:23:11: Experiment Completed. 
+2024-10-01 (Oct) 15:23:11: Actions Complete. Optional Save. (True)
+2024-10-01 (Oct) 15:23:11: Saving Project (with all Results)
+2024-10-01 (Oct) 15:23:11: Info: Project saving to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx...
+2024-10-01 (Oct) 15:23:17: Info: Project Saved to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-01 (Oct) 15:23:17: Info: Moving File=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Success
+2024-10-01 (Oct) 15:23:29: ShutdownHost called.
+2024-10-01 (Oct) 15:32:58: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-01 (Oct) 15:32:58: ShutdownHost called.
+2024-10-01 (Oct) 15:32:58: Setting up FileWatcher
+2024-10-01 (Oct) 15:33:03: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.backup to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:33:03: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProcessingTimesAndResources.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:33:03: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProductionMode.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:33:03: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P1.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:33:03: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P2.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:33:03: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P3.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:33:03: Calling RunSchedule From=Timer. Found file=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-01 (Oct) 15:33:03: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:33:23: Looking for Model=Model
+2024-10-01 (Oct) 15:33:23: Run Plan? (True)
+2024-10-01 (Oct) 15:33:23: Running Plan...
+2024-10-01 (Oct) 15:33:57: Run Completed. Optional Risk Analysis (False)
+2024-10-01 (Oct) 15:33:57: Run Plan completed.
+2024-10-01 (Oct) 15:33:57: Run Experiment? (True)
+2024-10-01 (Oct) 15:33:57: Looking within Model=Model for Experiment=Experiment1
+2024-10-01 (Oct) 15:33:57: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-10-01 (Oct) 15:34:37: Experiment Completed. 
+2024-10-01 (Oct) 15:34:37: Actions Complete. Optional Save. (True)
+2024-10-01 (Oct) 15:34:37: Saving Project (with all Results)
+2024-10-01 (Oct) 15:34:37: Info: Project saving to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx...
+2024-10-01 (Oct) 15:34:43: Info: Project Saved to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-01 (Oct) 15:34:43: Info: Moving File=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Success
+2024-10-01 (Oct) 15:34:55: ShutdownHost called.
+2024-10-01 (Oct) 15:45:53: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-01 (Oct) 15:45:53: ShutdownHost called.
+2024-10-01 (Oct) 15:45:53: Setting up FileWatcher
+2024-10-01 (Oct) 15:45:58: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.backup to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:45:58: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProcessingTimesAndResources.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:45:58: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProductionMode.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:45:58: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P1.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:45:58: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P2.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:45:58: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P3.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:45:58: Calling RunSchedule From=Timer. Found file=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-01 (Oct) 15:45:58: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 15:46:10: Looking for Model=Model
+2024-10-01 (Oct) 15:46:10: Run Plan? (True)
+2024-10-01 (Oct) 15:46:10: Running Plan...
+2024-10-01 (Oct) 15:46:34: Run Completed. Optional Risk Analysis (False)
+2024-10-01 (Oct) 15:46:34: Run Plan completed.
+2024-10-01 (Oct) 15:46:34: Run Experiment? (True)
+2024-10-01 (Oct) 15:46:34: Looking within Model=Model for Experiment=Experiment1
+2024-10-01 (Oct) 15:46:34: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-10-01 (Oct) 15:47:10: Experiment Completed. 
+2024-10-01 (Oct) 15:47:10: Actions Complete. Optional Save. (True)
+2024-10-01 (Oct) 15:47:10: Saving Project (with all Results)
+2024-10-01 (Oct) 15:47:10: Info: Project saving to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx...
+2024-10-01 (Oct) 15:47:15: Info: Project Saved to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-01 (Oct) 15:47:15: Info: Moving File=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Success
+2024-10-01 (Oct) 15:47:24: ShutdownHost called.
+2024-10-01 (Oct) 16:00:00: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-01 (Oct) 16:00:00: ShutdownHost called.
+2024-10-01 (Oct) 16:00:00: Setting up FileWatcher
+2024-10-01 (Oct) 16:00:05: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.backup to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 16:00:05: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProcessingTimesAndResources.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 16:00:05: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProductionMode.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 16:00:05: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P1.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 16:00:05: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P2.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 16:00:05: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P3.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 16:00:05: Calling RunSchedule From=Timer. Found file=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-01 (Oct) 16:00:05: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 16:00:14: Looking for Model=Model
+2024-10-01 (Oct) 16:00:14: Run Plan? (True)
+2024-10-01 (Oct) 16:00:14: Running Plan...
+2024-10-01 (Oct) 16:00:25: Run Completed. Optional Risk Analysis (False)
+2024-10-01 (Oct) 16:00:25: Run Plan completed.
+2024-10-01 (Oct) 16:00:25: Run Experiment? (True)
+2024-10-01 (Oct) 16:00:25: Looking within Model=Model for Experiment=Experiment1
+2024-10-01 (Oct) 16:00:25: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-10-01 (Oct) 16:00:47: Experiment Completed. 
+2024-10-01 (Oct) 16:00:47: Actions Complete. Optional Save. (True)
+2024-10-01 (Oct) 16:00:47: Saving Project (with all Results)
+2024-10-01 (Oct) 16:00:47: Info: Project saving to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx...
+2024-10-01 (Oct) 16:00:53: Info: Project Saved to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-01 (Oct) 16:00:53: Info: Moving File=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Success
+2024-10-01 (Oct) 16:01:28: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-01 (Oct) 16:01:28: ShutdownHost called.
+2024-10-01 (Oct) 16:01:28: Setting up FileWatcher
+2024-10-01 (Oct) 16:01:39: ShutdownHost called.
+2024-10-01 (Oct) 16:28:01: ShutdownHost called.
+2024-10-01 (Oct) 16:59:52: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-01 (Oct) 16:59:52: ShutdownHost called.
+2024-10-01 (Oct) 16:59:52: Setting up FileWatcher
+2024-10-01 (Oct) 16:59:57: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.backup to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 16:59:57: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProcessingTimesAndResources.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 16:59:57: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProductionMode.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 16:59:57: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P1.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 16:59:57: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P2.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 16:59:57: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P3.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 16:59:57: Calling RunSchedule From=Timer. Found file=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-01 (Oct) 16:59:57: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-01 (Oct) 17:00:12: Looking for Model=Model
+2024-10-01 (Oct) 17:00:12: Run Plan? (True)
+2024-10-01 (Oct) 17:00:12: Running Plan...
+2024-10-01 (Oct) 17:00:19: Run Completed. Optional Risk Analysis (False)
+2024-10-01 (Oct) 17:00:19: Run Plan completed.
+2024-10-01 (Oct) 17:00:19: Run Experiment? (True)
+2024-10-01 (Oct) 17:00:19: Looking within Model=Model for Experiment=Experiment1
+2024-10-01 (Oct) 17:00:19: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-10-01 (Oct) 17:00:30: Experiment Completed. 
+2024-10-01 (Oct) 17:00:30: Actions Complete. Optional Save. (True)
+2024-10-01 (Oct) 17:00:30: Saving Project (with all Results)
+2024-10-01 (Oct) 17:00:30: Info: Project saving to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx...
+2024-10-01 (Oct) 17:00:32: Info: Project Saved to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-01 (Oct) 17:00:32: Info: Moving File=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Success
+2024-10-01 (Oct) 17:03:05: ShutdownHost called.
+2024-10-10 (Oct) 11:24:06: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-10 (Oct) 11:24:06: ShutdownHost called.
+2024-10-10 (Oct) 11:24:06: Setting up FileWatcher
+2024-10-10 (Oct) 11:24:11: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.backup to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-10 (Oct) 11:24:11: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProcessingTimesAndResources.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-10 (Oct) 11:24:11: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProductionMode.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-10 (Oct) 11:24:11: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P1.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-10 (Oct) 11:24:11: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P2.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-10 (Oct) 11:24:11: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P3.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-10 (Oct) 11:24:11: Calling RunSchedule From=Timer. Found file=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-10 (Oct) 11:24:12: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-10 (Oct) 11:27:59: Looking for Model=Model
+2024-10-10 (Oct) 11:27:59: Run Plan? (True)
+2024-10-10 (Oct) 11:27:59: Running Plan...
+2024-10-10 (Oct) 11:28:25: Run Completed. Optional Risk Analysis (False)
+2024-10-10 (Oct) 11:28:25: Run Plan completed.
+2024-10-10 (Oct) 11:28:25: Run Experiment? (True)
+2024-10-10 (Oct) 11:28:25: Looking within Model=Model for Experiment=Experiment1
+2024-10-10 (Oct) 11:28:25: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-10-10 (Oct) 11:28:49: Experiment Completed. 
+2024-10-10 (Oct) 11:28:49: Actions Complete. Optional Save. (True)
+2024-10-10 (Oct) 11:28:49: Saving Project (with all Results)
+2024-10-10 (Oct) 11:28:49: Info: Project saving to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx...
+2024-10-10 (Oct) 11:28:56: Info: Project Saved to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-10 (Oct) 11:28:56: Info: Moving File=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Success
+2024-10-10 (Oct) 11:33:52: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-10 (Oct) 11:33:52: ShutdownHost called.
+2024-10-10 (Oct) 11:33:52: Setting up FileWatcher
+2024-10-10 (Oct) 11:33:57: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.backup to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-10 (Oct) 11:33:57: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProcessingTimesAndResources.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-10 (Oct) 11:33:57: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProductionMode.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-10 (Oct) 11:33:57: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P1.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-10 (Oct) 11:33:57: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P2.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-10 (Oct) 11:33:57: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P3.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-10 (Oct) 11:33:57: Calling RunSchedule From=Timer. Found file=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-10 (Oct) 11:33:57: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-10 (Oct) 11:37:23: Looking for Model=Model
+2024-10-10 (Oct) 11:37:23: Run Plan? (True)
+2024-10-10 (Oct) 11:37:23: Running Plan...
+2024-10-10 (Oct) 11:37:51: Run Completed. Optional Risk Analysis (False)
+2024-10-10 (Oct) 11:37:51: Run Plan completed.
+2024-10-10 (Oct) 11:37:51: Run Experiment? (True)
+2024-10-10 (Oct) 11:37:51: Looking within Model=Model for Experiment=Experiment1
+2024-10-10 (Oct) 11:37:51: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-10-10 (Oct) 11:38:24: Experiment Completed. 
+2024-10-10 (Oct) 11:38:24: Actions Complete. Optional Save. (True)
+2024-10-10 (Oct) 11:38:24: Saving Project (with all Results)
+2024-10-10 (Oct) 11:38:24: Info: Project saving to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx...
+2024-10-10 (Oct) 11:38:31: Info: Project Saved to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-10 (Oct) 11:38:31: Info: Moving File=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Success
+2024-10-19 (Oct) 15:47:46: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-19 (Oct) 15:47:46: ShutdownHost called.
+2024-10-19 (Oct) 15:47:46: Setting up FileWatcher
+2024-10-19 (Oct) 15:47:51: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.backup to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-19 (Oct) 15:47:51: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProcessingTimesAndResources.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-19 (Oct) 15:47:51: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProductionMode.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-19 (Oct) 15:47:51: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P1.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-19 (Oct) 15:47:52: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P2.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-19 (Oct) 15:47:52: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P3.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-19 (Oct) 15:47:52: Calling RunSchedule From=Timer. Found file=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-19 (Oct) 15:47:52: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-24 (Oct) 06:55:54: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-24 (Oct) 06:55:54: ShutdownHost called.
+2024-10-24 (Oct) 06:55:54: Setting up FileWatcher
+2024-10-24 (Oct) 06:55:59: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.backup to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-24 (Oct) 06:55:59: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProcessingTimesAndResources.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-24 (Oct) 06:55:59: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ProductionMode.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-24 (Oct) 06:56:00: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P1.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-24 (Oct) 06:56:00: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P2.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-24 (Oct) 06:56:00: Info: Moving File=C:\temp\RunsimioScenarioTest\In\WorkSchedule_P3.csv to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-24 (Oct) 06:56:00: Calling RunSchedule From=Timer. Found file=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx
+2024-10-24 (Oct) 06:56:00: Info: Moving File=C:\temp\RunsimioScenarioTest\In\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Processing
+2024-10-24 (Oct) 07:01:13: Looking for Model=Model
+2024-10-24 (Oct) 07:01:13: Run Plan? (True)
+2024-10-24 (Oct) 07:01:13: Running Plan...
+2024-10-24 (Oct) 07:01:40: Run Completed. Optional Risk Analysis (False)
+2024-10-24 (Oct) 07:01:40: Run Plan completed.
+2024-10-24 (Oct) 07:01:40: Run Experiment? (True)
+2024-10-24 (Oct) 07:01:40: Looking within Model=Model for Experiment=Experiment1
+2024-10-24 (Oct) 07:01:40: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-10-24 (Oct) 07:02:06: Experiment Completed. 
+2024-10-24 (Oct) 07:02:06: Actions Complete. Optional Save. (True)
+2024-10-24 (Oct) 07:02:06: Saving Project (with all Results)
+2024-10-24 (Oct) 07:02:06: Info: Project saving to=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx...
+2024-10-24 (Oct) 07:02:14: Project=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx. Marker=Saving Project (with all Results). Error=SavingProject=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx. Err=I/O Exception while saving to location: 'C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx'. Exception message: 'There is not enough space on the disk.
+' Stack=   at RunSimioModel.HeadlessHelpers.SaveProject(RunContext runContext) in C:\ASC_New_1_10_2024\RunSimioScheduler_scenario\Source\RunSimioSchedule2\HeadlessHelpers.cs:line 230
+   at RunSimioModel.HeadlessHelpers.RunModelAndSaveProject(RunContext runContext, String incomingFilepath) in C:\ASC_New_1_10_2024\RunSimioScheduler_scenario\Source\RunSimioSchedule2\HeadlessHelpers.cs:line 137
+2024-10-24 (Oct) 07:02:14: Info: Moving File=C:\temp\RunsimioScenarioTest\Processing\ManufacturingPlantModel_v15_Scenario.spfx to folder=C:\temp\RunsimioScenarioTest\Success

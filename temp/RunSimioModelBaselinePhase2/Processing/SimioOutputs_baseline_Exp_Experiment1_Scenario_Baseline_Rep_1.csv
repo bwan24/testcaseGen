@@ -1,0 +1,60 @@
+Metric,Value,CurrentSimulationTime,ExecutionId
+FC001 Supplier Cycle Time (h),0,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC002 Supplier Cycle Time (h),0,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC003 Supplier Cycle Time  (h),0,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC001 Manufacturing Cycle Time (h),2.66576351062561,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC002 Manufacturing Cycle Time (h),1.19706173749485,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC003 Manufacturing Cycle Time (h),0.575889887524455,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+DC1 Distribution Cycle Time (h),4.41752060886195,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+DC2 Distribution Cycle Time (h),5.76621494873243,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+DC1 Order Fulfillment Cycle Time (h),7.00891269002943,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+DC2 Order Fulfillment Cycle Time (h),2.17033907414538,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Logistics Cycle Time (h),11.1610653727662,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC001 Total FG Produced,196,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC002 Total FG Produced,307,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC003  Total FG Produced,460,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Avg. Motherboard Inventory Level FC001,644.125,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Avg. Top Half Inventory Level FC001,644.125,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Avg. Bottom Half Inventory Level FC001,644.125,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Avg. Motherboard Inventory Level FC002,604.125,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Avg. Top Half Inventory Level FC002,604.125,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Avg. Bottom Half Inventory Level FC002,604.125,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Avg. Motherboard Inventory Level FC003,551.666666666667,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Avg. Top Half Inventory Level FC003,551.666666666667,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Avg. Bottom Half Inventory Level FC003,551.666666666667,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Avg. FG Inventory Level DC1,264.352446417148,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Avg. FG Inventory Level DC2,572.069897640867,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Avg. FG Inventory Level FC001,20.1260881436205,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Avg. FG Inventory Level FC002,21.6009936343235,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Avg. FG Inventory Level FC003,76.1166817430661,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC001 Total Working Hours (h),9,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC002 Total Working Hours (h),9,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC003 Total Working Hours (h),9,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Utilisation FC001 (%),100,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Utilisation FC002 (%),100,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Utilisation FC003 (%),81.3012609572994,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC001 CNC Machine Utilisation (%),99.8085102202787,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC002 CNC Machine Utilisation (%),99.9151031817982,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC003 CNC Machine Utilisation (%),63.7349536437628,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC001 Motherboard Inspection Utilisation (%),99.9249417781546,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC002 Motherboard Inspection Utilisation (%),96.7695890477892,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC003 Motherboard Inspection Utilisation (%),65.0449000899378,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Total Labor Cost  FC001 ($),1008,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Total Labor Cost  FC002 ($),1440,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Total Labor Cost  FC003 ($),2016,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC001 Total Raw Material Cost ($),34300,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC002 Total Raw Material Cost ($),53725,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC003 Total Raw Material Cost ($),80500,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC001 Capex ($/year),100000,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC002 Capex ($/year),200000,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC003 Capex ($/year),300000,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC001 Raw Materials Inventory Holding Cost ($),0,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC002 Raw Materials Inventory Holding Cost ($),0,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+FC003 Raw Materials Inventory Holding Cost ($),0,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+DC1 FG Inventory Holding Cost ($),0,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+DC2 FG Inventory Holding Cost ($),0,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Total Transport Cost ($),226274.215161992,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Total Transport Cost: Manufacturing - DC ($),106531.107090851,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Total Transport Cost: DC- Customer & DC- DC($),119743.108071141,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Total Transport Cost: DC1- Customer & DC- DC($),71242.4512940464,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea
+Total Transport Cost: DC2- Customer & DC- DC($),48500.6567770944,04/23/2024 08:00:00,5aed2486-e483-49f1-8264-f3f3c74dcfea

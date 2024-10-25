@@ -1,0 +1,23 @@
+2024-10-01 (Oct) 17:35:01: ExtensionsPath=C:\Program Files\Simio LLC\Simio\UserExtensions
+2024-10-01 (Oct) 17:35:01: ShutdownHost called.
+2024-10-01 (Oct) 17:35:01: Setting up FileWatcher
+2024-10-01 (Oct) 17:35:06: Info: Moving File=C:\temp\RunSimioModelPhase2\In\AlternativeDistributionMode.csv to folder=C:\temp\RunSimioModelPhase2\Processing
+2024-10-01 (Oct) 17:35:06: Info: Moving File=C:\temp\RunSimioModelPhase2\In\ProductionReroutingMode.csv to folder=C:\temp\RunSimioModelPhase2\Processing
+2024-10-01 (Oct) 17:35:06: Info: Moving File=C:\temp\RunSimioModelPhase2\In\StockTransferMode.csv to folder=C:\temp\RunSimioModelPhase2\Processing
+2024-10-01 (Oct) 17:35:06: Calling RunSchedule From=Timer. Found file=C:\temp\RunSimioModelPhase2\In\ManufacturingPlantModel_v38_scenario.spfx
+2024-10-01 (Oct) 17:35:06: Info: Moving File=C:\temp\RunSimioModelPhase2\In\ManufacturingPlantModel_v38_scenario.spfx to folder=C:\temp\RunSimioModelPhase2\Processing
+2024-10-01 (Oct) 17:35:14: Looking for Model=Model
+2024-10-01 (Oct) 17:35:14: Run Plan? (True)
+2024-10-01 (Oct) 17:35:14: Running Plan...
+2024-10-01 (Oct) 17:35:22: Run Completed. Optional Risk Analysis (False)
+2024-10-01 (Oct) 17:35:22: Run Plan completed.
+2024-10-01 (Oct) 17:35:22: Run Experiment? (True)
+2024-10-01 (Oct) 17:35:22: Looking within Model=Model for Experiment=Experiment1
+2024-10-01 (Oct) 17:35:22: Ready to Reset and Run Experiment=Experiment1 of Model=Model 
+2024-10-01 (Oct) 17:35:45: Experiment Completed. 
+2024-10-01 (Oct) 17:35:45: Actions Complete. Optional Save. (True)
+2024-10-01 (Oct) 17:35:45: Saving Project (with all Results)
+2024-10-01 (Oct) 17:35:45: Info: Project saving to=C:\temp\RunSimioModelPhase2\Processing\ManufacturingPlantModel_v38_scenario.spfx...
+2024-10-01 (Oct) 17:35:48: Info: Project Saved to=C:\temp\RunSimioModelPhase2\Processing\ManufacturingPlantModel_v38_scenario.spfx
+2024-10-01 (Oct) 17:35:48: Info: Moving File=C:\temp\RunSimioModelPhase2\Processing\ManufacturingPlantModel_v38_scenario.spfx to folder=C:\temp\RunSimioModelPhase2\Success
+2024-10-01 (Oct) 17:37:20: ShutdownHost called.
