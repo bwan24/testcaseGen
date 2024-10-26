@@ -2851,3 +2851,45 @@ SELECT * WHERE {
 }
 The query results do not provide any information about a detected risk.
 final answer:No, there is no detected risk according to the provided information.____________________________________________________________________
+
+['The user query "sadf" does not match with any of the ontology classes', 'attributes', 'or relationships provided in the given JSON data. Therefore', 'there are no relevant ontology terms to extract.']
+sadf 
+The provided input "sadf" does not seem to be a valid query or question. Please provide a valid input.
+As the provided input "sadf" is not a valid query or question, it's not possible to generate a SPARQL query. Please provide a valid input.
+As the provided input "sadf" is not a valid query or question, it's not possible to generate a SPARQL query. Please provide a valid input.
+I'm sorry, but the question "sadf" doesn't seem to contain any clear or specific information that I can assist with. Could you please provide more details or clarify your question?
+final answer:I'm sorry, but the question "sadf" doesn't seem to contain any clear or specific information that I can assist with. Could you please provide more details or clarify your question?____________________________________________________________________
+
+['The term "Dock Door" does not appear in the given JSON data. Therefore', 'no relevant ontology terms can be extracted.']
+what is Dock Door
+Which is the Dock Door in the warehouse layout?
+PREFIX scm: <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/>
+
+SELECT * WHERE {
+  ?layout rdf:type scm:WarehouseLayout .
+  ?layout scm:hasDockDoor ?dockDoor .
+}
+PREFIX scm: <https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/>
+
+SELECT * WHERE {
+  ?layout rdf:type scm:WarehouseLayout .
+  ?layout scm:hasDockDoor ?dockDoor .
+}
+A Dock Door is a type of door specifically designed for loading docks in industrial or commercial buildings. It facilitates the efficient transfer of goods and materials from vehicles to the warehouse or building.
+final answer:A Dock Door is a type of door that is specifically designed for loading docks in industrial or commercial buildings. It aids in the efficient transfer of goods and materials from vehicles to the warehouse or building.____________________________________________________________________
+
+['The user query "hello" does not match with any of the ontology classes', 'attributes', 'or relationships in the given JSON data. Therefore', 'there are no relevant ontology terms to extract.']
+hello
+The provided input is not a query, it's a greeting. Please provide a valid query to generate a natural language question.
+The provided input is not a query, it's a greeting. Please provide a valid query to generate a natural language question.
+The provided input is not a query, it's a greeting. Please provide a valid query to generate a natural language question.
+Hello! How can I assist you today?
+final answer:Hello! How can I assist you today?____________________________________________________________________
+
+['The user query "are you there?" does not match with any of the ontology classes', 'attributes', 'or relationships provided in the given JSON data. Therefore', 'there are no relevant ontology terms to extract from the given data based on this query.']
+are you there?
+The schema provided does not contain any relevant classes, properties, or relations to construct a natural language query based on the question "are you there?".
+The question "are you there?" does not require a SPARQL query as it does not ask for any specific information from the RDF graph database. Therefore, no SPARQL query can be generated based on this question.
+The question "are you there?" does not require a SPARQL query as it does not ask for any specific information from the RDF graph database. Therefore, no SPARQL query can be generated based on this question.
+Yes, I am here to assist you. How can I help you today?
+final answer:Yes, I am here to assist you. How can I help you today?____________________________________________________________________

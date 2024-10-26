@@ -4,7 +4,7 @@ from langchain.vectorstores import DocArrayInMemorySearch
 from langchain.indexes import VectorstoreIndexCreator
 import stardog
 
-
+ASC_New_1_10_2024
 END_POINT = "https://sd-f4971108.stardog.cloud:5820"
 USER_NAME = "mayank23"
 PASSWORD = "Ha9000@acc@acc"
