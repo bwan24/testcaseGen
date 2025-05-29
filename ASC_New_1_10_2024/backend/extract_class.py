@@ -8,10 +8,11 @@ from collections import defaultdict
 stopwords = {'what', 'are', 'the', 'of', 'which', 'is', 'a', 'in', 'for', 'and', 'to', 'up', 'made'}
 
 # OpenAI setup
-openai.api_key = "0f120011140a4215b4d2a18f2dfae544"
-openai.api_version = "2023-05-15"
+openai.api_key = "574a3f04b89041bf85a3a618b91aa910"
+openai.api_version = "2024-12-01-preview"
 openai.api_type = "azure"
-openai.api_base = "https://genaiserv.openai.azure.com/"
+openai.api_base = "https://genai-test-data-ai-2.openai.azure.com/"
+openapi_deployment_name = "gpt-4.1"
 
 def load_ontology_terms(json_file):
     """Load ontology terms from a JSON file."""
@@ -66,7 +67,7 @@ def chat_with_gpt(prompt, context=""):
     ]
     try:
         response = openai.ChatCompletion.create(
-            engine="GPT4_BIG",
+            engine=openapi_deployment_name,
             messages=messages,
             temperature=0
         )

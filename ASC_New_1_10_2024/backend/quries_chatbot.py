@@ -42,7 +42,7 @@ def generate_nl_query(u_query,ontology_data_whole):
     nl_query_chain = LLMChain(
         llm=azure_chat_llm,
         prompt=NL_QUERY_PROMPT,
-        memory= None
+        verbose=True
     )
     # print("Printing NL query")
     # print(NL_QUERY_PROMPT)

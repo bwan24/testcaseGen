@@ -1,1 +1,189 @@
+@prefix ns1: <tag:stardog:designer:> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Equipment> a "http://www.w3.org/2002/07/owl#Class" ;
+    rdfs:label "Equipment" ;
+    ns1:colorId "sd-qb-light-purple-2" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning> a "http://www.w3.org/2002/07/owl#Class" ;
+    rdfs:label "EquipmentCapacityPlanning" ;
+    ns1:colorId "sd-qb-cream" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Facility> a "http://www.w3.org/2002/07/owl#Class" ;
+    rdfs:label "Facility" ;
+    ns1:colorId "sd-qb-red" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FacilityCenterID> a "http://www.w3.org/2002/07/owl#DatatypeProperty" ;
+    rdfs:label "Facility Center ID" ;
+    rdfs:comment "The unique identifier of the facility center" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/LogisticsCycleTime",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/TransportationCost" ;
+    rdfs:range "http://www.w3.org/2001/XMLSchema#string" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/MaxNumberOfWorkers> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProcessingTimesAndResources" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/MinNumberOfWorkers> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProcessingTimesAndResources" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/NumberOfWorkers> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProcessingTimesAndResources" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ObjectInstance> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProcessingTimesAndResources" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/PlantId> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProcessingTimesAndResources" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProcessingTime> a "http://www.w3.org/2002/07/owl#DatatypeProperty" ;
+    rdfs:label "ProcessingTime, Processing Time" ;
+    rdfs:comment "The processing time of the order" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/LogisticsCycleTime",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProcessingTimesAndResources",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/TransportationCost" ;
+    rdfs:range "http://www.w3.org/2001/XMLSchema#string" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProcessingTimesAndResources> a "http://www.w3.org/2002/07/owl#Class" ;
+    rdfs:label "ProcessingTimeAndResources" ;
+    ns1:colorId "sd-qb-light-blue-2" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/UI_Editable> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProcessingTimesAndResources" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/additionalType> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Equipment",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Facility" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/assetNumber> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Equipment" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/belongsToFacility> a "http://www.w3.org/2002/07/owl#ObjectProperty" ;
+    rdfs:label "belongsToFacility" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/BillOfMaterialHeader",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Equipment",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/IndustrialInventory",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/LabourHours",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/LeadTime",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/LogisticsCycleTime",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/PartBacklog",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProdOrder",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/PurchaseOrder",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/SupplierCommit" ;
+    rdfs:range "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Facility" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/boxingFacility> a "http://www.w3.org/2002/07/owl#DatatypeProperty" ;
+    rdfs:label "boxingFacility" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProdOrder" ;
+    rdfs:range "http://www.w3.org/2001/XMLSchema#string" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/category> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Equipment",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Facility" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/description> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Equipment" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/equipmentStatus> a "http://www.w3.org/2002/07/owl#DatatypeProperty" ;
+    rdfs:label "equipmentStatus" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Equipment" ;
+    rdfs:range "http://www.w3.org/2001/XMLSchema#string" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/facilityCode> a "http://www.w3.org/2002/07/owl#DatatypeProperty" ;
+    rdfs:label "facilityCode" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Facility" ;
+    rdfs:range "http://www.w3.org/2001/XMLSchema#string" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/facilityLegalEntity> a "http://www.w3.org/2002/07/owl#DatatypeProperty" ;
+    rdfs:label "facilityLegalEntity" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Facility" ;
+    rdfs:range "http://www.w3.org/2001/XMLSchema#string" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/facilityStatus> a "http://www.w3.org/2002/07/owl#DatatypeProperty" ;
+    rdfs:label "facilityStatus" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Facility" ;
+    rdfs:range "http://www.w3.org/2001/XMLSchema#string" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/hasActualBuildFacility> a "http://www.w3.org/2002/07/owl#ObjectProperty" ;
+    rdfs:label "hasActualBuildFacility" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/WorkOrder" ;
+    rdfs:range "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Facility" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/hasEquipment> a "http://www.w3.org/2002/07/owl#ObjectProperty" ;
+    rdfs:label "hasEquipment" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/FactoryCapacity" ;
+    rdfs:range "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Equipment" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/hasFactoryCapacity> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/hasProcessingTimesAndResources> a "http://www.w3.org/2002/07/owl#ObjectProperty" ;
+    rdfs:label "hasProcessingTimesAndResources" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Equipment" ;
+    rdfs:range "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProcessingTimesAndResources" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/hasSupplier> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Facility" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/hasWorkSchedule> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProcessingTimesAndResources" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/identifier> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Equipment",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Facility" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/kittingFacility> a "http://www.w3.org/2002/07/owl#DatatypeProperty" ;
+    rdfs:label "kittingFacility" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProdOrder" ;
+    rdfs:range "http://www.w3.org/2001/XMLSchema#string" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/manufacturingLineID> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Equipment" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/maxUnitsProduced> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/maxUtilization> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/minUnitsProduced> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/minUtilization> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/name> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Equipment",
+        "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Facility" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/overpackFacility> a "http://www.w3.org/2002/07/owl#DatatypeProperty" ;
+    rdfs:label "overpackFacility" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProdOrder" ;
+    rdfs:range "http://www.w3.org/2001/XMLSchema#string" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ownership> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Facility" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ownershipType> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Facility" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/plannedBuildFacilityID> a "http://www.w3.org/2002/07/owl#DatatypeProperty" ;
+    rdfs:label "plannedBuildFacilityID" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/SalesOrder" ;
+    rdfs:range "http://www.w3.org/2001/XMLSchema#string" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/plannedShippedFacilityID> a "http://www.w3.org/2002/07/owl#DatatypeProperty" ;
+    rdfs:label "plannedShippedFacilityID" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/SalesOrder" ;
+    rdfs:range "http://www.w3.org/2001/XMLSchema#string" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/restrictedByFacility> a "http://www.w3.org/2002/07/owl#ObjectProperty" ;
+    rdfs:label "restrictedByFacility" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/BillOfMaterialHeader" ;
+    rdfs:range "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Facility" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/scheduledFacility> a "http://www.w3.org/2002/07/owl#DatatypeProperty" ;
+    rdfs:label "scheduledFacility" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProdOrder" ;
+    rdfs:range "http://www.w3.org/2001/XMLSchema#string" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/shipToFacility> a "http://www.w3.org/2002/07/owl#DatatypeProperty" ;
+    rdfs:label "shipToFacility" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProdOrder" ;
+    rdfs:range "http://www.w3.org/2001/XMLSchema#string" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/spamsFacility> a "http://www.w3.org/2002/07/owl#DatatypeProperty" ;
+    rdfs:label "spamsFacility" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/ProdOrder" ;
+    rdfs:range "http://www.w3.org/2001/XMLSchema#string" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/validFrom> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/validToEquipmentCapacityPlanning> a "http://www.w3.org/2002/07/owl#DatatypeProperty" ;
+    rdfs:label "validToEquipmentCapacityPlanning" ;
+    rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/EquipmentCapacityPlanning" ;
+    rdfs:range "http://www.w3.org/2001/XMLSchema#string" .
+
+<https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/virtualSiteFlag> rdfs:domain "https://spec.industrialontologies.org/ontology/supplychain/SupplyChainReferenceOntology/Facility" .
 

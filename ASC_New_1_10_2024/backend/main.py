@@ -33,11 +33,22 @@ app.config['SMS_UPLOAD_FOLDER'] = 'smsgen_uploads/'
 app.config['stardog_upload_folder'] = 'stardog_gen_uploads/'
 CORS(app)
 
+
+
+# proxy_server_url=https://pdcnmpraieast2.openai.azure.com/
+# proxy_api_type=azure
+# proxy_api_key=a6dc3574421f45cdaa2c57f3c55bf987
+# proxy_api_version=2024-02-01
+# proxy_backend=pdcnmprada
+# proxy_deployment=pdcnmprada
+
+
+
 # Your OpenAI API details
-openai.api_key = "0f120011140a4215b4d2a18f2dfae544"
-openai.api_version = "2023-05-15"
-openai.api_type = "azure"
-openai.api_base = "https://genaiserv.openai.azure.com/"
+# openai.api_key = "a6dc3574421f45cdaa2c57f3c55bf987"
+# openai.api_version = "2024-02-01"
+# openai.api_type = "azure"
+# openai.api_base = "https://pdcnmpraieast2.openai.azure.com/"
 
 # Text file path
 txt_path = "Dell Inspiron 15 Laptop Manufacturing Information Document.txt"
@@ -489,12 +500,12 @@ def upload_logisticsfiles():
     path_to_exe1 = "C:\\ASC_New_1_10_2024\\RunSimioScheduler_baseline_phase2\\Source\\RunSimioSchedule2\\bin\\Release\\RunSimioModel.exe"
     path_to_exe2 = "C:\\ASC_New_1_10_2024\\RunSimioScheduler_scenario_phase2\\Source\\RunSimioSchedule2\\bin\\Release\\RunSimioModel.exe"
     try:
-        # subprocess.run([path_to_exe1], check=True)
+        subprocess.run([path_to_exe1], check=True)
         process1 = subprocess.Popen([path_to_exe1])
         process2 = subprocess.Popen([path_to_exe2])
 
         process1.communicate()  # Wait for process1 to finish
-        process2.communicate()  
+        process2.communicate()
         result1 = "C:\\temp\\RunSimioModelBaselinePhase2\\Processing\\SimioOutputs_Baseline_Exp_Experiment1_Scenario_Baseline_Rep_1.csv"
 
         # subprocess.run([path_to_exe2], check=True)
@@ -788,4 +799,4 @@ def getKpis():
             manufacturingCycleTime, distributionCycleTime, orderFulfillmentCycleTime, fgProuced, workingHours, utilization, laborCost,
             rawMaterial, capex, rawMaterialsHoldingCost, inventoryHoldingCost, cncMachine, motherboardUtilization, logisticsCycleTime, transportCost]
 if __name__ == '__main__':
-    app.run(debug=False)
+    app.run(debug=True)

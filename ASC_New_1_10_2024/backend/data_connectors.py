@@ -4,11 +4,15 @@ from langchain.vectorstores import DocArrayInMemorySearch
 from langchain.indexes import VectorstoreIndexCreator
 import stardog
 
-ASC_New_1_10_2024
-END_POINT = "https://sd-f4971108.stardog.cloud:5820"
-USER_NAME = "mayank23"
-PASSWORD = "Ha9000@acc@acc"
-DB_NAME = "fixed_uri_ttl2"
+# END_POINT = "https://sd-f4971108.stardog.cloud:5820"
+# USER_NAME = "mayank23"
+# PASSWORD = "Ha9000@acc@acc"
+# DB_NAME = "fixed_uri_ttl2"
+
+END_POINT = "https://sd-b035654c.stardog.cloud:5820"
+USER_NAME = "moneyice@163.com"
+PASSWORD = "qqqq1111qqqq"
+DB_NAME = "ASC"
 
 # END_POINT = "http://localhost:5820"
 # USER_NAME = "admin"
