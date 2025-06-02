@@ -208,20 +208,59 @@ function AINotifications(props) {
                       </span>
                       Protect high-priority orders & high-margin products.
                     </Typography>
-                    <Typography sx={{ marginTop: "15px" }}>
+                    <Typography sx={{marginTop: "15px"}}>
                       <span className={classes.impactText}>
                         Impacted Orders (Next 2 Weeks):
                       </span>
-                      <br />
-                      | Order ID | Product | Units Affected | Original Due Date
-                      | New Due Date (Est.) | Delay (Days) | Priority | Est.
-                      Loss | <br /> | ORD007 | Product X | 800 | Oct-18 | Oct-25
-                      | 7 | High | $11,200 (Penalty + Risk) | <br />| ORD008 |
-                      Product Y | 600 | Oct-20 | Oct-27 | 7 | Medium | $6,300 |{" "}
-                      <br />| ORD009 | Product X | 400 | Oct-22 | Oct-29 | 7 |
-                      Low | $4,400 |
+                      <br/>
+                      <table border="1">
+                        <thead>
+                        <tr>
+                          <th>Order ID</th>
+                          <th>Product</th>
+                          <th>Units Affected</th>
+                          <th>Original Due Date</th>
+                          <th>New Due Date (Est.)</th>
+                          <th>Delay (Days)</th>
+                          <th>Priority</th>
+                          <th>Est. Loss</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                          <td>ORD007</td>
+                          <td>Product X</td>
+                          <td>800</td>
+                          <td>Oct-18</td>
+                          <td>Oct-25</td>
+                          <td>7</td>
+                          <td>High</td>
+                          <td>$11,200 (Penalty + Risk)</td>
+                        </tr>
+                        <tr>
+                          <td>ORD008</td>
+                          <td>Product Y</td>
+                          <td>600</td>
+                          <td>Oct-20</td>
+                          <td>Oct-27</td>
+                          <td>7</td>
+                          <td>Medium</td>
+                          <td>$6,300</td>
+                        </tr>
+                        <tr>
+                          <td>ORD009</td>
+                          <td>Product X</td>
+                          <td>400</td>
+                          <td>Oct-22</td>
+                          <td>Oct-29</td>
+                          <td>7</td>
+                          <td>Low</td>
+                          <td>$4,400</td>
+                        </tr>
+                        </tbody>
+                      </table>
                     </Typography>
-                    <Typography sx={{ marginTop: "15px" }}>
+                    <Typography sx={{marginTop: "15px"}}>
                       <span className={classes.impactText}>
                         Impacted Orders (Next 2 Weeks):
                       </span>
@@ -232,15 +271,15 @@ function AINotifications(props) {
                   {/* Recommendation Agent */}
                   <Box className={classes.agentContainer}>
                     <Stack
-                      direction="row"
-                      spacing={3}
-                      sx={{ marginBottom: "20px" }}
+                        direction="row"
+                        spacing={3}
+                        sx={{marginBottom: "20px"}}
                     >
-                      <Avatar sx={{ width: "45px", height: "45px" }}>
+                      <Avatar sx={{width: "45px", height: "45px"}}>
                         <img
-                          src={require("../../botIcon2.png")}
-                          style={{ width: "35px", height: "35px" }}
-                          alt="recommendation agent bot"
+                            src={require("../../botIcon2.png")}
+                            style={{width: "35px", height: "35px"}}
+                            alt="recommendation agent bot"
                         />
                       </Avatar>
                       <Typography
@@ -253,37 +292,68 @@ function AINotifications(props) {
                         Recommendation Agent
                       </Typography>
                     </Stack>
-                    <Typography sx={{ marginTop: "15px" }}>
+                    <Typography sx={{marginTop: "15px"}}>
                       <span className={classes.recommendationText}>
                         Generated Options:{" "}
                       </span>
-                      <br />
-                      | Option | Description | Cost | Avoided Loss | Net Gain |
-                      ROI | Risk |<br />| Option 1 (Reschedule) | Delay
-                      low-priority orders only | $0 | $4,400 | $78,100 | ∞ |
-                      High (Key client ORD007 delayed) | <br />| Option 2
-                      (Emergency Buy)** | Source 3,000 units spot market @ 30%
-                      premium | $45,000 | $21,900 | $55,900 | 1.24x | Medium
-                      (Supply reliability 80%) | <br />| Option 3 (Safety Stock
-                      + Alternate)| Use 2,000 safety stock + Substitute 1,000
-                      units with Chip-B (lower performance) | $8,000 (Sub
-                      validation + logistics) | $18,000 | $82,000 | 10.25x | Low
-                      |
+                      <br/>
+                      <table border="1">
+                        <thead>
+                        <tr>
+                          <th>Option</th>
+                          <th>Description</th>
+                          <th>Cost</th>
+                          <th>Avoided Loss</th>
+                          <th>Net Gain</th>
+                          <th>ROI</th>
+                          <th>Risk</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                          <td>Option 1 (Reschedule)</td>
+                          <td>Delay low-priority orders only</td>
+                          <td>$0</td>
+                          <td>$4,400</td>
+                          <td>$78,100</td>
+                          <td>∞</td>
+                          <td>High (Key client ORD007 delayed)</td>
+                        </tr>
+                        <tr>
+                          <td>Option 2 (Emergency Buy)**</td>
+                          <td>Source 3,000 units spot market @ 30% premium</td>
+                          <td>$45,000</td>
+                          <td>$21,900</td>
+                          <td>$55,900</td>
+                          <td>1.24x</td>
+                          <td>Medium (Supply reliability 80%)</td>
+                        </tr>
+                        <tr>
+                          <td>Option 3 (Safety Stock + Alternate)</td>
+                          <td>Use 2,000 safety stock + Substitute 1,000 units with Chip-B (lower performance)</td>
+                          <td>$8,000 (Sub validation + logistics)</td>
+                          <td>$18,000</td>
+                          <td>$82,000</td>
+                          <td>10.25x</td>
+                          <td>Low</td>
+                        </tr>
+                        </tbody>
+                      </table>
                     </Typography>
-                    <Typography sx={{ marginTop: "15px" }}>
+                    <Typography sx={{marginTop: "15px"}}>
                       <span className={classes.recommendationText}>
                         Recommended Action:{" "}
                       </span>
                       Option 3 (Safety Stock + Alternate).
                     </Typography>
-                    <Typography sx={{ marginTop: "15px" }}>
+                    <Typography sx={{marginTop: "15px"}}>
                       <span className={classes.recommendationText}>
                         Reason:{" "}
                       </span>
                       Highest net gain ($82,000) & ROI (10.25x). Protects 92% of
                       order value. Low risk.
                     </Typography>
-                    <Typography sx={{ marginTop: "15px" }}>
+                    <Typography sx={{marginTop: "15px"}}>
                       <span className={classes.recommendationText}>
                         Action:{" "}
                       </span>
