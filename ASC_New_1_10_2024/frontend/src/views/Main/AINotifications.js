@@ -81,6 +81,9 @@ const useStyles = createUseStyles({
     fontWeight: "bold",
     color: "blue",
   },
+  tableBorder: {
+    borderCollapse: "collapse",
+  },
 });
 
 function AINotifications(props) {
@@ -213,7 +216,7 @@ function AINotifications(props) {
                         Impacted Orders (Next 2 Weeks):
                       </span>
                       <br />
-                      <table border="1">
+                      <table border="1" className={classes.tableBorder}>
                         <thead>
                           <tr>
                             <th>Order ID</th>
@@ -297,7 +300,7 @@ function AINotifications(props) {
                         Generated Options:{" "}
                       </span>
                       <br />
-                      <table border="1">
+                      <table border="1" className={classes.tableBorder}>
                         <thead>
                           <tr>
                             <th>Option</th>
@@ -419,54 +422,54 @@ function AINotifications(props) {
                     High-priority rush order (ORD005) takes precedence over
                     lower-priority orders.
                   </Typography>
-                  <Typography sx={{marginTop: "15px"}}>
+                  <Typography sx={{ marginTop: "15px" }}>
                     <span className={classes.impactText}>
                       IImpacted Orders:
                     </span>
-                    <br/>
+                    <br />
                     ORD003 (Low Priority): Delayed 2 days → Loss: $1,600
                     (penalty) + $2,000 (risk) = $3,600
-                    <br/> ORD002 (Medium Priority): Delayed 1 day → Loss: $500
+                    <br /> ORD002 (Medium Priority): Delayed 1 day → Loss: $500
                     (penalty) + $2,000 (risk) = $2,500
-                    <br/>
-                    <table border="1">
+                    <br />
+                    <table border="1" className={classes.tableBorder}>
                       <thead>
-                      <tr>
-                        <th>Order ID</th>
-                        <th>Product</th>
-                        <th>Units Affected</th>
-                        <th>Original Due Date</th>
-                        <th>New Due Date (Est.)</th>
-                        <th>Delay (Days)</th>
-                        <th>Priority</th>
-                        <th>Est. Loss</th>
-                      </tr>
+                        <tr>
+                          <th>Order ID</th>
+                          <th>Product</th>
+                          <th>Units Affected</th>
+                          <th>Original Due Date</th>
+                          <th>New Due Date (Est.)</th>
+                          <th>Delay (Days)</th>
+                          <th>Priority</th>
+                          <th>Est. Loss</th>
+                        </tr>
                       </thead>
                       <tbody>
-                      <tr>
-                        <td>ORD008</td>
-                        <td>Product Y</td>
-                        <td>600</td>
-                        <td>Oct-20</td>
-                        <td>Oct-27</td>
-                        <td>7</td>
-                        <td>Medium</td>
-                        <td>$6,300</td>
-                      </tr>
-                      <tr>
-                        <td>ORD009</td>
-                        <td>Product X</td>
-                        <td>400</td>
-                        <td>Oct-22</td>
-                        <td>Oct-29</td>
-                        <td>7</td>
-                        <td>Low</td>
-                        <td>$4,400</td>
-                      </tr>
+                        <tr>
+                          <td>ORD008</td>
+                          <td>Product Y</td>
+                          <td>600</td>
+                          <td>Oct-20</td>
+                          <td>Oct-27</td>
+                          <td>7</td>
+                          <td>Medium</td>
+                          <td>$6,300</td>
+                        </tr>
+                        <tr>
+                          <td>ORD009</td>
+                          <td>Product X</td>
+                          <td>400</td>
+                          <td>Oct-22</td>
+                          <td>Oct-29</td>
+                          <td>7</td>
+                          <td>Low</td>
+                          <td>$4,400</td>
+                        </tr>
                       </tbody>
                     </table>
                   </Typography>
-                  <Typography sx={{marginTop: "15px"}}>
+                  <Typography sx={{ marginTop: "15px" }}>
                     <span className={classes.impactText}>Total Impact:</span>
                     $6,100 potential loss + Reduced customer satisfaction
                   </Typography>
@@ -474,13 +477,13 @@ function AINotifications(props) {
                 {/* Recommendation Agent */}
                 <Box className={classes.agentContainer}>
                   <Stack
-                      direction="row"
-                      spacing={3}
-                      sx={{marginBottom: "20px"}}
+                    direction="row"
+                    spacing={3}
+                    sx={{ marginBottom: "20px" }}
                   >
-                    <Avatar sx={{width: "45px", height: "45px"}}>
+                    <Avatar sx={{ width: "45px", height: "45px" }}>
                       <img
-                          src={require("../../botIcon2.png")}
+                        src={require("../../botIcon2.png")}
                         style={{ width: "35px", height: "35px" }}
                         alt="recommendation agent bot"
                       />
